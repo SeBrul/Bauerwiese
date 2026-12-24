@@ -8,7 +8,7 @@ import { ausAdresse, lies, verschmelze, Github } from "./abgleich.js";
 
 const inhalt = document.getElementById("inhalt"), param = new URLSearchParams(location.search);
 const heute = param.get("datum") ? new Date(param.get("datum") + "T12:00") : new Date(), JETZT = dekadeVon(heute);
-const FELDER = ["sorte", "obstart", "synonyme", "herkunft", "pflueckreife", "genussreife", "geschmack", "verwendung", "besonderheiten", "quellen", "unsicher", "bild"];
+const FELDER = ["sorte", "obstart", "synonyme", "herkunft", "pflueckreife", "genussreife", "geschmack", "verwendung", "besonderheiten", "quellen", "unsicher", "bild", "mehrdeutig"];
 const ART = { "Apfel": "apfel", "Birne": "birne", "Pflaume": "pflaume", "Süßkirsche": "kirsche", "Sauerkirsche": "kirsche" };
 let daten, basis = new Map(), baeume = [], entfernte = [], karte, urls = [], platzieren = null, aufraeumen = null, sorteOffen = null;
 
@@ -164,6 +164,7 @@ function kalender(b) {
     el("div", { class: "monate" }, MONATE.map(m => el("span", {}, m))), el("div", { class: "spur" }, spur(b.pflueckreife, "pf")), el("div", { class: "spur" }, spur(b.genussreife, "ge")),
     el("i", { class: "heute", style: `left:${((JETZT - 15 + 36) % 36 + .5) / .36}%` }));
 }
+const BELEGT = { sorte: "Sortenname", synonyme: "andere Namen", mehrdeutig: "Mehrdeutigkeit", herkunft: "Herkunft", pflueckreife: "Pflückreife", genussreife: "Genussreife", geschmack: "Geschmack", verwendung: "Verwendung", besonderheiten: "Besonderheiten", obstart: "Obstart" };
 async function ansichtBaum(id) {
   const b = baum(id);
   if (!b) { inhalt.replaceChildren(el("div", { class: "seite" }, el("h1", {}, "Diesen Baum gibt es nicht"), el("p", {}, el("a", { href: "#/liste" }, "Zur Liste aller Bäume")))); return; }
@@ -174,10 +175,11 @@ async function ansichtBaum(id) {
   inhalt.replaceChildren(el("article", { class: "baum", "data-id": b.id },
     el("header", { class: "schild " + b.art },
       el("a", { class: "zurueck", href: "#/ort", onclick: e => { if (history.length > 1 && vorher) { e.preventDefault(); history.back(); } } }, "‹ Zurück"),
-      el("p", { class: "grossnr" }, b.kurz), el("h1", {}, b.titel),
+      el("p", { class: "grossnr" }, b.kurz), el("h1", {}, b.titel), b.synonyme?.length && el("p", { class: "auch" }, "auch: " + b.synonyme.join(", ")),
       el("p", {}, [b.obstart === "unbekannt" ? null : b.obstart, b.platzText].filter(Boolean).join(" · ")), reif && el("p", { class: "reif" }, reif)),
     bilderStreifen(b, fotos, neuLaden),
     el("div", { class: "seite" },
+      b.mehrdeutig?.length && el("section", { class: "mehrdeutig" }, el("h2", {}, b.mehrdeutig.length > 1 ? "Mehrdeutige Namen" : "Mehrdeutiger Name"), el("ul", {}, b.mehrdeutig.map(m => el("li", {}, el("strong", {}, `„${m.name}“`), " ", m.text)))),
       b.benannt ? [
         (b.pflueckreife || b.genussreife) && el("section", {}, el("dl", { class: "reife" }, el("div", { class: "pf" }, el("dt", {}, "Pflückreife"), el("dd", {}, b.pflueckreife?.text || "keine Angabe gefunden")), el("div", { class: "ge" }, el("dt", {}, "Genussreife"), el("dd", {}, b.genussreife?.text || "keine Angabe gefunden"))), kalender(b)),
         el("dl", { class: "fakten" }, zeile("Geschmack", b.geschmack), zeile("Gut für", b.verwendung?.join(", ")), zeile("Herkunft", b.herkunft)),
@@ -186,9 +188,8 @@ async function ansichtBaum(id) {
       ] : el("p", {}, "Dieser Baum steht auf dem Luftbild, aber nicht auf der Sortenliste. Wenn du die Sorte kennst, trag sie unten ein."),
       fotoBereich(b, fotos, neuLaden), notizBereich(b), pruefBereich(b, neuLaden),
       b.quellen?.length && el("details", {}, el("summary", {}, "Quellen und offene Punkte"),
-        el("ul", { class: "quellen" }, b.quellen.map(q => { const u = sichereUrl(q.url); return el("li", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, q.titel || u) : q.titel); })),
-        b.unsicher?.length && [el("p", {}, "Unsicher oder widersprüchlich:"), el("ul", {}, b.unsicher.map(x => el("li", {}, x)))],
-        b.synonyme?.length && el("p", {}, "Andere Namen: " + b.synonyme.join(", "))))));
+        el("ul", { class: "quellen" }, b.quellen.map(q => { const u = sichereUrl(q.url); return el("li", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, q.titel || u) : q.titel, q.felder?.length && el("small", {}, "Belegt: " + q.felder.map(f => BELEGT[f] || f).join(", "))); })),
+        b.unsicher?.length && [el("p", {}, "Unsicher oder widersprüchlich:"), el("ul", {}, b.unsicher.map(x => el("li", {}, x)))]))));
 }
 
 /** Oben: Frucht (eigenes Foto, sonst freies Bild der Sorte) und, sobald vorhanden, der Baum. */
