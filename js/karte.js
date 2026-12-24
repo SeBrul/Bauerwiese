@@ -17,25 +17,37 @@ export class Karte {
     for (const t of ["pointerup", "pointercancel"]) this.el.addEventListener(t, e => this.zeiger.delete(e.pointerId));
     this.el.addEventListener("wheel", e => { e.preventDefault(); const r = this.el.getBoundingClientRect(); this.zoome(Math.exp(-e.deltaY * 0.002), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
     this.el.addEventListener("click", e => { if (this.gezogen) { e.stopPropagation(); e.preventDefault(); this.gezogen = false; } }, true);
+    this.sprung = el("button", { type: "button", class: "schlicht sprung", hidden: true, onclick: () => this.#springe() }); // steht unter der Karte, damit er keinen Baum verdeckt
     this.beobachter = new ResizeObserver(() => this.#passe()); this.beobachter.observe(this.el);
   }
   weg() { this.beobachter.disconnect(); }
   #passe() {
     const b = this.el.clientWidth, h = this.el.clientHeight; if (!b || !h) return;
-    this.min = Math.min(b / 760, h / 960); // Ausschnitt mit allen Bäumen
+    const [x, y, w, k] = this.k.start, [, , aw, ah] = this.k.alles; this.min = Math.min(b / aw, h / ah); // so weit weg, dass alle Bäume passen
     if (this.wunsch) { this.mitte = this.wunsch.m; this.z = this.wunsch.z; this.wunsch = null; this.bewegt = true; }
-    else if (!this.bewegt) { this.z = this.min; this.mitte = [510, 645]; }
+    else if (!this.bewegt) { this.z = Math.min(b / w, h / k); this.mitte = [x, y]; }
     this.#ausMitte();
   }
+  /** Zwischen der Wiese und den Bäumen vom Block rechts hin und her springen */
+  #springe() {
+    if (this.imBlock) { this.imBlock = this.bewegt = false; this.#beschrifte(); return this.#passe(); }
+    this.zeigeBlock();
+  }
+  zeigeBlock() {
+    if (!this.block?.length) return;
+    const [x, y] = [0, 1].map(i => this.block.map(p => p[i])), mm = l => [Math.min(...l), Math.max(...l)], [x0, x1] = mm(x), [y0, y1] = mm(y);
+    this.imBlock = this.bewegt = true; this.z = Math.min(this.el.clientWidth / (x1 - x0 + 150), this.el.clientHeight / (y1 - y0 + 260), 1.6); this.mitte = [(x0 + x1) / 2, (y0 + y1) / 2]; this.#beschrifte(); this.#ausMitte();
+  }
+  #beschrifte() { this.sprung.textContent = this.imBlock ? "Zur großen Wiese" : "Zum Block rechts"; }
   #ausMitte() { this.x = this.el.clientWidth / 2 - this.mitte[0] * this.z; this.y = this.el.clientHeight / 2 - this.mitte[1] * this.z; this.male(); }
   #halte() {
     const m = [(this.el.clientWidth / 2 - this.x) / this.z, (this.el.clientHeight / 2 - this.y) / this.z];
     this.mitte = [Math.min(this.k.breite, Math.max(0, m[0])), Math.min(this.k.hoehe, Math.max(0, m[1]))]; this.bewegt = true; this.#ausMitte();
   }
   zoome(f, cx = this.el.clientWidth / 2, cy = this.el.clientHeight / 2) {
-    const z = Math.min(4, Math.max(this.min, this.z * f)), q = z / this.z; this.x = cx - (cx - this.x) * q; this.y = cy - (cy - this.y) * q; this.z = z; this.#halte();
+    const z = Math.min(4, Math.max(this.min, this.z * f)), q = z / this.z; this.x = cx - (cx - this.x) * q; this.y = cy - (cy - this.y) * q; this.z = z; this.#halte(); if (z === this.min && f < 1) { this.mitte = this.k.alles.slice(0, 2); this.#ausMitte(); } // ganz herausgezoomt: alle Bäume in die Mitte
   }
-  zeige(p, z) { const m = zuPixel(this.k, p); if (!this.z) { this.wunsch = { m, z: z || 1 }; return; } this.bewegt = true; this.mitte = m; if (z) this.z = Math.max(this.min, z); this.#ausMitte(); }
+  zeige(p, z) { const m = zuPixel(this.k, p); if (!this.z) { this.wunsch = { m, z: z || 1 }; return; } this.bewegt = true; this.imBlock = false; this.#beschrifte(); this.mitte = m; if (z) this.z = Math.max(this.min, z); this.#ausMitte(); }
   zentrum() { return vonPixel(this.k, ...this.mitte); }
   #runter(e) { if (e.target.closest(".zoom")) return; this.zeiger.set(e.pointerId, [e.clientX, e.clientY]); if (this.zeiger.size === 1) { this.gezogen = false; this.start = [e.clientX, e.clientY]; } }
   #zieh(e) {
@@ -50,10 +62,11 @@ export class Karte {
     } else this.#halte();
   }
   setzeBaeume(liste) {
-    this.marken = liste.map(b => {
-      const m = el("button", { type: "button", class: `marke ${b.art}${b.benannt ? "" : " offen"}`, "aria-label": `${b.titel}, ${b.platzText}`, onclick: () => this.beiBaum(b.id) }, el("b", {}, b.kurz), el("span", {}, b.titel));
+    this.marken = liste.filter(b => b.lat != null).map(b => {
+      const m = el("button", { type: "button", class: `marke ${b.art}${!b.benannt && b.kurz === "?" ? " klein" : ""}`, "aria-label": `${b.titel}, ${b.platzText}`, onclick: () => this.beiBaum(b.id) }, el("b", {}, b.kurz), el("span", {}, b.titel));
       return { b, m, p: zuPixel(this.k, b) };
     });
+    this.block = this.marken.filter(m => m.b.block).map(m => m.p); this.sprung.hidden = !this.block.length; this.#beschrifte();
     this.lage.replaceChildren(...this.marken.map(m => m.m)); this.male();
   }
   hebeHervor(ids) { for (const { b, m } of this.marken) { const i = ids.indexOf(b.id); m.classList.toggle("treffer", i >= 0); m.classList.toggle("erster", i === 0); } }

@@ -9,10 +9,12 @@ import { ausAdresse, lies, verschmelze, Github } from "./abgleich.js";
 const inhalt = document.getElementById("inhalt"), param = new URLSearchParams(location.search);
 const heute = param.get("datum") ? new Date(param.get("datum") + "T12:00") : new Date(), JETZT = dekadeVon(heute);
 const FELDER = ["sorte", "obstart", "synonyme", "herkunft", "pflueckreife", "genussreife", "geschmack", "verwendung", "besonderheiten", "quellen", "unsicher", "bild", "mehrdeutig", "tafel", "quer", "kachel", "gruppen"];
-const ART = { "Apfel": "apfel", "Birne": "birne", "Pflaume": "pflaume", "Süßkirsche": "kirsche", "Sauerkirsche": "kirsche" };
+const ART = { "Apfel": "apfel", "Birne": "birne", "Pflaume": "pflaume", "Süßkirsche": "kirsche", "Sauerkirsche": "kirsche", "Pfirsich": "andere", "Quitte": "andere", "Walnuss": "andere", "Esskastanie": "andere", "Mispel": "andere", "Speierling": "andere" };
 let daten, basis = new Map(), baeume = [], entfernte = [], karte, urls = [], platzieren = null, aufraeumen = null, sorteOffen = null;
 
 /* ---------- Daten ---------- */
+/** Kennung "4-2a": steht zwischen 4-2 und 5-2. Platz 0: links außen, neben Platz 1. */
+const stelle = b => b.block ? `Block rechts, Baum ${b.platz}` : b.zwischen ? `${b.platz ? "" : "links außen, "}zwischen Reihe ${b.reihe} und ${b.reihe + 1}${b.platz ? `, Platz ${b.platz}` : ""}` : `Reihe ${b.reihe}, ${b.platz ? `Platz ${b.platz}` : "links außen"}`;
 function zusammen(b, e = {}) {
   const r = { gelistet: false, obstart: "unbekannt", ...b, e };
   if (e.lat != null) { r.lat = e.lat; r.lon = e.lon; r.verschoben = true; }
@@ -22,7 +24,7 @@ function zusammen(b, e = {}) {
     r.geaendert = true; delete r.zuordnung_grund;
   }
   r.benannt = !!r.sorte; r.titel = r.sorte || "Sorte unbekannt"; r.art = ART[r.obstart] || "offen";
-  r.kurz = b?.gelistet ? r.id : "?"; r.platzText = b?.gelistet ? `Reihe ${r.reihe}, Platz ${r.platz}` : e.neu ? "selbst eingetragen" : "nicht auf der Liste";
+  r.kurz = b?.gelistet ? r.id : "?"; r.platzText = b?.gelistet ? stelle(r) : e.neu ? "selbst eingetragen" : "nicht auf der Liste";
   return r;
 }
 async function ladeBaeume() {
@@ -47,7 +49,33 @@ async function korrigiereEinmal() {
   if (weg.length === 1) { await speicher.aendere(weg[0].id, { entfernt: null }); sagt.push(`${basis.get(weg[0].id).sorte} ist wieder da.`); }
   if (sagt.length) { await ladeBaeume(); melde(sagt.join(" ")); } merke.set("korrektur1224", "1");
 }
-const baum = id => baeume.find(b => b.id === id);
+/** Kennungen der Bäume, die auf der ersten Liste fehlten, seit der neuen Liste vom 24.12.2026 */
+const UMZUG = { X1: "4-0", X2: "5-0", X3: "6-3a", X4: "5-5a", X5: "6-5a", X6: "6-2a", X7: "9-4", X8: "5-6", X9: "9-3", X10: "9-5", X11: "5-3a", X12: "4-6", X13: "3-1a", X14: "9-2", X15: "3-0a", X16: "8-2", X17: "8-4" };
+/** Einträge dieses Geräts an die neue Liste anpassen. Läuft bei jedem Start und nach jedem Abgleich, denn alte Kennungen können von anderen Geräten nachkommen. */
+async function zieheUm() {
+  const leer = { sorteVon: null, sorteFrei: null, obstart: null, bestaetigt: null }, dazu = (...n) => [...new Set(n.filter(Boolean))].join("\n") || null; let e = await speicher.aenderungen(), n = 0;
+  if (!merke.get("liste2")) { // Verweise auf Sorten, die jetzt an einem anderen Platz stehen
+    const VON = { "8-1": { sorteVon: "8-6" }, "8-6": { sorteVon: "8-1" }, "2-5": { sorteVon: "6-4" }, "3-4": { sorteVon: null, sorteFrei: "Seestermüher Zitronenapfel", obstart: "Apfel" }, "4-1": { sorteVon: null, sorteFrei: "Große Grüne Reneklode", obstart: "Pflaume" } };
+    for (const x of e) if (VON[x.sorteVon]) { await speicher.aendere(x.id, VON[x.sorteVon]); n++; }
+    e = await speicher.aenderungen();
+    for (const x of e) { // eigene Eintragung stimmt jetzt mit der Liste überein, oder die Bestätigung galt der alten Sorte
+      const name = x.sorteFrei || basis.get(x.sorteVon)?.sorte, da = basis.get(x.id); if (!da) continue;
+      if (name && name === da.sorte) { await speicher.aendere(x.id, { ...leer, bestaetigt: x.bestaetigt ?? null }); n++; }
+      else if (!name && x.bestaetigt && ["2-5", "3-4", "4-1", "8-1", "8-6", "5-2", "6-2", "7-2", "8-2", "6-4", "7-4", "8-4"].includes(x.id)) { await speicher.aendere(x.id, { bestaetigt: null }); n++; }
+    }
+    merke.set("liste2", "1"); e = await speicher.aenderungen();
+  }
+  const fotos = (await speicher.alleFotos()).filter(f => UMZUG[f.baum]);
+  for (const f of fotos) { await speicher.fotoSpeichern({ ...f, baum: UMZUG[f.baum] }); n++; }
+  for (const x of e) {
+    const id = UMZUG[x.id]; if (!id || !["lat", "notiz", "sorteVon", "sorteFrei", "bestaetigt", "entfernt"].some(k => x[k])) continue;
+    const alt = e.find(y => y.id === id) || {}, name = x.sorteFrei || basis.get(x.sorteVon)?.sorte;
+    await speicher.aendere(id, { ...(alt.lat == null && x.lat != null ? { lat: x.lat, lon: x.lon, gps: x.gps ?? null } : {}), notiz: dazu(alt.notiz, x.notiz, name && name !== basis.get(id).sorte && `Vorher eingetragen: ${name}`) });
+    await speicher.aendere(x.id, { ...leer, lat: null, lon: null, gps: null, notiz: null, entfernt: null }); n++;
+  }
+  if (n) { await ladeBaeume(); spaeterAbgleichen(); } return n;
+}
+const baum = id => baeume.find(b => b.id === id), selbeSorte = b => b.benannt ? baeume.filter(x => x.titel === b.titel && x.obstart === b.obstart) : [b];
 const fotoUrl = (f, klein) => { const b = klein ? f.klein || f.blob : f.blob; if (!b) return `gemeinsam/fotos/${f.id}${klein ? "_k" : ""}.jpg`; const u = URL.createObjectURL(b); urls.push(u); return u; };
 const artVon = f => f.art || "baum", bestes = (fotos, art) => { const l = fotos.filter(f => artVon(f) === art); return l.find(f => f.titel) || l[0]; };
 
@@ -68,7 +96,7 @@ async function abgleichen(sofortMelden = false) {
       await speicher.uebernimm({ baeume: b.filter(x => gleich(x, jetztB)).map(x => ({ ...x, oben: true })), fotos: f.filter(x => !x.geloescht && gleich(x, jetztF)).map(x => ({ ...x, oben: true })), fotosWeg: f.filter(x => x.geloescht).map(x => x.id) });
       merke.set("hoch", Date.now()); await einarbeiten(stand); if (sofortMelden) melde("Hochgeladen. Für andere in etwa zwei bis zehn Minuten sichtbar.");
     } else if (sofortMelden) melde("Alles auf dem neuesten Stand");
-    netz.zuletzt = new Date(); await ladeBaeume(); if (["ort", "liste"].includes(document.body.dataset.ansicht) && !platzieren && !document.activeElement?.matches("input,textarea")) zeige();
+    netz.zuletzt = new Date(); await ladeBaeume(); await zieheUm(); if (["ort", "liste"].includes(document.body.dataset.ansicht) && !platzieren && !document.activeElement?.matches("input,textarea")) zeige();
   } catch (e) { netz.fehler = e.message; if (sofortMelden) melde(e.message); else console.warn("Abgleich:", e.message); } finally { netz.laeuft = false; }
 }
 /** Kurz sammeln, dann in einem Schwung hochladen. Danach 7 Minuten Pause: GitHub Pages baut die Seite höchstens etwa zehnmal pro Stunde neu. */
@@ -94,7 +122,7 @@ function ansichtOrt() {
   const liste = el("div", { class: "trefferliste" }, karten.map(k => k.a));
   const nochmal = el("button", { type: "button", class: "schlicht", onclick: () => karte.zeige(ortung.pos, 1.3) }, "Zu mir");
   const neu = el("button", { type: "button", class: "schlicht", onclick: () => { platzieren = {}; zeige(); } }, "Baum fehlt? Hier eintragen");
-  tafel.append(el("div", { class: "kopf" }, status, nochmal), knopf, liste, el("div", { class: "fuss" }, hinweis, neu));
+  tafel.append(el("div", { class: "kopf" }, status, karte.sprung, nochmal), knopf, liste, el("div", { class: "fuss" }, hinweis, neu));
   let ersteMal = true;
   const setze = (n, t) => { if (n.textContent !== t) n.textContent = t; };
   const zeichne = () => {
@@ -120,8 +148,9 @@ function ansichtOrt() {
     });
     karte.hebeHervor(k.slice(0, 3).map(x => x.baum.id));
   };
-  ortung.addEventListener("neu", zeichne); zeichne();
-  return () => ortung.removeEventListener("neu", zeichne);
+  const neuZeichnen = () => { zeichne(); karte.sprung.hidden = !nochmal.hidden || !karte.block.length; }; // teilt sich den Platz mit „Zu mir“
+  ortung.addEventListener("neu", neuZeichnen); neuZeichnen();
+  return () => ortung.removeEventListener("neu", neuZeichnen);
 }
 const kurzinfo = b => imZeitraum(b.pflueckreife, JETZT) ? "Jetzt pflückreif" : b.pflueckreife ? "Pflücken: " + b.pflueckreife.text : b.obstart === "unbekannt" ? b.platzText : b.obstart;
 
@@ -139,19 +168,19 @@ function tafelPlatzieren() {
   } }, "GPS-Position messen");
   const nah = x => abstand(x, daten.mitte) < 150;
   const setzen = el("button", { type: "button", class: "gross", onclick: async () => {
-    const m = karte.zentrum(), id = p.id || "N" + Date.now().toString(36), eng = baeume.filter(b => b.id !== p.id).map(b => [abstand(m, b), b]).sort((a, b) => a[0] - b[0])[0];
+    const m = karte.zentrum(), id = p.id || "N" + Date.now().toString(36), eng = baeume.filter(b => b.id !== p.id && b.lat != null).map(b => [abstand(m, b), b]).sort((a, b) => a[0] - b[0])[0];
     if (eng && eng[0] < 2.5 && !setzen.dataset.sicher) { setzen.dataset.sicher = 1; setzen.textContent = "Trotzdem setzen"; status.textContent = `Hier steht schon ${eng[1].titel} (${eng[1].kurz}), ${metern(eng[0])} entfernt.`; return; }
     await speicher.aendere(id, { lat: m.lat, lon: m.lon, gps: p.gps && abstand(p.gps, m) < .5 ? Math.round(p.gps.acc) : null, ...(neu ? { neu: true } : {}) });
     await ladeBaeume(); spaeterAbgleichen(); melde(neu ? "Baum eingetragen" : "Position gespeichert"); if (neu) sorteOffen = id; ende("#/baum/" + id);
   } }, "Hier setzen");
   if (neu && ortung.pos && nah(ortung.pos)) setTimeout(() => messen.click());
-  return el("div", { class: "platzieren" }, el("p", { class: "status" }, neu ? "Neuen Baum eintragen" : `${baum(p.id).titel} verschieben`), status,
+  return el("div", { class: "platzieren" }, el("p", { class: "status" }, neu ? "Neuen Baum eintragen" : `${baum(p.id).titel} ${baum(p.id).lat == null ? "eintragen" : "verschieben"}`), status,
     el("div", { class: "knoepfe" }, setzen, messen, el("button", { type: "button", onclick: () => ende(neu ? "#/ort" : "#/baum/" + p.id) }, "Abbrechen")));
 }
 
 /* ---------- Liste ---------- */
 const filter = { text: "", art: "alle" };
-const CHIPS = [["alle", "Alle"], ["pfluecken", "Jetzt pflücken"], ["essen", "Jetzt genussreif"], ["frueh", "Frühe Äpfel"], ["lager", "Lageräpfel"], ["most", "Most"], ["apfel", "Äpfel"], ["birne", "Birnen"], ["kirsche", "Kirschen"], ["pflaume", "Pflaumen"], ["offen", "Ohne Sorte"]];
+const CHIPS = [["alle", "Alle"], ["pfluecken", "Jetzt pflücken"], ["essen", "Jetzt genussreif"], ["frueh", "Frühe Äpfel"], ["lager", "Lageräpfel"], ["most", "Most"], ["apfel", "Äpfel"], ["birne", "Birnen"], ["kirsche", "Kirschen"], ["pflaume", "Pflaumen"], ["andere", "Weitere"], ["offen", "Ohne Sorte"]];
 const GRUPPEN = { frueh: "Ab der Ernte essreif, müssen nicht lagern.", lager: "Halten gelagert bis Februar oder länger.", most: "In den Quellen für Most oder Apfelwein genannt." };
 const LISTENWAHL = [["", "Liste"], ["pflueckreife", "Pflückreife"], ["genussreife", "Genussreife"]];
 const listenwahl = jetzt => el("nav", { class: "wahl", "aria-label": "Ansicht" }, LISTENWAHL.map(([k, t]) => el("a", { href: "#/liste" + (k && "/" + k), "aria-current": k === jetzt ? "page" : null }, t)));
@@ -190,17 +219,17 @@ function ansichtListe(art) {
 /* ---------- Geschmackstafel ---------- */
 const SPALTEN = [["süß", s => s < 3], ["süß-sauer", s => s === 3], ["sauer", s => s > 3]];
 const ZEILEN = [["knackig", "oder sehr fest", f => f === 4], ["fest", "", f => f === 3], ["weicher", "locker, mürbe oder schmelzend", f => f === 1 || f === 2], ["Festigkeit unbekannt", "", f => !f]];
-const TAFELCHIPS = [["alle", "Alle"], ["essen", "Jetzt genussreif"], ["apfel", "Äpfel"], ["birne", "Birnen"], ["stein", "Kirschen und Pflaumen"]];
+const TAFELCHIPS = [["alle", "Alle"], ["essen", "Jetzt genussreif"], ["apfel", "Äpfel"], ["birne", "Birnen"], ["stein", "Steinobst"]];
 const trennbar = t => t.split(" ").flatMap((w, i) => [i ? " " : "", el("span", {}, w.replace(/([a-zäöüß]{4})(apfel|birne|kirsche|pflaume|renette|rambur|kalvill)\b/g, "$1\u00ad$2"))]); // erst vor dem Wort umbrechen, trennen nur an der Wortfuge
 const gross = t => t[0].toUpperCase() + t.slice(1);
 let tafelArt = "alle";
 function ansichtGeschmack(wahl) {
   const raster = el("div", { class: "raster" }), bogen = el("dialog", { class: "bogen", "aria-labelledby": "bogentitel" });
-  const passt = b => b.tafel && (tafelArt === "alle" || (tafelArt === "essen" ? imZeitraum(b.genussreife, JETZT) : tafelArt === "stein" ? b.art === "kirsche" || b.art === "pflaume" : b.art === tafelArt));
+  const passt = b => b.tafel && (tafelArt === "alle" || (tafelArt === "essen" ? imZeitraum(b.genussreife, JETZT) : tafelArt === "stein" ? ["kirsche", "pflaume"].includes(b.art) || b.obstart === "Pfirsich" : b.art === tafelArt));
   const merkeWahl = id => { history.replaceState(null, "", "#/geschmack" + (id ? "/" + id : "")); vorher = location.hash; };
-  const kachel = b => el("button", { type: "button", class: "kachel " + b.art, "data-id": b.id, onclick: () => oeffne(b.id) }, el("span", { class: "bild" }, b.kachel ? el("img", { src: b.kachel, alt: "", width: 264, height: 132, loading: "lazy" }) : el("i", {}, "kein Bild"), el("b", {}, b.kurz)), el("span", { class: "name" }, trennbar(b.titel)));
+  const kachel = b => el("button", { type: "button", class: "kachel " + b.art, "data-id": b.id, onclick: () => oeffne(b.id) }, el("span", { class: "bild" }, b.kachel ? el("img", { src: b.kachel, alt: "", width: 264, height: 132, loading: "lazy" }) : el("i", {}, "kein Bild"), el("b", {}, selbeSorte(b).map(x => x.kurz).join(" · "))), el("span", { class: "name" }, trennbar(b.titel)));
   const male = () => {
-    const l = baeume.filter(passt).sort((x, y) => x.tafel.s - y.tafel.s || (y.tafel.f || 0) - (x.tafel.f || 0) || x.id.localeCompare(y.id));
+    const l = baeume.filter(b => passt(b) && selbeSorte(b)[0] === b).sort((x, y) => x.tafel.s - y.tafel.s || (y.tafel.f || 0) - (x.tafel.f || 0) || x.id.localeCompare(y.id));
     raster.replaceChildren(...ZEILEN.map(([name, dazu, f]) => {
       const z = l.filter(b => f(b.tafel.f)); if (!z.length) return null;
       return el("section", { "aria-label": gross(name) }, el("h2", {}, gross(name), dazu && el("small", {}, " " + dazu)), el("div", { class: "zeile" }, SPALTEN.map(([sp, s]) => el("div", { class: "zelle", role: "group", "aria-label": `${name}, ${sp}` }, z.filter(b => s(b.tafel.s)).map(kachel)))));
@@ -208,11 +237,11 @@ function ansichtGeschmack(wahl) {
   };
   const nachbar = (x, von) => { const b = x.baum, d = unterschied(von, b.tafel); return el("li", {}, el("button", { type: "button", class: "nachbar", onclick: () => oeffne(b.id) }, el("span", { class: "kopfzeile" }, el("span", { class: "nr " + b.art }, b.kurz), el("span", { class: "text" }, el("strong", {}, b.titel), el("small", { class: "lang" }, d ? gross(d) : "Gleich eingeordnet"), imZeitraum(b.genussreife, JETZT) && el("small", { class: "jetzt" }, "Jetzt genussreif")), !b.quer && b.kachel && el("img", { class: "klein", src: b.kachel, alt: "", width: 92, height: 46 })), b.quer && querBild(b, true))); };
   function oeffne(id) {
-    const b = baum(id), t = b.tafel, nah = aehnliche(baeume, t, b.art).filter(x => x.baum !== b && x.baum.art === b.art).slice(0, 6); merkeWahl(id);
+    const b = baum(id), t = b.tafel, gleich = selbeSorte(b), nah = aehnliche(baeume, t, b.art).filter(({ baum: x }) => !gleich.includes(x) && x.art === b.art && selbeSorte(x)[0] === x).slice(0, 6); merkeWahl(id);
     bogen.replaceChildren(el("div", { class: "bogenkopf" }, el("h2", { id: "bogentitel" }, b.titel), el("button", { type: "button", class: "zu", "aria-label": "Schließen", onclick: () => bogen.close() }, "×")),
       ...[b.quer ? querBild(b, true) : b.bild && el("img", { class: "streifen frucht", src: b.bild.datei, alt: "" }), el("p", { class: "worte" }, gross([t.s_wort, t.f_wort || "Festigkeit nicht beschrieben"].join(" · "))), el("p", {}, b.geschmack), t.hinweis && el("p", { class: "leise" }, t.hinweis),
-        b.genussreife?.text && el("p", { class: "leise" }, `Genussreif: ${b.genussreife.text}`), el("a", { class: "knopf gross", href: "#/baum/" + b.id }, `Zum Baum ${b.kurz === "?" ? "" : b.kurz}`),
-        nah.length > 0 && [el("h3", {}, "Schmeckt ähnlich"), el("ul", { class: "nachbarn" }, nah.map(x => nachbar(x, t)))]].flat().filter(Boolean));
+        b.genussreife?.text && el("p", { class: "leise" }, `Genussreif: ${b.genussreife.text}`), gleich.map(x => el("a", { class: "knopf gross", href: "#/baum/" + x.id }, `Zum Baum ${x.kurz === "?" ? "" : x.kurz}`)),
+        nah.length > 0 && [el("h3", {}, "Schmeckt ähnlich"), el("ul", { class: "nachbarn" }, nah.map(x => nachbar(x, t)))]].flat(2).filter(Boolean));
     if (!bogen.open) bogen.showModal(); bogen.scrollTop = 0;
   }
   bogen.addEventListener("close", () => { if (bogen.isConnected) merkeWahl(null); });
@@ -221,9 +250,9 @@ function ansichtGeschmack(wahl) {
   const ohne = baeume.filter(b => !b.tafel).length;
   inhalt.replaceChildren(el("div", { class: "seite geschmack" }, el("h1", {}, "Was schmeckt dir?"), el("p", {}, "Tippe auf eine Sorte, um sie mit ähnlichen zu vergleichen."), chips,
     el("div", { class: "tafelkopf", "aria-hidden": "true" }, SPALTEN.map(([n]) => el("span", {}, gross(n)))), raster,
-    el("details", {}, el("summary", {}, "Wie genau ist das?"), el("p", {}, "Die Plätze sind eine grobe Einordnung nach den Worten der Quellen, keine Messwerte. In jedem Feld stehen die süßeren Sorten weiter oben."), el("p", {}, "Gemeint ist reifes, frisches Obst. Beim Lagern werden viele Äpfel milder und mürber, und Standort und Wetter machen auch etwas aus."), el("p", {}, `Schnittbilder: ${[...new Set(baeume.filter(b => b.quer?.urheber).map(b => `${b.quer.urheber} (${b.quer.lizenz})`))].join("; ")}. Auf der Tafel siehst du Ausschnitte, das ganze Bild und der Nachweis stehen auf der Baumseite.`), ohne > 0 && el("p", {}, `${ohne} Bäume fehlen, weil ihre Sorte oder ihr Geschmack nicht bekannt ist.`))), bogen);
+    el("details", {}, el("summary", {}, "Wie genau ist das?"), el("p", {}, "Die Plätze sind eine grobe Einordnung nach den Worten der Quellen, keine Messwerte. In jedem Feld stehen die süßeren Sorten weiter oben."), el("p", {}, "Gemeint ist reifes, frisches Obst. Beim Lagern werden viele Äpfel milder und mürber, und Standort und Wetter machen auch etwas aus."), el("p", {}, `Schnittbilder: ${[...new Set(baeume.filter(b => b.quer?.urheber).map(b => `${b.quer.urheber} (${b.quer.lizenz})`))].join("; ")}. Auf der Tafel siehst du Ausschnitte, das ganze Bild und der Nachweis stehen auf der Baumseite.`), ohne > 0 && el("p", {}, `${ohne} Bäume fehlen, weil sie nicht in diese Einteilung passen oder ihre Sorte nicht bekannt ist.`))), bogen);
   male();
-  if (wahl && baum(wahl)?.tafel) { oeffne(wahl); requestAnimationFrame(() => raster.querySelector(`[data-id="${CSS.escape(wahl)}"]`)?.scrollIntoView({ block: "center" })); } else if (wahl) merkeWahl(null);
+  if (wahl && baum(wahl)?.tafel) { oeffne(wahl); requestAnimationFrame(() => raster.querySelector(`[data-id="${CSS.escape(selbeSorte(baum(wahl))[0].id)}"]`)?.scrollIntoView({ block: "center" })); } else if (wahl) merkeWahl(null);
 }
 
 /* ---------- Baum ---------- */
@@ -236,30 +265,32 @@ function kalender(b) {
 }
 const BELEGT = { sorte: "Sortenname", synonyme: "andere Namen", mehrdeutig: "Mehrdeutigkeit", herkunft: "Herkunft", pflueckreife: "Pflückreife", genussreife: "Genussreife", geschmack: "Geschmack", verwendung: "Verwendung", besonderheiten: "Besonderheiten", obstart: "Obstart", tafel: "Platz auf der Geschmackstafel" };
 async function ansichtBaum(id) {
+  if (!baum(id) && UMZUG[id]) id = UMZUG[id];
   const b = baum(id);
   if (!b) { inhalt.replaceChildren(el("div", { class: "seite" }, el("h1", {}, "Diesen Baum gibt es nicht"), el("p", {}, el("a", { href: "#/liste" }, "Zur Liste aller Bäume")))); return; }
   const fotos = await speicher.fotosVon(id), neuLaden = () => ansichtBaum(id);
   const reif = imZeitraum(b.pflueckreife, JETZT) ? "Jetzt pflückreif" : imZeitraum(b.genussreife, JETZT) ? "Jetzt genussreif" : "";
   const zeile = (t, z) => z && el("div", {}, el("dt", {}, t), el("dd", {}, z));
+  const vomBaum = [zeile("Gepflanzt", b.gepflanzt && new Date(b.gepflanzt + "T12:00").toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" })), zeile("Pflege", b.pflege && b.pflege + " (laut Liste)")];
   const allergie = b.besonderheiten?.some(x => /allerg/i.test(x));
   inhalt.replaceChildren(el("article", { class: "baum", "data-id": b.id },
-    el("header", { class: "schild " + b.art },
+    el("header", { class: "schild " + b.art + (b.kurz.length > 3 ? " lang" : "") },
       el("a", { class: "zurueck", href: "#/ort", onclick: e => { if (history.length > 1 && vorher) { e.preventDefault(); history.back(); } } }, "‹ Zurück"),
-      el("p", { class: "grossnr" }, b.kurz), el("h1", {}, trennbar(b.titel)), b.synonyme?.length && el("p", { class: "auch" }, "auch: " + b.synonyme.join(", ")),
-      el("p", {}, [b.obstart === "unbekannt" ? null : b.obstart, b.platzText].filter(Boolean).join(" · ")), reif && el("p", { class: "reif" }, reif)),
+      el("p", { class: "grossnr" }, b.kurz), el("h1", {}, trennbar(b.titel)), b.synonyme?.length > 0 && el("p", { class: "auch" }, "auch: " + b.synonyme.join(", ")),
+      el("p", {}, [b.obstart === "unbekannt" || b.obstart === b.titel ? null : b.obstart, b.platzText].filter(Boolean).join(" · ")), reif && el("p", { class: "reif" }, reif)),
     bilderStreifen(b, fotos, neuLaden),
     el("div", { class: "seite" },
-      b.mehrdeutig?.length && el("section", { class: "mehrdeutig" }, el("h2", {}, b.mehrdeutig.length > 1 ? "Mehrdeutige Namen" : "Mehrdeutiger Name"), el("ul", {}, b.mehrdeutig.map(m => el("li", {}, el("strong", {}, `„${m.name}“`), " ", m.text)))),
+      b.mehrdeutig?.length > 0 && el("section", { class: "mehrdeutig" }, el("h2", {}, b.mehrdeutig.length > 1 ? "Mehrdeutige Namen" : "Mehrdeutiger Name"), el("ul", {}, b.mehrdeutig.map(m => el("li", {}, el("strong", {}, `„${m.name}“`), " ", m.text)))),
       b.benannt ? [
         (b.pflueckreife || b.genussreife) && el("section", {}, el("dl", { class: "reife" }, el("div", { class: "pf" }, el("dt", {}, "Pflückreife"), el("dd", {}, b.pflueckreife?.text || "keine Angabe gefunden")), el("div", { class: "ge" }, el("dt", {}, "Genussreife"), el("dd", {}, b.genussreife?.text || "keine Angabe gefunden"))), kalender(b)),
-        el("dl", { class: "fakten" }, zeile("Geschmack", b.geschmack && [b.geschmack, b.tafel && el("a", { class: "aehnlich", href: "#/geschmack/" + b.id }, "Was schmeckt ähnlich?")]), zeile("Gut für", b.verwendung?.join(", ")), zeile("Herkunft", b.herkunft)), querBereich(b),
-        b.besonderheiten?.length && el("section", {}, el("h2", {}, "Besonderheiten"), el("ul", {}, b.besonderheiten.map(x => el("li", {}, x))), allergie && el("p", { class: "leise" }, "Angaben zu Allergien stammen aus Erfahrungsberichten und sind keine medizinische Auskunft.")),
-        !b.geschmack && el("p", {}, "Zu dieser Sorte sind noch keine Infos hinterlegt.")
-      ] : el("p", {}, "Dieser Baum steht auf dem Luftbild, aber nicht auf der Sortenliste. Wenn du die Sorte kennst, trag sie unten ein."),
+        el("dl", { class: "fakten" }, zeile("Geschmack", b.geschmack && [b.geschmack, b.tafel && el("a", { class: "aehnlich", href: "#/geschmack/" + b.id }, "Was schmeckt ähnlich?")]), zeile("Gut für", b.verwendung?.join(", ")), zeile("Herkunft", b.herkunft), vomBaum), querBereich(b),
+        b.besonderheiten?.length > 0 && el("section", {}, el("h2", {}, "Besonderheiten"), el("ul", {}, b.besonderheiten.map(x => el("li", {}, x))), allergie && el("p", { class: "leise" }, "Angaben zu Allergien stammen aus Erfahrungsberichten und sind keine medizinische Auskunft.")),
+        !b.geschmack && !b.pflueckreife && el("p", {}, "Zu dieser Sorte sind noch keine Infos hinterlegt.")
+      ] : [el("p", {}, b.gelistet ? "Auf der Liste steht dieser Baum nur als „veredelt“, ohne Sortenname." : "Dieser Baum steht nicht auf der Sortenliste.", " Wenn du die Sorte kennst, trag sie unten ein."), el("dl", { class: "fakten" }, vomBaum)],
       fotoBereich(b, fotos, neuLaden), notizBereich(b), pruefBereich(b, neuLaden),
-      b.quellen?.length && el("details", {}, el("summary", {}, "Quellen und offene Punkte"),
-        el("ul", { class: "quellen" }, b.quellen.map(q => { const u = sichereUrl(q.url); return el("li", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, q.titel || u) : q.titel, q.felder?.length && el("small", {}, "Belegt: " + q.felder.map(f => BELEGT[f] || f).join(", "))); })),
-        b.unsicher?.length && [el("p", {}, "Unsicher oder widersprüchlich:"), el("ul", {}, b.unsicher.map(x => el("li", {}, x)))]))));
+      b.quellen?.length > 0 && el("details", {}, el("summary", {}, "Quellen und offene Punkte"),
+        el("ul", { class: "quellen" }, b.quellen.map(q => { const u = sichereUrl(q.url); return el("li", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, q.titel || u) : q.titel, q.felder?.length > 0 && el("small", {}, "Belegt: " + q.felder.map(f => BELEGT[f] || f).join(", "))); })),
+        b.unsicher?.length > 0 && [el("p", {}, "Unsicher oder widersprüchlich:"), el("ul", {}, b.unsicher.map(x => el("li", {}, x)))]))));
 }
 
 const bildnachweis = (q, vor) => { if (!q.urheber) return null; const u = sichereUrl(q.seite), l = sichereUrl(q.lizenzUrl), a = (h, t) => h ? el("a", { href: h, target: "_blank", rel: "noopener noreferrer" }, t) : t; return el("small", {}, vor, a(u, q.urheber), ", ", a(l, q.lizenz), q.bearbeitet && ", " + q.bearbeitet); };
@@ -311,22 +342,22 @@ function notizBereich(b) {
 }
 function pruefBereich(b, neuLaden) {
   const s = async f => { await speicher.aendere(b.id, f); await ladeBaeume(); spaeterAbgleichen(); neuLaden(); }, wahl = el("div", { hidden: sorteOffen !== b.id }); sorteOffen = null;
-  const pos = ortung.pos, da = pos && abstand(pos, b) < 30;
+  const pos = ortung.pos, ohneStelle = b.lat == null, da = pos && !ohneStelle && abstand(pos, b) < 30;
   const sorten = [...basis.values()].filter(x => x.sorte).sort((a, c) => a.sorte.localeCompare(c.sorte, "de"));
   const aus = el("select", { "aria-label": "Sorte aus der Liste" }, el("option", { value: "" }, "Sorte von der Liste wählen"), sorten.map(x => el("option", { value: x.id, selected: b.e.sorteVon === x.id }, `${x.sorte} (${x.id})`)));
   const frei = el("input", { type: "text", maxlength: 80, value: b.e.sorteFrei || "", placeholder: "oder anderen Namen eintragen", "aria-label": "Anderer Sortenname" });
-  const art = el("select", { "aria-label": "Obstart" }, ["Apfel", "Birne", "Pflaume", "Süßkirsche", "Sauerkirsche", "unbekannt"].map(a => el("option", { selected: a === (b.e.obstart || "Apfel") }, a)));
+  const art = el("select", { "aria-label": "Obstart" }, ["Apfel", "Birne", "Pflaume", "Süßkirsche", "Sauerkirsche", "Pfirsich", "Quitte", "Walnuss", "Esskastanie", "Mispel", "Speierling", "unbekannt"].map(a => el("option", { selected: a === (b.e.obstart || "Apfel") }, a)));
   wahl.append(el("div", { class: "felder" }, aus, frei, art), el("div", { class: "knoepfe" }, el("button", { type: "button", class: "gross", onclick: () => {
     const n = frei.value.trim(); if (!n && !aus.value) return melde("Wähle eine Sorte oder trage einen Namen ein.");
     s(n ? { sorteFrei: n, obstart: art.value, sorteVon: null, bestaetigt: new Date().toISOString() } : { sorteVon: aus.value, sorteFrei: null, obstart: null, bestaetigt: new Date().toISOString() }); melde("Sorte gespeichert");
   } }, "Sorte speichern")));
   const ok = b.e.bestaetigt && b.benannt;
-  const satz = ok ? `Vor Ort geprüft am ${new Date(b.e.bestaetigt).toLocaleDateString("de-DE")}.` : !b.benannt ? "Sorte noch nicht bekannt." : b.zuordnung === "unsicher" ? `Noch nicht vor Ort geprüft, und hier besonders unsicher: ${b.zuordnung_grund}.` : "Noch nicht vor Ort geprüft. Der Platz ist aus Liste und Luftbild abgeleitet.";
-  return el("section", { class: "pruefen" + (ok ? " ok" : "") }, el("h2", {}, "Steht hier wirklich dieser Baum?"), el("p", {}, satz, b.geaendert && b.listenname ? ` Auf der Liste steht hier „${b.listenname}“.` : ""),
+  const satz = ohneStelle ? "Wo dieser Baum steht, ist noch nicht eingetragen. Geh hin und tippe auf „Stelle eintragen“." : ok ? `Vor Ort geprüft am ${new Date(b.e.bestaetigt).toLocaleDateString("de-DE")}.` : !b.benannt ? "Sorte noch nicht bekannt." : b.zuordnung === "unsicher" ? `Noch nicht vor Ort geprüft, und hier besonders unsicher: ${b.zuordnung_grund}.` : "Noch nicht vor Ort geprüft. Der Platz ist aus Liste und Luftbild abgeleitet.";
+  return el("section", { class: "pruefen" + (ok ? " ok" : "") }, el("h2", {}, ohneStelle ? "Stelle fehlt noch" : "Steht hier wirklich dieser Baum?"), el("p", {}, satz, b.geaendert && b.listenname ? ` Auf der Liste steht hier „${b.listenname}“.` : ""),
     el("div", { class: "knoepfe" },
-      !ok && b.benannt && el("button", { type: "button", onclick: () => { s({ bestaetigt: new Date().toISOString() }); melde("Danke, als geprüft gemerkt"); } }, "Ja, stimmt"),
+      !ok && !ohneStelle && b.benannt && el("button", { type: "button", onclick: () => { s({ bestaetigt: new Date().toISOString() }); melde("Danke, als geprüft gemerkt"); } }, "Ja, stimmt"),
       el("button", { type: "button", onclick: () => { wahl.hidden = !wahl.hidden; } }, b.benannt ? "Andere Sorte" : "Sorte eintragen"),
-      el("button", { type: "button", onclick: () => { platzieren = { id: b.id }; location.hash = "#/ort"; setTimeout(() => karte.zeige(b, 2)); } }, "Position ändern"),
+      el("button", { type: "button", onclick: () => { platzieren = { id: b.id }; location.hash = "#/ort"; setTimeout(() => ohneStelle ? karte.zeigeBlock() : karte.zeige(b, 2)); } }, ohneStelle ? "Stelle eintragen" : "Position ändern"),
       da && el("button", { type: "button", onclick: () => melde(ortung.gleicheAb(b) ? "GPS für 20 Minuten abgeglichen" : "Dafür bist du zu weit weg") }, "Ich stehe hier: GPS abgleichen"),
       (b.geaendert || b.verschoben) && !b.e.neu && zurueckKnopf(b), entfernKnopf(b)), wahl,
     b.e.gps && el("p", { class: "leise" }, `Position per GPS gemessen, auf etwa ${b.e.gps} m genau.`));
@@ -356,7 +387,7 @@ async function ansichtMehr() {
     entfernte.length > 0 && el("section", {}, el("h2", {}, "Entfernte Bäume"), el("ul", { class: "entfernt" }, entfernte.map(b => el("li", {}, el("span", {}, `${b.titel} (${b.gelistet ? b.kurz : b.id})`), el("button", { type: "button", onclick: async () => { await speicher.aendere(b.id, { entfernt: null }); await ladeBaeume(); spaeterAbgleichen(); melde("Wieder da"); ansichtMehr(); } }, "Zurückholen"))))),
     el("section", {}, el("h2", {}, "Schilder mit QR-Code"), el("p", {}, "Am sichersten erkennt man einen Baum an einem Schild. Der Code öffnet direkt die richtige Seite."), el("a", { class: "knopf", href: "#/schilder" }, "Schilder drucken")),
     el("section", {}, el("h2", {}, "Zu Hause ausprobieren"), el("p", {}, ortung.demo ? "Der Demo-Standort ist an." : "Tu so, als stündest du auf der Wiese."),
-      el("button", { type: "button", onclick: () => { if (ortung.demo) { ortung.stopp(); ansichtMehr(); } else { const b = baeume[Math.floor(Math.random() * 41)]; ortung.demoAn({ lat: b.lat + 1.5e-5, lon: b.lon - 1e-5, acc: 5 }); location.hash = "#/ort"; } } }, ortung.demo ? "Demo beenden" : "Demo-Standort einschalten")),
+      el("button", { type: "button", onclick: () => { if (ortung.demo) { ortung.stopp(); ansichtMehr(); } else { const l = baeume.filter(x => x.lat != null), b = l[Math.floor(Math.random() * l.length)]; ortung.demoAn({ lat: b.lat + 1.5e-5, lon: b.lon - 1e-5, acc: 5 }); location.hash = "#/ort"; } } }, ortung.demo ? "Demo beenden" : "Demo-Standort einschalten")),
     el("section", {}, el("h2", {}, "Aufs Handy legen"), el("p", {}, "iPhone: Teilen, dann „Zum Home-Bildschirm“. Android: Menü, dann „App installieren“. Nach dem ersten Öffnen läuft die Seite auch ohne Netz.")),
     ortung.abgleich && el("section", {}, el("h2", {}, "GPS-Abgleich"), el("button", { type: "button", onclick: () => { ortung.abgleichWeg(); ansichtMehr(); } }, "Abgleich verwerfen")),
     el("p", { class: "leise" }, `Karte: ${daten.karte.quelle}. Datenstand ${new Date(daten.stand).toLocaleDateString("de-DE")}.`)));
@@ -399,7 +430,7 @@ async function zeige() {
 async function start() {
   try {
     const a = await fetch("daten/baeume.json"); if (!a.ok) throw new Error("HTTP " + a.status); daten = await a.json();
-    basis = new Map(daten.baeume.map(b => [b.id, b])); daten.mitte = { lat: daten.karte.lat0, lon: daten.karte.lon0 }; await ladeBaeume(); await korrigiereEinmal();
+    basis = new Map(daten.baeume.map(b => [b.id, b])); daten.mitte = { lat: daten.karte.lat0, lon: daten.karte.lon0 }; await ladeBaeume(); await korrigiereEinmal(); if (await zieheUm()) melde("Deine Einträge sind an die neue Baumliste angepasst.");
     if (param.get("demo")) { const [lat, lon, acc] = param.get("demo").split(",").map(Number); if (isFinite(lat) && isFinite(lon)) ortung.demoAn({ lat, lon, acc: acc || 5 }); }
     addEventListener("hashchange", zeige); await zeige(); addEventListener("online", () => abgleichen()); abgleichen();
   } catch (x) { console.error(x); inhalt.replaceChildren(el("div", { class: "seite" }, el("h1", {}, "Die Seite konnte nicht laden"), el("p", {}, "Prüfe die Verbindung und lade neu. Im privaten Modus sperren manche Browser den Speicher, dann hilft ein normales Fenster."))); }

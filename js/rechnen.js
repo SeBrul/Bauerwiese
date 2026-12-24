@@ -27,7 +27,7 @@ export function vonPixel(k, px, py) {
 export function kandidaten(baeume, pos, kurs = null) {
   const ziel = kurs == null ? pos : verschiebe(pos, 2.5 * Math.sin(kurs * rad), 2.5 * Math.cos(kurs * rad));
   const s2 = (Math.max(pos.acc || 5, 2) / 1.51) ** 2 + 1 + (kurs == null ? 1.5 : 0.5);
-  const l = baeume.map(b => ({ baum: b, m: abstand(pos, b), grad: richtung(pos, b), w: Math.exp(-(abstand(ziel, b) ** 2) / (2 * s2)) }));
+  const l = baeume.filter(b => b.lat != null).map(b => ({ baum: b, m: abstand(pos, b), grad: richtung(pos, b), w: Math.exp(-(abstand(ziel, b) ** 2) / (2 * s2)) }));
   const summe = l.reduce((s, k) => s + k.w, 0);
   for (const k of l) k.p = summe > 1e-12 ? k.w / summe : 0;
   return l.sort((a, b) => b.w - a.w || a.m - b.m);

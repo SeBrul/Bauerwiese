@@ -3,20 +3,32 @@
  "stand": "2026-12-24",
  "karte": {
   "bild": "daten/luftbild.jpg",
-  "breite": 1040,
-  "hoehe": 1200,
+  "breite": 1240,
+  "hoehe": 1720,
+  "start": [
+   510,
+   1165,
+   760,
+   960
+  ],
+  "alles": [
+   663,
+   812,
+   1066,
+   1667
+  ],
   "m_pro_px": 0.1,
-  "lon0": 9.357971283082314,
-  "lat0": 50.3215664925771,
+  "lon0": 9.358113510525163,
+  "lat0": 50.32179988783561,
   "ax": [
-   711876.631608,
-   -5346.701883,
-   519.999981
+   711873.143276,
+   -5348.844538,
+   619.999951
   ],
   "ay": [
-   -3423.131305,
-   -1111903.631955,
-   599.997937
+   -3424.486191,
+   -1111903.673539,
+   859.997053
   ],
   "quelle": "Geobasisdaten © Hessische Verwaltung für Bodenmanagement und Geoinformation, DOP20 (Ausschnitt, skaliert)"
  },
@@ -27,13 +39,14 @@
    "lon": 9.3577429,
    "px": [
     355.6,
-    211.0
+    731.0
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 1,
    "platz": 1,
    "listenname": "Topas Apfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Topaz",
    "obstart": "Apfel",
@@ -138,13 +151,14 @@
    "lon": 9.3578901,
    "px": [
     460.2,
-    187.8
+    707.8
    ],
    "bilder": 1,
    "gelistet": true,
    "reihe": 1,
    "platz": 2,
    "listenname": "Große-Schwarze Knorbelkirsche",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Große Schwarze Knorpelkirsche",
    "obstart": "Süßkirsche",
@@ -240,13 +254,14 @@
    "lon": 9.3580679,
    "px": [
     587.0,
-    221.6
+    741.6
    ],
    "bilder": 2,
    "gelistet": true,
    "reihe": 1,
    "platz": 3,
    "listenname": "rote-Sternrenette",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "unsicher",
    "zuordnung_grund": "steht direkt an der Hütte, leicht abseits der Reihe",
    "sorte": "Rote Sternrenette",
@@ -370,13 +385,14 @@
    "lon": 9.3581918,
    "px": [
     675.2,
-    222.2
+    742.2
    ],
    "bilder": 1,
    "gelistet": true,
    "reihe": 1,
    "platz": 4,
    "listenname": "Morellenfeuer Sauerkirsche",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Morellenfeuer",
    "obstart": "Sauerkirsche",
@@ -469,13 +485,14 @@
    "lon": 9.3577091,
    "px": [
     332.0,
-    319.4
+    839.4
    ],
    "bilder": 2,
    "gelistet": true,
    "reihe": 2,
    "platz": 1,
-   "listenname": "Josehine von Mecheln-Birne",
+   "listenname": "Josephine von Mecheln-Birne",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "unsicher",
    "zuordnung_grund": "junger Baum, in einem Luftbild nicht zu sehen",
    "sorte": "Josephine von Mecheln",
@@ -572,13 +589,14 @@
    "lon": 9.3579109,
    "px": [
     475.4,
-    289.2
+    809.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 2,
    "platz": 2,
    "listenname": "Heuchelheimer-Schneeapfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Heuchelheimer Schneeapfel",
    "obstart": "Apfel",
@@ -679,13 +697,14 @@
    "lon": 9.3580349,
    "px": [
     564.0,
-    339.2
+    859.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 2,
    "platz": 3,
    "listenname": "Roter-Eiserapfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Roter Eiserapfel",
    "obstart": "Apfel",
@@ -833,17 +852,19 @@
    "lon": 9.3581822,
    "px": [
     668.6,
-    285.2
+    805.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 2,
    "platz": 4,
-   "listenname": "Geflammter-Kardinal",
+   "listenname": "Geflammter-Kardinal (Klapper-Apfel)",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Geflammter Kardinal",
    "obstart": "Apfel",
    "synonyme": [
+    "Klapper-Apfel",
     "Geflammter Weißer Kardinal",
     "Bischofsmütze",
     "Falscher Gravensteiner",
@@ -912,7 +933,8 @@
    ],
    "unsicher": [
     "Pflückreife: LWG Anfang/Mitte Oktober, Kühkopf Mitte September.",
-    "Erstbeschreibung/Erwähnung: 1762, 1766 bzw. 1801 je nach Quelle."
+    "Erstbeschreibung/Erwähnung: 1762, 1766 bzw. 1801 je nach Quelle.",
+    "„Klapper-Apfel“ steht nur auf der Liste, in den Quellen kommt der Name nicht vor."
    ],
    "mehrdeutig": [
     {
@@ -951,147 +973,96 @@
    "lon": 9.3582855,
    "px": [
     742.2,
-    313.6
+    833.6
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 2,
    "platz": 5,
-   "listenname": "Winterrambur",
+   "listenname": "Alzenauer Roter Rambur",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
-   "sorte": "Winterrambur",
+   "sorte": "Alzenauer Roter Rambur",
    "obstart": "Apfel",
    "synonyme": [
-    "Rheinischer Winterrambur",
-    "Jägerapfel",
-    "Teuringer",
-    "Menznauer Jäger",
-    "Rambur d'Hiver"
+    "Eisenburger"
    ],
-   "herkunft": "Zufallssämling unbekannter Herkunft, evtl. Benelux; um 1650 bekannt",
+   "herkunft": "alte Lokalsorte aus dem Raum Alzenau und Freigericht; der ursprüngliche Name ist verloren gegangen",
    "pflueckreife": {
-    "text": "Mitte bis Ende Oktober",
-    "von": "10-2",
-    "bis": "10-3"
+    "text": "Ende September",
+    "von": "09-3",
+    "bis": "09-3"
    },
    "genussreife": {
-    "text": "Dezember bis März",
-    "von": "12-1",
-    "bis": "03-2"
+    "text": "November bis Dezember",
+    "von": "11-1",
+    "bis": "12-3"
    },
-   "geschmack": "Säuerlich bis süßlich, nur schwach gewürzt; entfaltet sein Aroma besonders beim Backen.",
+   "geschmack": "Saftig, mild süß mit feiner Säure und zurückhaltendem Aroma.",
    "verwendung": [
+    "Kochen",
     "Backen",
-    "Bratapfel",
-    "Dörren",
+    "Apfelmus",
     "Saft",
-    "Tafelobst nach Lagerung"
+    "Tafelobst"
    ],
    "besonderheiten": [
-    "Sehr großer, flachrunder, oft schiefer und kantiger Apfel.",
-    "Triploid: kein geeigneter Befruchter.",
-    "Anfällig für Mehltau und Obstbaumkrebs, kaum für Schorf.",
-    "Wahrscheinlich dieselbe Sorte wie Baum 6-4 ('Rheinischer Winterrambur') – an den Früchten vergleichen."
+    "Große bis sehr große, flachkugelige Früchte, gelbgrün mit rötlichen Streifen.",
+    "Robuste alte Sorte aus der Region.",
+    "Enthält viele Polyphenole."
    ],
    "quellen": [
     {
-     "url": "https://de.wikipedia.org/wiki/Rheinischer_Winterrambur",
-     "titel": "Wikipedia: Rheinischer Winterrambur",
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
      "felder": [
       "synonyme",
-      "herkunft",
       "pflueckreife",
       "genussreife",
+      "herkunft",
+      "verwendung",
+      "besonderheiten",
+      "mehrdeutig"
+     ]
+    },
+    {
+     "url": "https://biobaumversand.de/Apfelbaum-Alzenauer-Rambur/002387161238272",
+     "titel": "Biobaumversand: Alzenauer Rambur",
+     "felder": [
       "geschmack",
       "verwendung",
       "besonderheiten",
-      "mehrdeutig",
       "tafel"
      ]
     },
     {
-     "url": "https://www.obstsorten-bw.de/fileadmin/Dateien/Sortenbeschreibungen/Rheinischer-Winterrambur_KOB.pdf",
-     "titel": "Obstsorten-BW (KOB): Rheinischer Winterrambur",
+     "url": "https://www.pomologen-verein.de/media/user_upload/Landesgruppen/Hessen/Leseprobe_Obstsorten_Hessen_6.pdf",
+     "titel": "Pomologen-Verein: Erhaltenswerte Obstsorten für Hessen (Leseprobe)",
      "felder": [
       "synonyme",
       "herkunft",
-      "geschmack",
-      "besonderheiten",
-      "tafel"
-     ]
-    },
-    {
-     "url": "https://streuobst-koeln.nabu-bslk.de/wissen/steckbriefe/rheinischer-winterrambur/",
-     "titel": "NABU Köln: Rheinischer Winterrambur",
-     "felder": [
-      "synonyme",
-      "pflueckreife",
-      "genussreife",
-      "besonderheiten",
-      "tafel"
-     ]
-    },
-    {
-     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
-     "titel": "LWG Bayern: Sortenschildchen Apfel",
-     "felder": [
-      "pflueckreife",
       "genussreife"
-     ]
-    },
-    {
-     "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
-     "titel": "Hessen, Schatzinsel Kühkopf: Apfelsorten des Naturschutzgebietes",
-     "felder": [
-      "synonyme",
-      "tafel"
      ]
     }
    ],
    "unsicher": [
-    "Deutung: 'Winterrambur' als Kurzform des Rheinischen Winterrambur. Keine Quelle kann das für diesen Baum beweisen; die Liste führt 6-4 getrennt.",
-    "Alternative: ein anderer Rambur (z. B. Eifeler Rambur, der früher auch 'Winterrambur' geheißen haben soll – nur Suchtreffer, Seite nicht geöffnet).",
-    "Laut NABU gibt es zwei unterschiedliche Typen der Sorte."
+    "Genussreife: LWG November/Dezember, Pomologen-Verein Hessen Oktober bis Dezember, Biobaumversand ab September und gekühlt bis ins Frühjahr.",
+    "Herkunft: Die Baumschule Junker vermutet den Eisenburger ursprünglich in Eisenburg bei Memmingen.",
+    "Auf der älteren Liste stand hier „Winterrambur“."
    ],
    "mehrdeutig": [
     {
-     "name": "Winterrambur",
-     "text": "ist meist der Rheinische Winterrambur. Der steht auch als Baum 6-4 auf der Liste, und alle Namen hier gelten auch für ihn. Vermutlich ist es dieselbe Sorte."
+     "name": "Rambur",
+     "text": "steckt in vielen Apfelnamen. Der Lohrer Rambur (Baum 4-4) und der Rheinische Winterrambur (Baum 6-4) sind andere Sorten."
     }
    ],
    "tafel": {
-    "s": 4,
-    "s_wort": "säuerlich",
-    "f": 3,
-    "f_wort": "fest",
-    "hinweis": "Wikipedia nennt ihn süßlich und säurearm, drei andere Quellen säuerlich."
+    "s": 3,
+    "s_wort": "mild süß mit feiner Säure",
+    "f": 2,
+    "f_wort": "mittelfest"
    },
-   "gruppen": [
-    "lager"
-   ],
-   "bild": {
-    "datei": "bilder/2-5.jpg",
-    "b": 800,
-    "h": 604,
-    "bearbeitet": "verkleinert",
-    "urheber": "Frank C. Müller, Frankfurt am Main",
-    "lizenz": "CC BY-SA 4.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "seite": "https://commons.wikimedia.org/wiki/File:Apfel_mit_Schnitt_Winterrambour_(fcm).jpg",
-    "hinweis": "Rheinischer Winterrambur, vermutlich dieselbe Sorte."
-   },
-   "kachel": "bilder/2-5_t.jpg",
-   "quer": {
-    "datei": "bilder/2-5_q.jpg",
-    "b": 800,
-    "h": 604,
-    "urheber": "Frank C. Müller, Frankfurt am Main",
-    "lizenz": "CC BY-SA 4.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "seite": "https://commons.wikimedia.org/wiki/File:Apfel_mit_Schnitt_Winterrambour_(fcm).jpg",
-    "bearbeitet": "verkleinert",
-    "massstab": "Das Lineal im Bild zeigt Zentimeter."
-   }
+   "gruppen": []
   },
   {
    "id": "3-1",
@@ -1099,13 +1070,14 @@
    "lon": 9.3576592,
    "px": [
     297.2,
-    454.6
+    974.6
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 3,
    "platz": 1,
    "listenname": "Cox-Orange",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Cox Orange",
    "obstart": "Apfel",
@@ -1214,13 +1186,14 @@
    "lon": 9.3578545,
    "px": [
     436.0,
-    398.2
+    918.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 3,
    "platz": 2,
    "listenname": "Kaiser-Wilhelm-Apfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Kaiser Wilhelm",
    "obstart": "Apfel",
@@ -1335,13 +1308,14 @@
    "lon": 9.3580164,
    "px": [
     551.4,
-    462.2
+    982.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 3,
    "platz": 3,
    "listenname": "Minister von Hammerstein",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Minister von Hammerstein",
    "obstart": "Apfel",
@@ -1457,133 +1431,123 @@
    "lon": 9.3581642,
    "px": [
     656.4,
-    405.2
+    925.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 3,
    "platz": 4,
-   "listenname": "Seestermüher Zitronenapfel (Goldgelbe Renette)",
-   "zuordnung": "unsicher",
-   "zuordnung_grund": "sehr kleiner Baum, evtl. Nachpflanzung",
-   "sorte": "Seestermüher Zitronenapfel",
+   "listenname": "Brettacher",
+   "gepflanzt": "2022-11-02",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Brettacher",
    "obstart": "Apfel",
    "synonyme": [
-    "Goldgelbe Renette",
-    "Kohlapfel",
-    "Zitronenapfel"
+    "Brettacher Gewürzapfel",
+    "Brettacher Sämling"
    ],
-   "herkunft": "Zufallssämling aus der Seestermüher Marsch (Schleswig-Holstein), um 1930",
+   "herkunft": "Brettach bei Heilbronn, Zufallssämling, gefunden Anfang des 20. Jahrhunderts",
    "pflueckreife": {
-    "text": "Mitte September bis Mitte Oktober",
-    "von": "09-2",
-    "bis": "10-2"
+    "text": "Mitte bis Ende Oktober",
+    "von": "10-2",
+    "bis": "10-3"
    },
    "genussreife": {
-    "text": "Oktober bis Januar",
-    "von": "10-1",
-    "bis": "01-1"
+    "text": "Dezember bis April",
+    "von": "12-1",
+    "bis": "04-3"
    },
-   "geschmack": "Saftig und süßsäuerlich.",
+   "geschmack": "Sehr saftig, eher säuerlich und erfrischend, nach dem Lagern leicht gewürzt.",
    "verwendung": [
-    "Tafelobst",
+    "Backen",
+    "Kochen",
     "Most",
-    "Wirtschaftsapfel",
-    "Backen"
+    "Tafelobst"
    ],
    "besonderheiten": [
-    "Große bis sehr große Früchte, die von grüngelb zu zitronengelb werden, an der Stielgrube oft berostet.",
-    "Robust gegen Krankheiten und sehr reich tragend.",
-    "Seltene norddeutsche Regionalsorte, 2007 'Streuobstsorte des Jahres'."
+    "Sehr große Früchte mit dicker Wachsschicht, dadurch lange haltbar.",
+    "Reift erst im Lager richtig aus.",
+    "Robuster Baum, als Pollenspender ungeeignet (triploid).",
+    "Laut Erfahrungsberichten bei Apfelallergie eher gut verträglich (keine Garantie, nur 15 Meldungen)."
    ],
    "quellen": [
     {
-     "url": "https://de.wikipedia.org/wiki/Seesterm%C3%BCher_Zitronenapfel",
-     "titel": "Wikipedia: Seestermüher Zitronenapfel",
-     "felder": [
-      "synonyme",
-      "herkunft",
-      "pflueckreife",
-      "genussreife",
-      "geschmack",
-      "verwendung",
-      "besonderheiten",
-      "tafel"
-     ]
-    },
-    {
      "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
-     "titel": "LWG Bayern: Sortenschildchen Apfel",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
      "felder": [
       "pflueckreife",
       "genussreife",
+      "herkunft",
       "verwendung",
-      "besonderheiten",
-      "mehrdeutig"
+      "besonderheiten"
      ]
     },
     {
-     "url": "https://www.plantura.garden/obst/apfelsorten/seestermueher-zitronenapfel",
-     "titel": "Plantura: Seestermüher Zitronenapfel",
+     "url": "https://de.wikipedia.org/wiki/Brettacher",
+     "titel": "Wikipedia: Brettacher",
      "felder": [
       "synonyme",
       "herkunft",
-      "geschmack",
+      "pflueckreife",
       "genussreife",
+      "geschmack",
+      "verwendung",
       "besonderheiten",
       "tafel"
      ]
     },
     {
-     "url": "https://de.wikipedia.org/wiki/Kohlapfel",
-     "titel": "Wikipedia: Kohlapfel",
+     "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+     "titel": "Stadt Walldorf: Apfelsorten",
      "felder": [
-      "mehrdeutig"
+      "geschmack",
+      "pflueckreife",
+      "genussreife",
+      "tafel"
      ]
     },
     {
-     "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
-     "titel": "Hessen, Schatzinsel Kühkopf: Apfelsorten des Naturschutzgebietes",
+     "url": "https://www.bund-lemgo.de/apfelallergie.html",
+     "titel": "BUND Lemgo: Apfelallergie",
      "felder": [
-      "mehrdeutig"
+      "besonderheiten"
      ]
     }
    ],
    "unsicher": [
-    "Synonym 'Goldgelbe Renette' ist belegt (Wikipedia, Plantura).",
-    "'Zitronenapfel' allein ist mehrdeutig; der 'Holsteiner Zitronenapfel' ist laut LWG eine andere Sorte.",
-    "Pflückreife: LWG Mitte September, Wikipedia Oktober; Lager: LWG nur bis Oktober, Wikipedia bis Januar."
-   ],
-   "mehrdeutig": [
-    {
-     "name": "Kohlapfel",
-     "text": "heißen auch der Rote Eiserapfel (Baum 2-3) und der Braune Matapfel."
-    },
-    {
-     "name": "Zitronenapfel",
-     "text": "heißt auch der Gelbe Edelapfel. Der Holsteiner Zitronenapfel ist wieder eine andere Sorte."
-    }
+    "Entdeckung: LWG um 1900, Walldorf um 1908, Wikipedia bekannt seit 1911.",
+    "Genussreife: Walldorf ab Ende November, Wikipedia ab etwa Weihnachten.",
+    "Auf der älteren Liste stand hier ein anderer Apfel; dieser Baum wurde 2022 gepflanzt."
    ],
    "tafel": {
-    "s": 3,
-    "s_wort": "süß-säuerlich",
-    "f": 3,
-    "f_wort": "fest"
+    "s": 4,
+    "s_wort": "säuerlich, erfrischend"
    },
    "gruppen": [
-    "most"
+    "most",
+    "lager"
    ],
    "bild": {
     "datei": "bilder/3-4.jpg",
     "b": 800,
-    "h": 396,
+    "h": 533,
     "bearbeitet": "verkleinert",
-    "urheber": "joergens.mi",
-    "lizenz": "CC BY-SA 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "seite": "https://commons.wikimedia.org/wiki/File:Seesterm%C3%BCher_Zitronenapfel_jm55089.jpg"
+    "urheber": "Sven Teschke",
+    "lizenz": "CC BY-SA 3.0 de",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "seite": "https://commons.wikimedia.org/wiki/File:Malus_Brettacher_4532.jpg"
    },
-   "kachel": "bilder/3-4_t.jpg"
+   "kachel": "bilder/3-4_t.jpg",
+   "quer": {
+    "datei": "bilder/3-4_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Brettacher_Samling,_National_Fruit_Collection_(acc._1951-165).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
+   }
   },
   {
    "id": "3-5",
@@ -1591,13 +1555,14 @@
    "lon": 9.3582807,
    "px": [
     739.4,
-    423.4
+    943.4
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 3,
    "platz": 5,
    "listenname": "Pilot Apfel",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Pilot",
    "obstart": "Apfel",
@@ -1684,122 +1649,352 @@
    }
   },
   {
-   "id": "4-1",
-   "lat": 50.3215667,
-   "lon": 9.3576131,
+   "id": "3-0a",
+   "lat": 50.3216911,
+   "lon": 9.3575185,
    "px": [
-    265.0,
-    601.0
+    197.0,
+    983.0
    ],
-   "bilder": 1,
+   "bilder": 2,
    "gelistet": true,
-   "reihe": 4,
-   "platz": 1,
-   "listenname": "Große grüne Reneklode",
-   "zuordnung": "unsicher",
-   "zuordnung_grund": "sehr kleiner Baum, evtl. Nachpflanzung",
-   "sorte": "Große Grüne Reneklode",
-   "obstart": "Pflaume",
-   "synonyme": [
-    "Reineclaude",
-    "Dauphine",
-    "Ringlotte"
-   ],
-   "herkunft": "Alte Sorte, 1825 erstmals erwähnt; genauer Ursprung nicht belegt",
+   "reihe": 3,
+   "platz": 0,
+   "zwischen": true,
+   "listenname": "Walnuß",
+   "gepflanzt": "2024-07-08",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Walnuss",
+   "obstart": "Walnuss",
+   "synonyme": [],
+   "herkunft": "vermutlich mit den Römern nach Deutschland gekommen",
    "pflueckreife": {
-    "text": "Ende August (bis Anfang September)",
-    "von": "08-3",
-    "bis": "09-1"
+    "text": "Ende September bis Anfang Oktober",
+    "von": "09-3",
+    "bis": "10-1"
    },
    "genussreife": {
-    "text": "zur Pflückreife, Ende August bis Anfang September",
-    "von": "08-3",
-    "bis": "09-1"
+    "text": "frisch zur Ernte, danach getrocknet",
+    "von": "09-3",
+    "bis": "10-1"
    },
-   "geschmack": "Sehr süß und aromatisch, honigartig-würzig.",
+   "geschmack": null,
    "verwendung": [
-    "Frischverzehr",
-    "Einmachen",
-    "Kompott",
-    "Marmelade"
+    "Nüsse",
+    "Nusslikör und Schwarze Nüsse aus grünen Früchten im Juni"
    ],
    "besonderheiten": [
-    "Nicht selbstfruchtbar: braucht eine andere Pflaumensorte als Befruchter.",
-    "Kugelige, grüngelbe Frucht, auch reif noch grün.",
-    "Frisch nur wenige Tage haltbar; braucht warme Lagen."
+    "Reif, wenn die grüne Hülle aufplatzt und die Nüsse herunterfallen.",
+    "Trägt erst nach 10 bis 20 Jahren.",
+    "Junge Triebe erfrieren leicht bei Spätfrost.",
+    "Wird 15 bis 25 Meter hoch."
    ],
    "quellen": [
     {
-     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_pflaumen_sortenschildchen_bf.pdf",
-     "titel": "LWG Bayern: Sortenschildchen Pflaumen",
+     "url": "https://de.wikipedia.org/wiki/Echte_Walnuss",
+     "titel": "Wikipedia: Echte Walnuss",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Die Liste nennt nur „Walnuß“, keine Sorte."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/3-0a.jpg",
+    "b": 800,
+    "h": 573,
+    "bearbeitet": "verkleinert",
+    "urheber": "Jamain",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Juglans_regia_fruit,_Mouscron,_Belgium.jpg"
+   },
+   "kachel": "bilder/3-0a_t.jpg"
+  },
+  {
+   "id": "3-1a",
+   "lat": 50.321626,
+   "lon": 9.3576248,
+   "px": [
+    273.0,
+    1055.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 3,
+   "platz": 1,
+   "zwischen": true,
+   "listenname": "Walnuß",
+   "gepflanzt": "2024-07-08",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Walnuss",
+   "obstart": "Walnuss",
+   "synonyme": [],
+   "herkunft": "vermutlich mit den Römern nach Deutschland gekommen",
+   "pflueckreife": {
+    "text": "Ende September bis Anfang Oktober",
+    "von": "09-3",
+    "bis": "10-1"
+   },
+   "genussreife": {
+    "text": "frisch zur Ernte, danach getrocknet",
+    "von": "09-3",
+    "bis": "10-1"
+   },
+   "geschmack": null,
+   "verwendung": [
+    "Nüsse",
+    "Nusslikör und Schwarze Nüsse aus grünen Früchten im Juni"
+   ],
+   "besonderheiten": [
+    "Reif, wenn die grüne Hülle aufplatzt und die Nüsse herunterfallen.",
+    "Trägt erst nach 10 bis 20 Jahren.",
+    "Junge Triebe erfrieren leicht bei Spätfrost.",
+    "Wird 15 bis 25 Meter hoch."
+   ],
+   "quellen": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Echte_Walnuss",
+     "titel": "Wikipedia: Echte Walnuss",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Die Liste nennt nur „Walnuß“, keine Sorte."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/3-0a.jpg",
+    "b": 800,
+    "h": 573,
+    "bearbeitet": "verkleinert",
+    "urheber": "Jamain",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Juglans_regia_fruit,_Mouscron,_Belgium.jpg"
+   },
+   "kachel": "bilder/3-0a_t.jpg"
+  },
+  {
+   "id": "4-0",
+   "lat": 50.3216264,
+   "lon": 9.3575152,
+   "px": [
+    195.0,
+    1055.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 4,
+   "platz": 0,
+   "listenname": "Bittenfelder Sämling",
+   "gepflanzt": "2017-11-02",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Bittenfelder Sämling",
+   "obstart": "Apfel",
+   "synonyme": [
+    "Bittenfelder"
+   ],
+   "herkunft": "Bittenfeld bei Waiblingen (Württemberg), Zufallssämling",
+   "pflueckreife": {
+    "text": "Ende Oktober bis Mitte November",
+    "von": "10-3",
+    "bis": "11-2"
+   },
+   "genussreife": {
+    "text": "haltbar bis Februar",
+    "von": null,
+    "bis": "02-3"
+   },
+   "geschmack": "Saftig und deutlich sauer, obwohl viel Zucker darin steckt.",
+   "verwendung": [
+    "Most",
+    "Saft"
+   ],
+   "besonderheiten": [
+    "Gilt als einer der besten Mostäpfel.",
+    "Kleine, sehr feste Früchte, die lange am Baum hängen und auch am Boden kaum faulen.",
+    "Robuster, langlebiger Baum."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
      "felder": [
       "pflueckreife",
-      "synonyme",
-      "geschmack",
+      "genussreife",
       "herkunft",
-      "besonderheiten",
-      "tafel"
+      "verwendung",
+      "besonderheiten"
      ]
     },
     {
-     "url": "https://www.gartenjournal.net/obst/steinobst/pflaume/reneklode",
-     "titel": "Gartenjournal: Reneklode",
+     "url": "https://de.wikipedia.org/wiki/Bittenfelder_S%C3%A4mling",
+     "titel": "Wikipedia: Bittenfelder",
      "felder": [
+      "synonyme",
       "pflueckreife",
+      "herkunft",
       "geschmack",
       "verwendung",
       "besonderheiten",
       "tafel"
      ]
-    },
+    }
+   ],
+   "unsicher": [
+    "Haltbarkeit: LWG bis Februar, Wikipedia bis März. Wann er mild genug zum Essen ist, sagen beide nicht."
+   ],
+   "tafel": {
+    "s": 5,
+    "s_wort": "deutlich sauer, trotz viel Zucker",
+    "f": 4,
+    "f_wort": "sehr fest"
+   },
+   "gruppen": [
+    "most",
+    "lager"
+   ],
+   "bild": {
+    "datei": "bilder/4-0.jpg",
+    "b": 800,
+    "h": 529,
+    "bearbeitet": "verkleinert",
+    "urheber": "Sven Teschke",
+    "lizenz": "CC BY-SA 3.0 de",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "seite": "https://commons.wikimedia.org/wiki/File:Malus_Bittenfelder_4527.jpg"
+   },
+   "kachel": "bilder/4-0_t.jpg"
+  },
+  {
+   "id": "4-1",
+   "lat": 50.3215667,
+   "lon": 9.3576131,
+   "px": [
+    265.0,
+    1121.0
+   ],
+   "bilder": 1,
+   "gelistet": true,
+   "reihe": 4,
+   "platz": 1,
+   "listenname": "Freiheer von Berlepsch",
+   "gepflanzt": "2022-11-02",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Freiherr von Berlepsch",
+   "obstart": "Apfel",
+   "synonyme": [
+    "Berlepsch",
+    "Goldrenette Freiherr von Berlepsch"
+   ],
+   "herkunft": "Grevenbroich, um 1880, Diedrich Uhlhorn jun.",
+   "pflueckreife": {
+    "text": "Anfang bis Mitte Oktober",
+    "von": "10-1",
+    "bis": "10-2"
+   },
+   "genussreife": {
+    "text": "Dezember bis März",
+    "von": "12-1",
+    "bis": "03-3"
+   },
+   "geschmack": "Sehr saftig, erfrischend und kräftig gewürzt.",
+   "verwendung": [
+    "Tafelobst",
+    "Lagerapfel"
+   ],
+   "besonderheiten": [
+    "Sehr viel Vitamin C.",
+    "Laut Erfahrungsberichten bei Apfelallergie eher gut verträglich (keine Garantie).",
+    "Braucht milde Lagen; anfällig für Obstbaumkrebs, Monilia und Kragenfäule.",
+    "Gelb mit braunroter, marmorierter Deckfarbe."
+   ],
+   "quellen": [
     {
-     "url": "https://de.wikipedia.org/wiki/Reneklode",
-     "titel": "Wikipedia: Reneklode",
+     "url": "https://de.wikipedia.org/wiki/Freiherr_von_Berlepsch",
+     "titel": "Wikipedia: Freiherr von Berlepsch",
      "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "besonderheiten",
       "synonyme",
-      "verwendung"
+      "tafel"
      ]
     },
     {
-     "url": "https://de.wikipedia.org/wiki/Edel-Pflaume",
-     "titel": "Wikipedia: Edel-Pflaume",
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Sortenschildchen Apfel",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.bund-lemgo.de/apfelallergie.html",
+     "titel": "BUND Lemgo: Apfelallergie",
      "felder": [
       "synonyme",
-      "mehrdeutig"
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/apfelsorten__hausgarten_3162.pdf",
+     "titel": "LWG Bayern: Apfelsorten für den Hausgarten",
+     "felder": [
+      "tafel"
      ]
     }
    ],
    "unsicher": [
-    "Gartenjournal-Angaben gelten teils für Renekloden allgemein.",
-    "Herkunft: Renekloden allgemein werden auf Südeuropa/Vorderasien zurückgeführt."
-   ],
-   "mehrdeutig": [
-    {
-     "name": "Reineclaude",
-     "text": "und „Ringlotte“ meinen alle Reneklöden, nicht nur diese Sorte."
-    }
+    "Pflückreife: LWG Mitte Oktober, Wikipedia Ende September bis Mitte Oktober; Genussreife Beginn Dezember (LWG) bzw. Januar (Wikipedia)."
    ],
    "tafel": {
-    "s": 1,
-    "s_wort": "honigsüß",
+    "s": 4,
+    "s_wort": "fein säuerlich, erfrischend",
     "f": 3,
-    "f_wort": "saftig-fest"
+    "f_wort": "fest"
    },
-   "gruppen": [],
+   "gruppen": [
+    "lager"
+   ],
    "bild": {
-    "datei": "bilder/4-1.jpg",
-    "b": 442,
-    "h": 302,
-    "bearbeitet": "zugeschnitten"
+    "datei": "bilder/4-2.jpg",
+    "b": 800,
+    "h": 543,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Berlepsch_(apple)_jm26578.jpg"
    },
-   "kachel": "bilder/4-1_t.jpg",
+   "kachel": "bilder/4-2_t.jpg",
    "quer": {
-    "datei": "bilder/4-1.jpg",
-    "b": 442,
-    "h": 302,
-    "bearbeitet": "zugeschnitten",
-    "ganz": true,
-    "schnitt": "längs"
+    "datei": "bilder/4-2_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Freiherr_von_Berlepsch,_National_Fruit_Collection_(acc._1947-084).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1808,13 +2003,14 @@
    "lon": 9.3578294,
    "px": [
     418.6,
-    508.6
+    1028.6
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 4,
    "platz": 2,
    "listenname": "Freiheer von Berlepsch",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Freiherr von Berlepsch",
    "obstart": "Apfel",
@@ -1924,13 +2120,14 @@
    "lon": 9.3579899,
    "px": [
     533.2,
-    582.2
+    1102.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 4,
    "platz": 3,
    "listenname": "Weißer Matapfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Weißer Matapfel",
    "obstart": "Apfel",
@@ -2019,13 +2216,14 @@
    "lon": 9.358149,
    "px": [
     646.0,
-    497.2
+    1017.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 4,
    "platz": 4,
    "listenname": "Lohrer Rambur",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Lohrer Rambur",
    "obstart": "Apfel",
@@ -2113,13 +2311,14 @@
    "lon": 9.3582741,
    "px": [
     735.2,
-    526.0
+    1046.0
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 4,
    "platz": 5,
    "listenname": "Sirius Apfel",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Sirius",
    "obstart": "Apfel",
@@ -2204,18 +2403,272 @@
    }
   },
   {
+   "id": "4-6",
+   "lat": 50.3214871,
+   "lon": 9.3583542,
+   "px": [
+    793.0,
+    1207.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 4,
+   "platz": 6,
+   "listenname": "Kernechter vom Vorgebirge",
+   "gepflanzt": "2020-11-08",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "steht auf dem Luftbild etwa eine Reihe tiefer als auf der Liste",
+   "sorte": "Kernechter vom Vorgebirge",
+   "obstart": "Pfirsich",
+   "synonyme": [
+    "Roter Ellerstädter",
+    "Vorgebirgspfirsich"
+   ],
+   "herkunft": "Ellerstadt (Pfalz), um 1870 vom Winzer Georg Fitz als Zufallssämling gefunden",
+   "pflueckreife": {
+    "text": "Ende August bis September",
+    "von": "08-3",
+    "bis": "09-3"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife",
+    "von": "08-3",
+    "bis": "09-3"
+   },
+   "geschmack": "Saftig und süß, mit weißem Fleisch und leicht herbem Aroma.",
+   "verwendung": [
+    "Frischverzehr",
+    "Verarbeitung"
+   ],
+   "besonderheiten": [
+    "Der Stein löst sich gut.",
+    "Wenig anfällig für die Kräuselkrankheit.",
+    "Selbstfruchtbar.",
+    "Wird oft aus Steinen gezogen, deshalb fallen die Bäume etwas unterschiedlich aus."
+   ],
+   "quellen": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Roter_Ellerst%C3%A4dter",
+     "titel": "Wikipedia: Roter Ellerstädter",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.dlr-eifel.rlp.de/Internet/global/themen.nsf/0/cf67bb1166ee7e86c125789500381851/$FILE/Empfl-Pfirsiche.pdf",
+     "titel": "DLR Eifel: Empfehlenswerte Pfirsiche",
+     "felder": [
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-persica-roter-ellerstaedter/",
+     "titel": "NaturaDB: Roter Ellerstädter",
+     "felder": [
+      "pflueckreife",
+      "besonderheiten",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Herkunft: Das DLR Eifel führt ihn als Regionalsorte vom Mittelrhein, Wikipedia nennt Ellerstadt.",
+    "Auf der Liste ist die Obstart nicht genannt."
+   ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "süß",
+    "f": 2,
+    "f_wort": "mittelfest"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/4-6.jpg",
+    "b": 800,
+    "h": 694,
+    "bearbeitet": "verkleinert",
+    "urheber": "Genet",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_persica_-_Roter_Ellerstaedter.JPG"
+   },
+   "kachel": "bilder/4-6_t.jpg",
+   "quer": {
+    "datei": "bilder/4-6_q.jpg",
+    "b": 650,
+    "h": 607,
+    "urheber": "Genet",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_persica_-_Roter_Ellerstaedter_-_half_fruit.JPG",
+    "ganz": true,
+    "schnitt": "längs"
+   }
+  },
+  {
+   "id": "4-2a",
+   "lat": 50.3215969,
+   "lon": 9.3578036,
+   "px": [
+    400.4,
+    1086.8
+   ],
+   "bilder": 3,
+   "gelistet": true,
+   "reihe": 4,
+   "platz": 2,
+   "zwischen": true,
+   "listenname": "Santana",
+   "gepflanzt": "2023-12-10",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Santana",
+   "obstart": "Apfel",
+   "synonyme": [],
+   "herkunft": "Wageningen (Niederlande), 1978 gezüchtet aus Elstar × Priscilla",
+   "pflueckreife": {
+    "text": "Anfang bis Mitte September",
+    "von": "09-1",
+    "bis": "09-2"
+   },
+   "genussreife": {
+    "text": "ab der Ernte, bis Dezember",
+    "von": "09-1",
+    "bis": "12-3"
+   },
+   "geschmack": "Saftig, würzig und süß-säuerlich.",
+   "verwendung": [
+    "Tafelobst",
+    "Apfelmus",
+    "Saft",
+    "Gelee"
+   ],
+   "besonderheiten": [
+    "Laut Erfahrungsberichten bei Apfelallergie eher gut verträglich (keine Garantie).",
+    "Als schorfresistent gezüchtet, dieser Schutz ist inzwischen aber durchbrochen.",
+    "Anfällig für Mehltau.",
+    "Nicht zu spät ernten, dann hält er besser."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/apfelsorten__hausgarten_3162.pdf",
+     "titel": "LWG Bayern: Apfelsorten für den Hausgarten",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Santana_(Apfel)",
+     "titel": "Wikipedia: Santana (Apfel)",
+     "felder": [
+      "herkunft",
+      "genussreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://utopia.de/ratgeber/santana-apfel-wissenswertes-ueber-den-allergiker-apfel_228684/",
+     "titel": "Utopia: Santana-Apfel",
+     "felder": [
+      "geschmack",
+      "verwendung",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.bund-lemgo.de/apfelallergie.html",
+     "titel": "BUND Lemgo: Apfelallergie",
+     "felder": [
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Haltbarkeit: LWG bis Dezember, Utopia nur bis Ende Oktober.",
+    "Einführung: Wikipedia 1996, LWG 1998."
+   ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 2,
+    "f_wort": "mittelfest"
+   },
+   "gruppen": [
+    "frueh"
+   ],
+   "bild": {
+    "datei": "bilder/4-2a.jpg",
+    "b": 640,
+    "h": 480,
+    "bearbeitet": "verkleinert",
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Santana,_National_Fruit_Collection_(acc._2000-110).jpg"
+   },
+   "kachel": "bilder/4-2a_t.jpg",
+   "quer": {
+    "datei": "bilder/4-2a.jpg",
+    "b": 640,
+    "h": 480,
+    "bearbeitet": "verkleinert",
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Santana,_National_Fruit_Collection_(acc._2000-110).jpg",
+    "ganz": false
+   }
+  },
+  {
+   "id": "5-0",
+   "lat": 50.3215238,
+   "lon": 9.3575144,
+   "px": [
+    195.0,
+    1169.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 5,
+   "platz": 0,
+   "listenname": "Veredelt ??",
+   "gepflanzt": "2017-11-02",
+   "zuordnung": "wahrscheinlich",
+   "sorte": null,
+   "obstart": "unbekannt"
+  },
+  {
    "id": "5-1",
    "lat": 50.3214678,
    "lon": 9.3575917,
    "px": [
     250.4,
-    711.0
+    1231.0
    ],
    "bilder": 2,
    "gelistet": true,
    "reihe": 5,
    "platz": 1,
    "listenname": "Dülmener-Herbstapfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Dülmener Herbstrosenapfel",
    "obstart": "Apfel",
@@ -2311,19 +2764,19 @@
   },
   {
    "id": "5-2",
-   "lat": 50.3215969,
-   "lon": 9.3578036,
+   "lat": 50.3215237,
+   "lon": 9.3577995,
    "px": [
-    400.4,
-    566.8
+    398.0,
+    1168.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 5,
    "platz": 2,
    "listenname": "Ontario-Pflaume",
-   "zuordnung": "unsicher",
-   "zuordnung_grund": "sehr kleiner Baum, evtl. Nachpflanzung",
+   "gepflanzt": "2013-11-02",
+   "zuordnung": "wahrscheinlich",
    "sorte": "Ontariopflaume",
    "obstart": "Pflaume",
    "synonyme": [
@@ -2421,13 +2874,14 @@
    "lon": 9.3579696,
    "px": [
     519.2,
-    694.2
+    1214.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 5,
    "platz": 3,
    "listenname": "Gewürzluiken",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Gewürzluiken",
    "obstart": "Apfel",
@@ -2540,13 +2994,14 @@
    "lon": 9.3581224,
    "px": [
     627.6,
-    588.0
+    1108.0
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 5,
    "platz": 4,
    "listenname": "Roter Belefleuer",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Roter Bellefleur",
    "obstart": "Apfel",
@@ -2650,14 +3105,16 @@
    "lon": 9.3582659,
    "px": [
     729.8,
-    634.4
+    1154.4
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 5,
    "platz": 5,
    "listenname": "roter-Herbstkalvill",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
+   "pflege": "Schorfbehandlung",
    "sorte": "Roter Herbstkalvill",
    "obstart": "Apfel",
    "synonyme": [
@@ -2781,18 +3238,413 @@
    }
   },
   {
+   "id": "5-6",
+   "lat": 50.3214403,
+   "lon": 9.3583651,
+   "px": [
+    801.0,
+    1259.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 5,
+   "platz": 6,
+   "listenname": "Kernechter vom Vorgebirge",
+   "gepflanzt": "2017-11-02",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "steht auf dem Luftbild etwa eine Reihe tiefer als auf der Liste",
+   "sorte": "Kernechter vom Vorgebirge",
+   "obstart": "Pfirsich",
+   "synonyme": [
+    "Roter Ellerstädter",
+    "Vorgebirgspfirsich"
+   ],
+   "herkunft": "Ellerstadt (Pfalz), um 1870 vom Winzer Georg Fitz als Zufallssämling gefunden",
+   "pflueckreife": {
+    "text": "Ende August bis September",
+    "von": "08-3",
+    "bis": "09-3"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife",
+    "von": "08-3",
+    "bis": "09-3"
+   },
+   "geschmack": "Saftig und süß, mit weißem Fleisch und leicht herbem Aroma.",
+   "verwendung": [
+    "Frischverzehr",
+    "Verarbeitung"
+   ],
+   "besonderheiten": [
+    "Der Stein löst sich gut.",
+    "Wenig anfällig für die Kräuselkrankheit.",
+    "Selbstfruchtbar.",
+    "Wird oft aus Steinen gezogen, deshalb fallen die Bäume etwas unterschiedlich aus."
+   ],
+   "quellen": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Roter_Ellerst%C3%A4dter",
+     "titel": "Wikipedia: Roter Ellerstädter",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.dlr-eifel.rlp.de/Internet/global/themen.nsf/0/cf67bb1166ee7e86c125789500381851/$FILE/Empfl-Pfirsiche.pdf",
+     "titel": "DLR Eifel: Empfehlenswerte Pfirsiche",
+     "felder": [
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-persica-roter-ellerstaedter/",
+     "titel": "NaturaDB: Roter Ellerstädter",
+     "felder": [
+      "pflueckreife",
+      "besonderheiten",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Herkunft: Das DLR Eifel führt ihn als Regionalsorte vom Mittelrhein, Wikipedia nennt Ellerstadt.",
+    "Auf der Liste ist die Obstart nicht genannt."
+   ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "süß",
+    "f": 2,
+    "f_wort": "mittelfest"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/4-6.jpg",
+    "b": 800,
+    "h": 694,
+    "bearbeitet": "verkleinert",
+    "urheber": "Genet",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_persica_-_Roter_Ellerstaedter.JPG"
+   },
+   "kachel": "bilder/4-6_t.jpg",
+   "quer": {
+    "datei": "bilder/4-6_q.jpg",
+    "b": 650,
+    "h": 607,
+    "urheber": "Genet",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_persica_-_Roter_Ellerstaedter_-_half_fruit.JPG",
+    "ganz": true,
+    "schnitt": "längs"
+   }
+  },
+  {
+   "id": "5-3a",
+   "lat": 50.3214181,
+   "lon": 9.3579603,
+   "px": [
+    513.0,
+    1285.0
+   ],
+   "bilder": 1,
+   "gelistet": true,
+   "reihe": 5,
+   "platz": 3,
+   "zwischen": true,
+   "listenname": "Anna Spät Späte Zwetsche",
+   "gepflanzt": "2024-06-25",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Anna Späth",
+   "obstart": "Pflaume",
+   "synonyme": [],
+   "herkunft": "1870 von der Baumschule Späth (Berlin) aufgenommen, seit 1874 im Handel",
+   "pflueckreife": {
+    "text": "Mitte September bis Anfang Oktober",
+    "von": "09-2",
+    "bis": "10-1"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife",
+    "von": "09-2",
+    "bis": "10-1"
+   },
+   "geschmack": "Saftig und süß mit leichter Säure, bei voller Reife würzig.",
+   "verwendung": [
+    "Tafelobst",
+    "Kuchen",
+    "Kompott",
+    "Mus"
+   ],
+   "besonderheiten": [
+    "Eine der späten Pflaumen.",
+    "Braunviolette bis schwarzviolette, hellblau bereifte Früchte.",
+    "Selbstfruchtbar.",
+    "Verträgt das Scharkavirus gut."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_pflaumen_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Pflaumen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "geschmack",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Pflaumensorten/Anna_Sp%C3%A4th.pdf?cdp=a",
+     "titel": "Trentobst/Trenthorst: Anna Späth",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-domestica-anna-spaeth/",
+     "titel": "NaturaDB: Anna Späth",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Herkunft: LWG nennt die Baumschule Späth als Züchter, Trenthorst einen in Ungarn erworbenen Sämling."
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß mit leichter Säure",
+    "f": 3,
+    "f_wort": "fest"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/5-3a.jpg",
+    "b": 701,
+    "h": 374,
+    "bearbeitet": "zugeschnitten",
+    "urheber": "Rasbak",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_domestica,_Europese_cultuurpruim_'Anna_späth'_(1).jpg"
+   },
+   "kachel": "bilder/5-3a_t.jpg"
+  },
+  {
+   "id": "5-4a",
+   "lat": 50.3214976,
+   "lon": 9.3581164,
+   "px": [
+    623.6,
+    1196.2
+   ],
+   "bilder": 3,
+   "gelistet": true,
+   "reihe": 5,
+   "platz": 4,
+   "zwischen": true,
+   "listenname": "Brühler Früzwetschge",
+   "gepflanzt": "2023-11-11",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Bühler Frühzwetschge",
+   "obstart": "Pflaume",
+   "synonyme": [
+    "Bühlertaler Frühzwetschge"
+   ],
+   "herkunft": "Kappelwindeck bei Bühl (Baden), 1840 als Zufallssämling entdeckt",
+   "pflueckreife": {
+    "text": "Mitte bis Ende August",
+    "von": "08-2",
+    "bis": "08-3"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife",
+    "von": "08-2",
+    "bis": "08-3"
+   },
+   "geschmack": "Süß-säuerlich, beim Backen eher säuerlich.",
+   "verwendung": [
+    "Frischverzehr",
+    "Saft",
+    "Backen"
+   ],
+   "besonderheiten": [
+    "Selbstfruchtbar.",
+    "Robust, verträgt das Scharkavirus gut, wenig Maden.",
+    "Wächst kräftig und trägt erst spät."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_pflaumen_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Pflaumen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "geschmack",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/B%C3%BChler_Fr%C3%BChzwetschge",
+     "titel": "Wikipedia: Bühler Frühzwetschge",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-domestica-buehler-fruehzwetsche/",
+     "titel": "NaturaDB: Bühler Frühzwetsche",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "verwendung",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Sorte: Auf der Liste steht „Brühler“, gemeint ist vermutlich die Bühler Frühzwetschge.",
+    "Reife: Wikipedia Ende Juli bis Ende August.",
+    "Backen: NaturaDB nennt sie zum Backen gut, Wikipedia weniger geeignet."
+   ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich"
+   },
+   "gruppen": []
+  },
+  {
+   "id": "5-5a",
+   "lat": 50.3214748,
+   "lon": 9.3582642,
+   "px": [
+    729.0,
+    1221.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 5,
+   "platz": 5,
+   "zwischen": true,
+   "listenname": "Büttners Rote Knorbelkirsche",
+   "gepflanzt": "2024-06-25",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Büttners Rote Knorpelkirsche",
+   "obstart": "Süßkirsche",
+   "synonyme": [
+    "Büttners Späte Rote Knorpelkirsche",
+    "Altenburger Melonenkirsche",
+    "Querfurter Königskirsche"
+   ],
+   "herkunft": "Halle an der Saale, 1795 von Büttner entdeckt",
+   "pflueckreife": {
+    "text": "5. Kirschwoche, etwa Ende Juni bis Mitte Juli",
+    "von": "06-3",
+    "bis": "07-2"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife, etwa Ende Juni bis Mitte Juli",
+    "von": "06-3",
+    "bis": "07-2"
+   },
+   "geschmack": "Süß und fein gewürzt mit leichter Säure.",
+   "verwendung": null,
+   "besonderheiten": [
+    "Gelb-rote Kirsche mit hellem, festem Fleisch, der Saft färbt nicht.",
+    "Nicht selbstfruchtbar. Als Befruchter passen die Große Schwarze Knorpelkirsche (Baum 1-2) und Schneiders Späte Knorpelkirsche (Baum 6-5a).",
+    "Robuster Baum, trägt regelmäßig."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_suesskirsche_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Sortenschildchen Süßkirsche",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/B%C3%BCttners_Rote_Knorpelkirsche",
+     "titel": "Wikipedia: Büttners Rote Knorpelkirsche",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/03_Kirschensorten.pdf",
+     "titel": "Stadt Walldorf: Kirschensorten",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reifezeit: Walldorf (Rheinebene) setzt die 5. Kirschwoche auf Ende Juni bis Anfang Juli, NaturaDB nennt Mitte Juli bis Anfang August.",
+    "Zur Verwendung macht keine der Quellen eine Angabe."
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß mit leichter Säure",
+    "f": 3,
+    "f_wort": "fest, knorpelig"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/5-5a.jpg",
+    "b": 800,
+    "h": 560,
+    "bearbeitet": "verkleinert",
+    "urheber": "Tatooine1",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Buettner_Rote_Knorpel.jpg"
+   },
+   "kachel": "bilder/5-5a_t.jpg"
+  },
+  {
    "id": "6-1",
    "lat": 50.321361,
    "lon": 9.3575831,
    "px": [
     244.8,
-    829.8
+    1349.8
    ],
    "bilder": 2,
    "gelistet": true,
    "reihe": 6,
    "platz": 1,
    "listenname": "Danziger-Kantapfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Danziger Kantapfel",
    "obstart": "Apfel",
@@ -2923,18 +3775,20 @@
   },
   {
    "id": "6-2",
-   "lat": 50.3215237,
-   "lon": 9.3577995,
+   "lat": 50.3214322,
+   "lon": 9.3577864,
    "px": [
-    398.0,
-    648.2
+    389.2,
+    1270.0
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 6,
    "platz": 2,
    "listenname": "Biestenfelder-Renette",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
+   "pflege": "Schorfbehandlung",
    "sorte": "Biesterfelder Renette",
    "obstart": "Apfel",
    "synonyme": [],
@@ -3024,13 +3878,14 @@
    "lon": 9.3579556,
    "px": [
     510.0,
-    821.2
+    1341.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 6,
    "platz": 3,
    "listenname": "Ontario-Apfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Ontario",
    "obstart": "Apfel",
@@ -3150,19 +4005,19 @@
   },
   {
    "id": "6-4",
-   "lat": 50.3214976,
-   "lon": 9.3581164,
+   "lat": 50.3214227,
+   "lon": 9.35811,
    "px": [
-    623.6,
-    676.2
+    619.6,
+    1279.4
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 6,
    "platz": 4,
    "listenname": "Reihnischer-Winterrambour",
-   "zuordnung": "unsicher",
-   "zuordnung_grund": "sehr kleiner Baum, evtl. Nachpflanzung",
+   "gepflanzt": "2012-11-02",
+   "zuordnung": "wahrscheinlich",
    "sorte": "Rheinischer Winterrambur",
    "obstart": "Apfel",
    "synonyme": [
@@ -3208,7 +4063,6 @@
       "geschmack",
       "verwendung",
       "besonderheiten",
-      "mehrdeutig",
       "tafel"
      ]
     },
@@ -3248,12 +4102,6 @@
     "Säure: Wikipedia 'säurearm, süßlich', NaturaDB 'vorwiegend säuerlich'.",
     "NaturaDB nennt Ernte schon ab Ende September; Kühkopf-Angabe 'Baumreife ab Dezember' ist unplausibel und nicht verwendet.",
     "Triploidie in den geöffneten Quellen nicht belegt."
-   ],
-   "mehrdeutig": [
-    {
-     "name": "Winterrambur",
-     "text": "heißt auf der Liste auch Baum 2-5. Vermutlich ist es dieselbe Sorte."
-    }
    ],
    "tafel": {
     "s": 4,
@@ -3295,13 +4143,14 @@
    "lon": 9.3582608,
    "px": [
     726.8,
-    758.6
+    1278.6
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 6,
    "platz": 5,
    "listenname": "Schöner von Nordhausen",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Schöner aus Nordhausen",
    "obstart": "Apfel",
@@ -3410,18 +4259,313 @@
    }
   },
   {
+   "id": "6-2a",
+   "lat": 50.3213755,
+   "lon": 9.3577718,
+   "px": [
+    379.0,
+    1333.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 6,
+   "platz": 2,
+   "zwischen": true,
+   "listenname": "Anna Spät Späte Zwetsche",
+   "gepflanzt": "2024-06-25",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Anna Späth",
+   "obstart": "Pflaume",
+   "synonyme": [],
+   "herkunft": "1870 von der Baumschule Späth (Berlin) aufgenommen, seit 1874 im Handel",
+   "pflueckreife": {
+    "text": "Mitte September bis Anfang Oktober",
+    "von": "09-2",
+    "bis": "10-1"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife",
+    "von": "09-2",
+    "bis": "10-1"
+   },
+   "geschmack": "Saftig und süß mit leichter Säure, bei voller Reife würzig.",
+   "verwendung": [
+    "Tafelobst",
+    "Kuchen",
+    "Kompott",
+    "Mus"
+   ],
+   "besonderheiten": [
+    "Eine der späten Pflaumen.",
+    "Braunviolette bis schwarzviolette, hellblau bereifte Früchte.",
+    "Selbstfruchtbar.",
+    "Verträgt das Scharkavirus gut."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_pflaumen_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Pflaumen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "geschmack",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Pflaumensorten/Anna_Sp%C3%A4th.pdf?cdp=a",
+     "titel": "Trentobst/Trenthorst: Anna Späth",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-domestica-anna-spaeth/",
+     "titel": "NaturaDB: Anna Späth",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Herkunft: LWG nennt die Baumschule Späth als Züchter, Trenthorst einen in Ungarn erworbenen Sämling."
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß mit leichter Säure",
+    "f": 3,
+    "f_wort": "fest"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/5-3a.jpg",
+    "b": 701,
+    "h": 374,
+    "bearbeitet": "zugeschnitten",
+    "urheber": "Rasbak",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_domestica,_Europese_cultuurpruim_'Anna_späth'_(1).jpg"
+   },
+   "kachel": "bilder/5-3a_t.jpg"
+  },
+  {
+   "id": "6-3a",
+   "lat": 50.3213049,
+   "lon": 9.3579426,
+   "px": [
+    501.0,
+    1411.0
+   ],
+   "bilder": 3,
+   "gelistet": true,
+   "reihe": 6,
+   "platz": 3,
+   "zwischen": true,
+   "listenname": "Hauszweschge",
+   "gepflanzt": "2023-11-11",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Hauszwetschge",
+   "obstart": "Pflaume",
+   "synonyme": [
+    "Bauernpflaume"
+   ],
+   "herkunft": "sehr alte Sorte, seit dem 17. Jahrhundert in Deutschland weit verbreitet",
+   "pflueckreife": {
+    "text": "September",
+    "von": "09-1",
+    "bis": "09-3"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife",
+    "von": "09-1",
+    "bis": "09-3"
+   },
+   "geschmack": "Süß und säuerlich im Gleichgewicht, mit kräftigem Zwetschgenaroma.",
+   "verwendung": [
+    "Kuchen",
+    "Mus",
+    "Tafelobst"
+   ],
+   "besonderheiten": [
+    "Gilt als beste Zwetschge für Mus und Kuchen.",
+    "Selbstfruchtbar.",
+    "Trägt erst spät.",
+    "Sehr anfällig für das Scharkavirus."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_pflaumen_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Pflaumen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Hauszwetschge",
+     "titel": "Wikipedia: Hauszwetschge",
+     "felder": [
+      "synonyme",
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten",
+      "mehrdeutig",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-domestica-hauszwetsche/",
+     "titel": "NaturaDB: Hauszwetsche",
+     "felder": [
+      "besonderheiten",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reife: Wikipedia Mitte bis Ende September, LWG nur „September“."
+   ],
+   "mehrdeutig": [
+    {
+     "name": "Hauszwetschge",
+     "text": "umfasst mehrere Typen, zum Beispiel Gunser, Meschenmoser und Schüfer. Sie reifen verschieden früh und werden verschieden groß."
+    }
+   ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "Süße und Säure ausgeglichen",
+    "f": 3,
+    "f_wort": "fest"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/6-3a.jpg",
+    "b": 800,
+    "h": 608,
+    "bearbeitet": "verkleinert",
+    "urheber": "Rillke",
+    "lizenz": "CC0",
+    "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "seite": "https://commons.wikimedia.org/wiki/File:Zwetschge.jpg",
+    "hinweis": "Beispielbild einer Zwetschge, nicht sicher diese Sorte."
+   },
+   "kachel": "bilder/6-3a_t.jpg"
+  },
+  {
+   "id": "6-5a",
+   "lat": 50.3213705,
+   "lon": 9.358255,
+   "px": [
+    723.0,
+    1337.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 6,
+   "platz": 5,
+   "zwischen": true,
+   "listenname": "Schneiders Späte Knorbelkirsche",
+   "gepflanzt": "2024-06-25",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Schneiders Späte Knorpelkirsche",
+   "obstart": "Süßkirsche",
+   "synonyme": [
+    "Haumüller",
+    "Höfchenkirsche",
+    "Kaukasische"
+   ],
+   "herkunft": "Guben an der Neiße, um 1850 als Zufallssämling gefunden",
+   "pflueckreife": {
+    "text": "5. bis 6. Kirschwoche, etwa Anfang bis Mitte Juli",
+    "von": "07-1",
+    "bis": "07-2"
+   },
+   "genussreife": {
+    "text": "zur Pflückreife, etwa Anfang bis Mitte Juli",
+    "von": "07-1",
+    "bis": "07-2"
+   },
+   "geschmack": "Saftig, süß und angenehm würzig.",
+   "verwendung": [
+    "Frischverzehr",
+    "Einmachen",
+    "Marmelade"
+   ],
+   "besonderheiten": [
+    "Sehr große, dunkelbraunrote Früchte mit sehr festem Fleisch.",
+    "Platzt bei langem Regen leicht auf.",
+    "Als Befruchter passt Büttners Rote Knorpelkirsche (Baum 5-5a).",
+    "Starker, gesunder Baum."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_suesskirsche_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Sortenschildchen Süßkirsche",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "geschmack",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/03_Kirschensorten.pdf",
+     "titel": "Stadt Walldorf: Kirschensorten",
+     "felder": [
+      "pflueckreife",
+      "herkunft",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/prunus-avium-schneiders-spaete-knorpelkirsche/",
+     "titel": "NaturaDB: Schneiders Späte Knorpelkirsche",
+     "felder": [
+      "synonyme",
+      "verwendung",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reifezeit: LWG 5. Kirschwoche, Walldorf 6. Kirschwoche (Mitte Juli), NaturaDB schon ab Juni."
+   ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "süß und würzig",
+    "f": 4,
+    "f_wort": "sehr fest"
+   },
+   "gruppen": []
+  },
+  {
    "id": "7-1",
    "lat": 50.3212527,
    "lon": 9.3576177,
    "px": [
     270.0,
-    950.0
+    1470.0
    ],
    "bilder": 2,
    "gelistet": true,
    "reihe": 7,
    "platz": 1,
    "listenname": "Grafensteiner",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Gravensteiner",
    "obstart": "Apfel",
@@ -3535,17 +4679,18 @@
   },
   {
    "id": "7-2",
-   "lat": 50.3214322,
-   "lon": 9.3577864,
+   "lat": 50.3213158,
+   "lon": 9.3577741,
    "px": [
-    389.2,
-    750.0
+    381.0,
+    1399.4
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 7,
    "platz": 2,
    "listenname": "Jakob-Lebel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Jakob Lebel",
    "obstart": "Apfel",
@@ -3658,13 +4803,14 @@
    "lon": 9.3579369,
    "px": [
     497.2,
-    948.0
+    1468.0
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 7,
    "platz": 3,
    "listenname": "Alexander-Lucas Birne",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Alexander Lucas",
    "obstart": "Birne",
@@ -3767,18 +4913,20 @@
   },
   {
    "id": "7-4",
-   "lat": 50.3214227,
-   "lon": 9.35811,
+   "lat": 50.3213111,
+   "lon": 9.3580998,
    "px": [
-    619.6,
-    759.4
+    612.8,
+    1403.6
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 7,
    "platz": 4,
    "listenname": "Oberländer-Himbeerapfel",
+   "gepflanzt": "2012-11-02",
    "zuordnung": "wahrscheinlich",
+   "pflege": "Schorfbehandlung",
    "sorte": "Oberländer Himbeerapfel",
    "obstart": "Apfel",
    "synonyme": [],
@@ -3881,13 +5029,14 @@
    "lon": 9.3582483,
    "px": [
     718.6,
-    881.2
+    1401.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 7,
    "platz": 5,
    "listenname": "Glockenapfel",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Glockenapfel",
    "obstart": "Apfel",
@@ -3986,13 +5135,14 @@
    "lon": 9.3583856,
    "px": [
     816.2,
-    854.8
+    1374.8
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 7,
    "platz": 6,
    "listenname": "roter-Boskoop",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "unsicher",
    "zuordnung_grund": "steht am Heckenrand, Krone verdeckt",
    "sorte": "Roter Boskoop",
@@ -4107,76 +5257,85 @@
    "lon": 9.3576354,
    "px": [
     283.0,
-    1045.0
+    1565.0
    ],
    "bilder": 1,
    "gelistet": true,
    "reihe": 8,
    "platz": 1,
-   "listenname": "Colina Apfel",
+   "listenname": "Luna",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "unsicher",
-   "zuordnung_grund": "steht am Weg, Krone verdeckt",
-   "sorte": "Collina",
+   "pflege": "Schorfbehandlung",
+   "zuordnung_grund": "die alte und die neue Liste nennen hier verschiedene Sorten",
+   "sorte": "Luna",
    "obstart": "Apfel",
-   "synonyme": [],
-   "herkunft": "Niederlande; Priscilla × Elstar",
+   "synonyme": [
+    "UEB 3375/2"
+   ],
+   "herkunft": "Tschechien (Institut für experimentelle Botanik); Topaz × Golden Delicious, EU-Sortenschutz 2008",
    "pflueckreife": {
-    "text": "Ende Juli bis Anfang August",
-    "von": "07-3",
-    "bis": "08-1"
+    "text": "Mitte Oktober",
+    "von": "10-2",
+    "bis": "10-2"
    },
    "genussreife": {
-    "text": "direkt ab Ernte, bis etwa Ende August",
-    "von": "07-3",
-    "bis": "08-3"
+    "text": "November bis Januar (Kühllager bis März)",
+    "von": "11-1",
+    "bis": "01-3"
    },
-   "geschmack": "Knackig, süß-säuerlich mit gutem Geschmack.",
+   "geschmack": "Fest, knackig, sehr saftig und angenehm süß-säuerlich.",
    "verwendung": [
-    "Frischverzehr",
-    "Backen",
-    "Apfelmus"
+    "Tafelobst"
    ],
    "besonderheiten": [
-    "Sehr frühe Sorte, nur kurz haltbar.",
-    "Schorfresistent (Vf), mittel anfällig für Mehltau.",
-    "Neigt ohne Pflege zu Alternanz (nur jedes zweite Jahr guter Ertrag)."
+    "Schorfresistente Neuzüchtung, wenig mehltauanfällig.",
+    "Anfällig für Obstbaumkrebs.",
+    "Gelbe Frucht, teils mit orangen Bäckchen.",
+    "Gut lagerfähig."
    ],
    "quellen": [
     {
-     "url": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/AA4771A4EABFDA39C1257984004C9555/$FILE/Resistente%20Apfelsorten%20Ruess%20OuG%202012.pdf",
-     "titel": "Ruess: Resistente Apfelsorten, Obst & Garten 1/2012",
+     "url": "https://applebreeding.ueb.cas.cz/?p=1959",
+     "titel": "Züchter (UEB Prag): Luna",
      "felder": [
-      "sorte",
       "herkunft",
+      "geschmack",
+      "besonderheiten",
+      "synonyme"
+     ]
+    },
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.plantura.garden/obst/apfelsorten/luna",
+     "titel": "Plantura: Luna",
+     "felder": [
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten",
       "tafel"
      ]
     },
     {
-     "url": "https://de.wikipedia.org/wiki/Collina_(Apfel)",
-     "titel": "Wikipedia (de): Collina (Apfel)",
+     "url": "https://www.naturadb.de/pflanzen/malus-luna/",
+     "titel": "NaturaDB: Luna",
      "felder": [
       "pflueckreife",
-      "verwendung"
-     ]
-    },
-    {
-     "url": "https://www.naturadb.de/pflanzen/malus-collina/",
-     "titel": "NaturaDB: Collina",
-     "felder": [
-      "pflueckreife",
-      "geschmack",
-      "besonderheiten"
+      "genussreife"
      ]
     }
    ],
    "unsicher": [
-    "Sorte: 'Colina' wird als 'Collina' gedeutet.",
-    "Genussreife nicht ausdrücklich genannt: abgeleitet aus Ernte Ende Juli/Anfang August und höchstens 4-6 Wochen Kühllager (Ruess, NaturaDB); ohne Kühlung vermutlich kürzer.",
-    "NaturaDB: teils etwas mehlig."
+    "Sorte: Deutung als tschechische Sorte 'Luna' (UEB 3375/2); Sortenechtheit am Baum prüfen.",
+    "Genussreife: LWG bis Januar, NaturaDB Kühllager bis März."
    ],
    "tafel": {
     "s": 3,
@@ -4185,44 +5344,34 @@
     "f_wort": "knackig"
    },
    "gruppen": [
-    "frueh"
+    "lager"
    ],
    "bild": {
     "datei": "bilder/8-1.jpg",
     "b": 800,
-    "h": 589,
+    "h": 354,
     "bearbeitet": "verkleinert",
     "urheber": "joergens.mi",
-    "lizenz": "CC BY-SA 4.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "seite": "https://commons.wikimedia.org/wiki/File:Collina_(apple)_jm119841.jpg"
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Luna_jm55207.jpg"
    },
-   "kachel": "bilder/8-1_t.jpg",
-   "quer": {
-    "datei": "bilder/8-1.jpg",
-    "b": 800,
-    "h": 589,
-    "bearbeitet": "verkleinert",
-    "urheber": "joergens.mi",
-    "lizenz": "CC BY-SA 4.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "seite": "https://commons.wikimedia.org/wiki/File:Collina_(apple)_jm119841.jpg",
-    "ganz": true
-   }
+   "kachel": "bilder/8-1_t.jpg"
   },
   {
    "id": "8-2",
-   "lat": 50.3213158,
-   "lon": 9.3577741,
+   "lat": 50.3212135,
+   "lon": 9.3577667,
    "px": [
-    381.0,
-    879.4
+    376.2,
+    1513.2
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 8,
    "platz": 2,
    "listenname": "Alkmene Apfel",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Alkmene",
    "obstart": "Apfel",
@@ -4312,13 +5461,14 @@
    "lon": 9.3579304,
    "px": [
     493.0,
-    1030.2
+    1550.2
    ],
    "bilder": 2,
    "gelistet": true,
    "reihe": 8,
    "platz": 3,
    "listenname": "Williams-Christ Birne",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": "Williams Christbirne",
    "obstart": "Birne",
@@ -4409,18 +5559,20 @@
   },
   {
    "id": "8-4",
-   "lat": 50.3213111,
-   "lon": 9.3580998,
+   "lat": 50.3212049,
+   "lon": 9.3580886,
    "px": [
-    612.8,
-    883.6
+    605.4,
+    1521.6
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 8,
    "platz": 4,
    "listenname": "Wiltshire (weiße Wachsrenette)",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
+   "pflege": "Schorfbehandlung",
    "sorte": "Schöner aus Wiltshire",
    "obstart": "Apfel",
    "synonyme": [
@@ -4521,14 +5673,16 @@
    "lon": 9.3582461,
    "px": [
     717.6,
-    1001.8
+    1521.8
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 8,
    "platz": 5,
    "listenname": "Elstar-Apfel",
+   "gepflanzt": "2013-11-02",
    "zuordnung": "wahrscheinlich",
+   "pflege": "Schorfbehandlung",
    "sorte": "Elstar",
    "obstart": "Apfel",
    "synonyme": [],
@@ -4627,82 +5781,77 @@
    "lon": 9.3583981,
    "px": [
     825.6,
-    972.4
+    1492.4
    ],
    "bilder": 3,
    "gelistet": true,
    "reihe": 8,
    "platz": 6,
-   "listenname": "Luna-Apfel",
-   "zuordnung": "wahrscheinlich",
-   "sorte": "Luna",
+   "listenname": "Colina-Apfel",
+   "gepflanzt": "2013-11-02",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "die alte und die neue Liste nennen hier verschiedene Sorten",
+   "sorte": "Collina",
    "obstart": "Apfel",
-   "synonyme": [
-    "UEB 3375/2"
-   ],
-   "herkunft": "Tschechien (Institut für experimentelle Botanik); Topaz × Golden Delicious, EU-Sortenschutz 2008",
+   "synonyme": [],
+   "herkunft": "Niederlande; Priscilla × Elstar",
    "pflueckreife": {
-    "text": "Mitte Oktober",
-    "von": "10-2",
-    "bis": "10-2"
+    "text": "Ende Juli bis Anfang August",
+    "von": "07-3",
+    "bis": "08-1"
    },
    "genussreife": {
-    "text": "November bis Januar (Kühllager bis März)",
-    "von": "11-1",
-    "bis": "01-3"
+    "text": "direkt ab Ernte, bis etwa Ende August",
+    "von": "07-3",
+    "bis": "08-3"
    },
-   "geschmack": "Fest, knackig, sehr saftig und angenehm süß-säuerlich.",
+   "geschmack": "Knackig, süß-säuerlich mit gutem Geschmack.",
    "verwendung": [
-    "Tafelobst"
+    "Frischverzehr",
+    "Backen",
+    "Apfelmus"
    ],
    "besonderheiten": [
-    "Schorfresistente Neuzüchtung, wenig mehltauanfällig.",
-    "Anfällig für Obstbaumkrebs.",
-    "Gelbe Frucht, teils mit orangen Bäckchen.",
-    "Gut lagerfähig."
+    "Sehr frühe Sorte, nur kurz haltbar.",
+    "Schorfresistent (Vf), mittel anfällig für Mehltau.",
+    "Neigt ohne Pflege zu Alternanz (nur jedes zweite Jahr guter Ertrag)."
    ],
    "quellen": [
     {
-     "url": "https://applebreeding.ueb.cas.cz/?p=1959",
-     "titel": "Züchter (UEB Prag): Luna",
+     "url": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/AA4771A4EABFDA39C1257984004C9555/$FILE/Resistente%20Apfelsorten%20Ruess%20OuG%202012.pdf",
+     "titel": "Ruess: Resistente Apfelsorten, Obst & Garten 1/2012",
      "felder": [
+      "sorte",
       "herkunft",
+      "pflueckreife",
+      "genussreife",
       "geschmack",
       "besonderheiten",
-      "synonyme"
-     ]
-    },
-    {
-     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
-     "titel": "LWG Bayern: Apfel-Sortenschildchen",
-     "felder": [
-      "pflueckreife",
-      "genussreife",
-      "besonderheiten"
-     ]
-    },
-    {
-     "url": "https://www.plantura.garden/obst/apfelsorten/luna",
-     "titel": "Plantura: Luna",
-     "felder": [
-      "pflueckreife",
-      "genussreife",
-      "geschmack",
       "tafel"
      ]
     },
     {
-     "url": "https://www.naturadb.de/pflanzen/malus-luna/",
-     "titel": "NaturaDB: Luna",
+     "url": "https://de.wikipedia.org/wiki/Collina_(Apfel)",
+     "titel": "Wikipedia (de): Collina (Apfel)",
      "felder": [
       "pflueckreife",
-      "genussreife"
+      "verwendung"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/malus-collina/",
+     "titel": "NaturaDB: Collina",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "besonderheiten"
      ]
     }
    ],
    "unsicher": [
-    "Sorte: Deutung als tschechische Sorte 'Luna' (UEB 3375/2); Sortenechtheit am Baum prüfen.",
-    "Genussreife: LWG bis Januar, NaturaDB Kühllager bis März."
+    "Sorte: 'Colina' wird als 'Collina' gedeutet.",
+    "Genussreife nicht ausdrücklich genannt: abgeleitet aus Ernte Ende Juli/Anfang August und höchstens 4-6 Wochen Kühllager (Ruess, NaturaDB); ohne Kühlung vermutlich kürzer.",
+    "NaturaDB: teils etwas mehlig."
    ],
    "tafel": {
     "s": 3,
@@ -4711,240 +5860,1089 @@
     "f_wort": "knackig"
    },
    "gruppen": [
-    "lager"
+    "frueh"
    ],
    "bild": {
     "datei": "bilder/8-6.jpg",
     "b": 800,
-    "h": 354,
+    "h": 589,
     "bearbeitet": "verkleinert",
     "urheber": "joergens.mi",
-    "lizenz": "CC BY-SA 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "seite": "https://commons.wikimedia.org/wiki/File:Luna_jm55207.jpg"
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Collina_(apple)_jm119841.jpg"
    },
-   "kachel": "bilder/8-6_t.jpg"
+   "kachel": "bilder/8-6_t.jpg",
+   "quer": {
+    "datei": "bilder/8-6.jpg",
+    "b": 800,
+    "h": 589,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Collina_(apple)_jm119841.jpg",
+    "ganz": true
+   }
   },
   {
-   "id": "X1",
-   "lat": 50.3216264,
-   "lon": 9.3575152,
-   "px": [
-    195.0,
-    535.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X2",
-   "lat": 50.3215238,
-   "lon": 9.3575144,
-   "px": [
-    195.0,
-    649.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X3",
-   "lat": 50.3213049,
-   "lon": 9.3579426,
-   "px": [
-    501.0,
-    891.0
-   ],
-   "bilder": 3,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X4",
-   "lat": 50.3214748,
-   "lon": 9.3582642,
-   "px": [
-    729.0,
-    701.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X5",
-   "lat": 50.3213705,
-   "lon": 9.358255,
-   "px": [
-    723.0,
-    817.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X6",
-   "lat": 50.3213755,
-   "lon": 9.3577718,
-   "px": [
-    379.0,
-    813.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X7",
-   "lat": 50.3211855,
-   "lon": 9.3581553,
-   "px": [
-    653.0,
-    1023.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X8",
-   "lat": 50.3214403,
-   "lon": 9.3583651,
-   "px": [
-    801.0,
-    739.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X9",
-   "lat": 50.3211787,
-   "lon": 9.3580232,
-   "px": [
-    559.0,
-    1031.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X10",
-   "lat": 50.3211903,
-   "lon": 9.3583351,
-   "px": [
-    781.0,
-    1017.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X11",
-   "lat": 50.3214181,
-   "lon": 9.3579603,
-   "px": [
-    513.0,
-    765.0
-   ],
-   "bilder": 1,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X12",
-   "lat": 50.3214871,
-   "lon": 9.3583542,
-   "px": [
-    793.0,
-    687.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X13",
-   "lat": 50.321626,
-   "lon": 9.3576248,
-   "px": [
-    273.0,
-    535.0
-   ],
-   "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
-  },
-  {
-   "id": "X14",
+   "id": "9-2",
    "lat": 50.3211685,
    "lon": 9.3578264,
    "px": [
     419.0,
-    1043.0
+    1563.0
    ],
    "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
+   "gelistet": true,
+   "reihe": 9,
+   "platz": 2,
+   "listenname": "Apfel Quitte Liomon AYvasi",
+   "gepflanzt": "2024-11-16",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Limon Ayvasi",
+   "obstart": "Quitte",
+   "synonyme": [
+    "Zitronenquitte"
+   ],
+   "herkunft": "Türkei, dort eine der Hauptsorten",
+   "pflueckreife": {
+    "text": "etwa Oktober",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "genussreife": {
+    "text": "ab der Ernte, kühl gelagert bis zu 4 Monate",
+    "von": "10-1",
+    "bis": "01-3"
+   },
+   "geschmack": "Aromatisch süß-säuerlich mit zitronigem Geschmack.",
+   "verwendung": [
+    "Frischverzehr in dünnen Scheiben",
+    "Marmelade",
+    "Gelee"
+   ],
+   "besonderheiten": [
+    "Apfelquitte, die man auch roh essen kann.",
+    "Große, zitronengelbe Früchte mit aromatischem Duft.",
+    "Selbstfruchtbar, mit einer zweiten Quitte trägt sie besser."
+   ],
+   "quellen": [
+    {
+     "url": "https://suedflora.de/produkt/quittenbaum-mispelbaum/limon-ayvasi-zitronenquitte-kaufen/",
+     "titel": "Südflora: Limon Ayvasi",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://schreiber-baum.at/produkt/limon-ayvasi/",
+     "titel": "Obstbaumschule Schreiber: Limon Ayvasi",
+     "felder": [
+      "pflueckreife"
+     ]
+    },
+    {
+     "url": "https://www.baumschule-vielhaber.at/shop/quitten/",
+     "titel": "Baumschule Vielhaber: Quitten",
+     "felder": [
+      "geschmack",
+      "pflueckreife"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reifezeit: Südflora September/Oktober, Schreiber Anfang Oktober, Vielhaber ab Ende Oktober.",
+    "Schale: Südflora kurz behaart, Vielhaber ganz ohne Flaum.",
+    "Alle Angaben stammen von Baumschulen, die sie verkaufen."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/9-2.jpg",
+    "b": 800,
+    "h": 699,
+    "bearbeitet": "verkleinert",
+    "urheber": "Dontworry",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Quitte-082.jpg",
+    "hinweis": "Beispielbild einer Quitte, nicht genau diese Sorte."
+   },
+   "kachel": "bilder/9-2_t.jpg"
   },
   {
-   "id": "X15",
-   "lat": 50.3216911,
-   "lon": 9.3575185,
+   "id": "9-3",
+   "lat": 50.3211787,
+   "lon": 9.3580232,
    "px": [
-    197.0,
-    463.0
+    559.0,
+    1551.0
    ],
    "bilder": 2,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
+   "gelistet": true,
+   "reihe": 9,
+   "platz": 3,
+   "listenname": "Reihnischer-Bohnapfel",
+   "gepflanzt": "2024-11-16",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Rheinischer Bohnapfel",
+   "obstart": "Apfel",
+   "synonyme": [
+    "Großer Rheinischer Bohnapfel"
+   ],
+   "herkunft": "Neuwieder Becken am Mittelrhein, etwa 1750 bis 1800",
+   "pflueckreife": {
+    "text": "Ende Oktober bis Anfang November",
+    "von": "10-3",
+    "bis": "11-1"
+   },
+   "genussreife": {
+    "text": "Januar bis April oder Mai",
+    "von": "01-1",
+    "bis": "04-3"
+   },
+   "geschmack": "Frisch vom Baum hart und sauer, nach dem Lagern mild, saftig und leicht süß-säuerlich.",
+   "verwendung": [
+    "Most",
+    "Saft",
+    "Brennen",
+    "Wirtschaftsapfel"
+   ],
+   "besonderheiten": [
+    "Einer der besten Äpfel für Saft und Most.",
+    "Hält sich sehr lange im Lager.",
+    "Robuster, alt werdender Baum, trägt aber nicht jedes Jahr viel.",
+    "Laut Erfahrungsberichten bei Apfelallergie eher gut verträglich (keine Garantie, nur 11 Meldungen)."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "herkunft",
+      "verwendung",
+      "besonderheiten",
+      "mehrdeutig"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Rheinischer_Bohnapfel",
+     "titel": "Wikipedia: Bohnapfel",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.bund-lemgo.de/apfelallergie.html",
+     "titel": "BUND Lemgo: Apfelallergie",
+     "felder": [
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reife: Wikipedia Ernte ab Mitte Oktober, genussreif ab Februar und haltbar bis Juni.",
+    "Herkunft: LWG nennt den Niederrhein, Wikipedia das Neuwieder Becken."
+   ],
+   "mehrdeutig": [
+    {
+     "name": "Bohnapfel",
+     "text": "heißt auch eine andere Sorte, der Friedberger Bohnapfel."
+    }
+   ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "mild und leicht süß-säuerlich, erst nach dem Lagern",
+    "hinweis": "Frisch vom Baum ist er hart und sauer. Die Einordnung gilt für gelagerte Äpfel."
+   },
+   "gruppen": [
+    "most",
+    "lager"
+   ],
+   "bild": {
+    "datei": "bilder/9-3.jpg",
+    "b": 800,
+    "h": 608,
+    "bearbeitet": "verkleinert",
+    "urheber": "Sven Teschke",
+    "lizenz": "CC BY-SA 3.0 de",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "seite": "https://commons.wikimedia.org/wiki/File:Malus_Rheinischer_Bohnapfel_4213.jpg"
+   },
+   "kachel": "bilder/9-3_t.jpg",
+   "quer": {
+    "datei": "bilder/9-3_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Bohnapfel,_National_Fruit_Collection_(acc._1948-679).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
+   }
   },
   {
-   "id": "X16",
-   "lat": 50.3212135,
-   "lon": 9.3577667,
+   "id": "9-4",
+   "lat": 50.3211855,
+   "lon": 9.3581553,
    "px": [
-    376.2,
-    993.2
+    653.0,
+    1543.0
    ],
-   "bilder": 3,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 9,
+   "platz": 4,
+   "listenname": "gelber Richard",
+   "gepflanzt": "2024-11-16",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Gelber Richard",
+   "obstart": "Apfel",
+   "synonyme": [
+    "Körchower Grand Richard",
+    "Stintenburger",
+    "Winter-Richard"
+   ],
+   "herkunft": "Körchow (Mecklenburg), um 1800",
+   "pflueckreife": {
+    "text": "Mitte bis Ende September",
+    "von": "09-2",
+    "bis": "09-3"
+   },
+   "genussreife": {
+    "text": "Mitte Oktober bis Dezember",
+    "von": "10-2",
+    "bis": "12-3"
+   },
+   "geschmack": "Sehr saftig, süß-säuerlich mit feinem Aroma.",
+   "verwendung": [
+    "Tafelobst",
+    "Most",
+    "Backen"
+   ],
+   "besonderheiten": [
+    "Hellgrüne bis gelbe, kegelförmige Früchte.",
+    "Anfällig für Schorf und Mehltau.",
+    "Reife Früchte fallen leicht herunter.",
+    "War 2021 Apfel des Jahres in Mecklenburg-Vorpommern."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "herkunft",
+      "geschmack",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Gelber_Richard",
+     "titel": "Wikipedia: Gelber Richard",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+     "titel": "Stadt Walldorf: Apfelsorten",
+     "felder": [
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.naturadb.de/pflanzen/malus-gelber-richard/",
+     "titel": "NaturaDB: Gelber Richard",
+     "felder": [
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Ernte: NaturaDB nennt Anfang bis Mitte Oktober.",
+    "Geschmack: LWG süß, Wikipedia süß-säuerlich, NaturaDB weinsäuerlich."
+   ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 2,
+    "f_wort": "mürbe",
+    "hinweis": "LWG Bayern nennt ihn süß, NaturaDB weinsäuerlich."
+   },
+   "gruppen": [
+    "most"
+   ],
+   "bild": {
+    "datei": "bilder/9-4.jpg",
+    "b": 800,
+    "h": 581,
+    "bearbeitet": "verkleinert",
+    "urheber": "Sven Teschke",
+    "lizenz": "CC BY-SA 3.0 de",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "seite": "https://commons.wikimedia.org/wiki/File:Malus_Gelber_Richard_4469.jpg"
+   },
+   "kachel": "bilder/9-4_t.jpg"
   },
   {
-   "id": "X17",
-   "lat": 50.3212049,
-   "lon": 9.3580886,
+   "id": "9-5",
+   "lat": 50.3211903,
+   "lon": 9.3583351,
    "px": [
-    605.4,
-    1001.6
+    781.0,
+    1537.0
    ],
-   "bilder": 3,
-   "gelistet": false,
-   "obstart": "unbekannt",
-   "zuordnung": "offen"
+   "bilder": 2,
+   "gelistet": true,
+   "reihe": 9,
+   "platz": 5,
+   "listenname": "Goldpermäne",
+   "gepflanzt": "2024-11-16",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Goldparmäne",
+   "obstart": "Apfel",
+   "synonyme": [
+    "Wintergoldparmäne",
+    "Goldrenette",
+    "Königin der Renetten",
+    "King of the Pippins"
+   ],
+   "herkunft": "wahrscheinlich Normandie (Frankreich), um 1510",
+   "pflueckreife": {
+    "text": "Ende September bis Mitte Oktober",
+    "von": "09-3",
+    "bis": "10-2"
+   },
+   "genussreife": {
+    "text": "Oktober bis Januar",
+    "von": "10-1",
+    "bis": "01-3"
+   },
+   "geschmack": "Saftig, süß mit wenig Säure und typisch nussigem Aroma.",
+   "verwendung": [
+    "Tafelobst",
+    "Brennen"
+   ],
+   "besonderheiten": [
+    "Eine der ältesten bekannten Apfelsorten.",
+    "Braucht Pflege: anfällig für Schorf und Krebs.",
+    "Laut Erfahrungsberichten bei Apfelallergie eher gut verträglich (keine Garantie)."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Apfel-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "herkunft",
+      "besonderheiten",
+      "verwendung"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Goldparm%C3%A4ne",
+     "titel": "Wikipedia: Goldparmäne",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+     "titel": "Stadt Walldorf: Apfelsorten",
+     "felder": [
+      "geschmack",
+      "verwendung",
+      "genussreife",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.bund-lemgo.de/apfelallergie.html",
+     "titel": "BUND Lemgo: Apfelallergie",
+     "felder": [
+      "besonderheiten",
+      "mehrdeutig"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Genussreife: LWG bis Februar, Walldorf nur bis Dezember.",
+    "Ernte: Walldorf Mitte bis Ende September, LWG Mitte Oktober.",
+    "Herkunft: Walldorf nennt England 1204."
+   ],
+   "mehrdeutig": [
+    {
+     "name": "Goldrenette",
+     "text": "steht auch im vollen Namen des Freiherrn von Berlepsch (Baum 4-2)."
+    }
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß, wenig Säure"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/9-5.jpg",
+    "b": 800,
+    "h": 577,
+    "bearbeitet": "verkleinert",
+    "urheber": "Sven Teschke",
+    "lizenz": "CC BY-SA 3.0 de",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "seite": "https://commons.wikimedia.org/wiki/File:Malus_Goldparmäne_4459.jpg"
+   },
+   "kachel": "bilder/9-5_t.jpg",
+   "quer": {
+    "datei": "bilder/9-5_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_King_of_the_Pippins,_National_Fruit_Collection_(acc._1972-030).jpg",
+    "hinweis": "Beschriftet als King of the Pippins, ein anderer Name der Goldparmäne.",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
+   }
+  },
+  {
+   "id": "B1",
+   "lat": 50.3221095,
+   "lon": 9.3583195,
+   "px": [
+    765.0,
+    515.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "block": true,
+   "platz": 1,
+   "listenname": "Walnuß",
+   "gepflanzt": "2024-07-08",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "für eine Pflanzung 2024 ist der Baum im Luftbild auffallend groß",
+   "sorte": "Walnuss",
+   "obstart": "Walnuss",
+   "synonyme": [],
+   "herkunft": "vermutlich mit den Römern nach Deutschland gekommen",
+   "pflueckreife": {
+    "text": "Ende September bis Anfang Oktober",
+    "von": "09-3",
+    "bis": "10-1"
+   },
+   "genussreife": {
+    "text": "frisch zur Ernte, danach getrocknet",
+    "von": "09-3",
+    "bis": "10-1"
+   },
+   "geschmack": null,
+   "verwendung": [
+    "Nüsse",
+    "Nusslikör und Schwarze Nüsse aus grünen Früchten im Juni"
+   ],
+   "besonderheiten": [
+    "Reif, wenn die grüne Hülle aufplatzt und die Nüsse herunterfallen.",
+    "Trägt erst nach 10 bis 20 Jahren.",
+    "Junge Triebe erfrieren leicht bei Spätfrost.",
+    "Wird 15 bis 25 Meter hoch."
+   ],
+   "quellen": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Echte_Walnuss",
+     "titel": "Wikipedia: Echte Walnuss",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Die Liste nennt nur „Walnuß“, keine Sorte."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/3-0a.jpg",
+    "b": 800,
+    "h": 573,
+    "bearbeitet": "verkleinert",
+    "urheber": "Jamain",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Juglans_regia_fruit,_Mouscron,_Belgium.jpg"
+   },
+   "kachel": "bilder/3-0a_t.jpg"
+  },
+  {
+   "id": "B2",
+   "lat": 50.3221281,
+   "lon": 9.3584194,
+   "px": [
+    836.0,
+    494.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "block": true,
+   "platz": 2,
+   "listenname": "Mispel",
+   "gepflanzt": "2023-11-11",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Mispel",
+   "obstart": "Mispel",
+   "synonyme": [],
+   "herkunft": "Vorderasien, schon sehr lange in Europa",
+   "pflueckreife": {
+    "text": "Mitte Oktober bis Anfang November",
+    "von": "10-2",
+    "bis": "11-1"
+   },
+   "genussreife": {
+    "text": "erst nach Frost oder etwa 20 Tagen Lagerung, wenn sie weich sind",
+    "von": "11-1",
+    "bis": null
+   },
+   "geschmack": "Weich und teigig, süß-säuerlich und etwas herb, mit leichtem Apfelduft.",
+   "verwendung": [
+    "Frischverzehr, wenn weich",
+    "Gelee und Konfitüre",
+    "Saft und Likör"
+   ],
+   "besonderheiten": [
+    "Vor dem Frost sind die Früchte hart und noch nicht genießbar.",
+    "Selbstfruchtbar, ein Baum genügt.",
+    "Wurde wie der Speierling oft dem Apfelwein zugesetzt.",
+    "Wird 4 bis 6 Meter hoch."
+   ],
+   "quellen": [
+    {
+     "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/mispel_infoschrift_3155.pdf",
+     "titel": "Bayerische Gartenakademie: Mispel",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://austria-forum.org/af/Heimatlexikon/Mispel",
+     "titel": "Austria-Forum: Mispel",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "verwendung"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Echte_Mispel",
+     "titel": "Wikipedia: Mispel",
+     "felder": [
+      "pflueckreife"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Die Liste nennt keine Sorte.",
+    "Wann sie weich ist, hängt vom Frost ab. Anfang November ist aus Ernte und 20 Tagen Lagerung gerechnet."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/B2.jpg",
+    "b": 800,
+    "h": 330,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mispel_jm55216_(cropped).jpg"
+   },
+   "kachel": "bilder/B2_t.jpg"
+  },
+  {
+   "id": "B3",
+   "lat": 50.3221422,
+   "lon": 9.3585249,
+   "px": [
+    911.0,
+    478.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "block": true,
+   "platz": 3,
+   "listenname": "Speierling",
+   "gepflanzt": "2017-11-01",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "die Stelle ist nach dem Luftbild und der Reihenfolge auf der Liste geschätzt",
+   "sorte": "Speierling",
+   "obstart": "Speierling",
+   "synonyme": [
+    "Spierling",
+    "Sperberbaum",
+    "Sporapfel"
+   ],
+   "herkunft": null,
+   "pflueckreife": {
+    "text": "Mitte September bis Oktober",
+    "von": "09-2",
+    "bis": "10-3"
+   },
+   "genussreife": {
+    "text": "wenn die Früchte weich sind",
+    "von": "09-2",
+    "bis": "10-3"
+   },
+   "geschmack": "Weich und reif wie feines Apfelmus, vorher so sauer, dass man ihn nicht essen kann.",
+   "verwendung": [
+    "Apfelwein (Saft noch unreifer Früchte)",
+    "Frischverzehr, wenn weich"
+   ],
+   "besonderheiten": [
+    "Eine der seltensten Baumarten in Deutschland, Baum des Jahres 1993.",
+    "Ein wenig Saft macht Apfelwein klar, haltbar und herb.",
+    "Trägt besser, wenn ein zweiter Speierling in der Nähe steht.",
+    "Verträgt das Schneiden der Äste schlecht.",
+    "Wird frei stehend bis 20 Meter hoch."
+   ],
+   "quellen": [
+    {
+     "url": "https://www.sdw.de/fileadmin/Bundesverband/01_Dateien/Infobl%C3%A4tter/Faltblatt_Speierling.pdf",
+     "titel": "Schutzgemeinschaft Deutscher Wald: Speierling",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Speierling",
+     "titel": "Wikipedia: Speierling",
+     "felder": [
+      "synonyme",
+      "pflueckreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Manche Bäume reifen laut SDW erst im November."
+   ],
+   "gruppen": [
+    "most"
+   ],
+   "bild": {
+    "datei": "bilder/B3.jpg",
+    "b": 800,
+    "h": 433,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Speierling_jm55215.jpg"
+   },
+   "kachel": "bilder/B3_t.jpg",
+   "quer": {
+    "datei": "bilder/B3_q.jpg",
+    "b": 800,
+    "h": 800,
+    "urheber": "Superbass",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:2018-09-22-Sorbus_domestica_(fruit)-0695.jpg",
+    "ganz": true
+   }
+  },
+  {
+   "id": "B4",
+   "gelistet": true,
+   "block": true,
+   "platz": 4,
+   "listenname": "Esskastanie Castana sativa 'Doree de Lyon'",
+   "gepflanzt": "2023-11-11",
+   "zuordnung": "Stelle fehlt",
+   "sorte": "Dorée de Lyon",
+   "obstart": "Esskastanie",
+   "synonyme": [
+    "Doré de Lyon"
+   ],
+   "herkunft": "Monts du Lyonnais (Frankreich)",
+   "pflueckreife": {
+    "text": "Oktober",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "genussreife": {
+    "text": "frisch zur Ernte",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "geschmack": "Aromatisch.",
+   "verwendung": [
+    "Rösten",
+    "Backen",
+    "Likör"
+   ],
+   "besonderheiten": [
+    "Mittelgroße bis große, rotbraune Früchte.",
+    "Braucht eine zweite Sorte zum Bestäuben, zum Beispiel Belle Epine.",
+    "Wird 6 bis 10 Meter hoch.",
+    "Frische Kastanien verderben schnell."
+   ],
+   "quellen": [
+    {
+     "url": "https://www.naturadb.de/pflanzen/castanea-sativa-doree-de-lyon/",
+     "titel": "NaturaDB: Doree de Lyon",
+     "felder": [
+      "pflueckreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://areq.net/lang/fr/Ch%C3%A2taigne.html",
+     "titel": "Areq: Châtaigne (Sortenliste)",
+     "felder": [
+      "herkunft",
+      "genussreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.lidl.de/p/esskastanie-dore-de-lyon-buschbaum-veredelt-im-5-liter-topf-800-bis-900-cm-wuchshoehe/p100167281",
+     "titel": "Lidl: Esskastanie Doré de Lyon",
+     "felder": [
+      "synonyme",
+      "pflueckreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Edelkastanie",
+     "titel": "Wikipedia: Edelkastanie",
+     "felder": [
+      "verwendung",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/B4.jpg",
+    "b": 800,
+    "h": 600,
+    "bearbeitet": "verkleinert",
+    "urheber": "Benjamin Gimmel, BenHur",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Frucht_der_Edelkastanie.jpg",
+    "hinweis": "Beispielbild einer Esskastanie, nicht genau diese Sorte."
+   },
+   "kachel": "bilder/B4_t.jpg"
+  },
+  {
+   "id": "B5",
+   "lat": 50.3221916,
+   "lon": 9.3588343,
+   "px": [
+    1131.0,
+    422.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "block": true,
+   "platz": 5,
+   "listenname": "Mostbirne Palmischbirne",
+   "gepflanzt": "2020-11-01",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "die Stelle ist nach dem Luftbild und der Reihenfolge auf der Liste geschätzt",
+   "sorte": "Palmischbirne",
+   "obstart": "Birne",
+   "synonyme": [
+    "Böhmische Birne",
+    "Schwabenbirne",
+    "Mädlesbirne"
+   ],
+   "herkunft": "Württemberg, schon 1598 beschrieben",
+   "pflueckreife": {
+    "text": "Anfang bis Mitte September",
+    "von": "09-1",
+    "bis": "09-2"
+   },
+   "genussreife": {
+    "text": "September",
+    "von": "09-1",
+    "bis": "09-3"
+   },
+   "geschmack": "Süßherb und würzig, wird schnell teigig.",
+   "verwendung": [
+    "Most",
+    "Obstbrand",
+    "Dörren"
+   ],
+   "besonderheiten": [
+    "Kleine Früchte, 50 bis 60 Gramm.",
+    "Trägt reich und regelmäßig.",
+    "Wenig anfällig, auch gegen Feuerbrand widerstandsfähig.",
+    "Wird ein mächtiger Baum, ähnlich einer Eiche."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_birne_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Birnen-Sortenschildchen",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "verwendung"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Palmischbirne",
+     "titel": "Wikipedia: Palmischbirne",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Herkunft: Die LWG nennt Württemberg, Wikipedia nur das Verbreitungsgebiet Württemberg, Österreich und Schweiz."
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süßherb",
+    "f": 1,
+    "f_wort": "wird schnell teigig"
+   },
+   "gruppen": [
+    "most"
+   ]
+  },
+  {
+   "id": "B6",
+   "lat": 50.3222494,
+   "lon": 9.3587532,
+   "px": [
+    1073.0,
+    358.0
+   ],
+   "bilder": 2,
+   "gelistet": true,
+   "block": true,
+   "platz": 6,
+   "listenname": "Esskastanie Belle Epine",
+   "gepflanzt": "2023-11-14",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "die Stelle ist nach dem Luftbild und der Reihenfolge auf der Liste geschätzt",
+   "sorte": "Belle Epine",
+   "obstart": "Esskastanie",
+   "synonyme": [],
+   "herkunft": "Frankreich",
+   "pflueckreife": {
+    "text": "spät, etwa Oktober",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "genussreife": {
+    "text": "frisch zur Ernte",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "geschmack": null,
+   "verwendung": [
+    "Rösten",
+    "Kochen"
+   ],
+   "besonderheiten": [
+    "Große, glänzend mahagonibraune Früchte mit dünner Schale.",
+    "Nur teilweise selbstfruchtbar, bestäubt aber andere Sorten gut.",
+    "Trägt ab dem 4. oder 5. Jahr nach dem Pflanzen.",
+    "Anfällig für Kastanienrindenkrebs."
+   ],
+   "quellen": [
+    {
+     "url": "https://www.washingtonchestnut.com/cultivars/belle-epine.html",
+     "titel": "Washington Chestnut Company: Belle Epine",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.frankpmatthews.com/catalogue/fruit-trees/chestnut/belle-epine",
+     "titel": "Frank P Matthews: Belle Epine",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.gartenjournal.net/esskastanie-sorten",
+     "titel": "Gartenjournal: Esskastanien-Sorten",
+     "felder": [
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Edelkastanie",
+     "titel": "Wikipedia: Edelkastanie",
+     "felder": [
+      "verwendung"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Die Quellen nennen nur eine späte Ernte, keinen Monat. Oktober ist geschätzt, wie bei Dorée de Lyon."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/B6.jpg",
+    "b": 800,
+    "h": 600,
+    "bearbeitet": "verkleinert",
+    "urheber": "Benjamin Gimmel, BenHur",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Frucht_der_Edelkastanie.jpg",
+    "hinweis": "Beispielbild einer Esskastanie, nicht genau diese Sorte."
+   },
+   "kachel": "bilder/B6_t.jpg"
+  },
+  {
+   "id": "B7",
+   "gelistet": true,
+   "block": true,
+   "platz": 7,
+   "listenname": "Apfel Quitte",
+   "gepflanzt": "2017-11-01",
+   "zuordnung": "Stelle fehlt",
+   "sorte": "Apfelquitte",
+   "obstart": "Quitte",
+   "synonyme": [],
+   "herkunft": "Kaukasus",
+   "pflueckreife": {
+    "text": "ab Anfang Oktober, vor dem ersten Frost",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "genussreife": {
+    "text": "ab der Ernte, nur gekocht, kühl gelagert bis zu 8 Wochen",
+    "von": "10-1",
+    "bis": "12-3"
+   },
+   "geschmack": "Gekocht fein säuerlich, roh hart und bitter.",
+   "verwendung": [
+    "Gelee",
+    "Marmelade",
+    "Kompott",
+    "Saft"
+   ],
+   "besonderheiten": [
+    "Den Flaum vor dem Verarbeiten mit einem Tuch abreiben, er ist bitter.",
+    "Die Früchte bekommen leicht Druckstellen.",
+    "Getrennt von anderem Obst lagern, sie duften stark."
+   ],
+   "quellen": [
+    {
+     "url": "https://www.gartenjournal.net/apfelquitte",
+     "titel": "Gartenjournal: Apfelquitte Konstantinopeler",
+     "felder": [
+      "pflueckreife",
+      "geschmack"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Quitte",
+     "titel": "Wikipedia: Quitte",
+     "felder": [
+      "herkunft",
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.oekotest.de/essen-trinken/quitten-haltbar-machen-so-lagern-und-verarbeiten-sie-ihre-ernte_601986_1.html",
+     "titel": "Öko-Test: Quitten lagern",
+     "felder": [
+      "genussreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.gartenjournal.net/quitte-erntezeit",
+     "titel": "Gartenjournal: Quitten ernten",
+     "felder": [
+      "pflueckreife"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Die Liste nennt nur „Apfel Quitte“, keine Sorte. Die Reifezeit gilt für die verbreitete Konstantinopeler Apfelquitte."
+   ],
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/B7.jpg",
+    "b": 800,
+    "h": 533,
+    "bearbeitet": "verkleinert",
+    "urheber": "DKrieger",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Quitten-0014.jpg",
+    "hinweis": "Beispielbild: Konstantinopeler Apfelquitte."
+   },
+   "kachel": "bilder/B7_t.jpg"
   }
  ]
 }
