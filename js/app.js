@@ -1,4 +1,4 @@
-import { kandidaten, abstand, imZeitraum, achse, dekadeVon, unterschied, aehnliche } from "./rechnen.js";
+import { kandidaten, abstand, imZeitraum, achse, dekadeVon, unterschied, aehnliche, nachReife } from "./rechnen.js";
 import * as speicher from "./speicher.js";
 import { ortung } from "./ortung.js";
 import { Karte } from "./karte.js";
@@ -8,7 +8,7 @@ import { ausAdresse, lies, verschmelze, Github } from "./abgleich.js";
 
 const inhalt = document.getElementById("inhalt"), param = new URLSearchParams(location.search);
 const heute = param.get("datum") ? new Date(param.get("datum") + "T12:00") : new Date(), JETZT = dekadeVon(heute);
-const FELDER = ["sorte", "obstart", "synonyme", "herkunft", "pflueckreife", "genussreife", "geschmack", "verwendung", "besonderheiten", "quellen", "unsicher", "bild", "mehrdeutig", "tafel", "quer", "kachel"];
+const FELDER = ["sorte", "obstart", "synonyme", "herkunft", "pflueckreife", "genussreife", "geschmack", "verwendung", "besonderheiten", "quellen", "unsicher", "bild", "mehrdeutig", "tafel", "quer", "kachel", "gruppen"];
 const ART = { "Apfel": "apfel", "Birne": "birne", "Pflaume": "pflaume", "Süßkirsche": "kirsche", "Sauerkirsche": "kirsche" };
 let daten, basis = new Map(), baeume = [], entfernte = [], karte, urls = [], platzieren = null, aufraeumen = null, sorteOffen = null;
 
@@ -31,6 +31,21 @@ async function ladeBaeume() {
   for (const x of e.values()) if (x.neu && !basis.has(x.id) && x.lat != null) alle.push(zusammen({ id: x.id, lat: x.lat, lon: x.lon }, x));
   baeume = alle.filter(b => !b.e.entfernt); entfernte = alle.filter(b => b.e.entfernt);
   karte?.setzeBaeume(baeume);
+}
+/** Einmalig je Gerät nach der Korrektur vom 24.12.2026: Als neue Bäume eingetragene Kirschen gehen in 1-2 und 1-4 auf (samt Stelle, Notiz, Fotos),
+    und der versehentlich entfernte Baum aus Spalte 4 kommt zurück, sofern es genau einer ist. */
+async function korrigiereEinmal() {
+  if (merke.get("korrektur1224")) return; const sagt = [];
+  for (const id of ["1-2", "1-4"]) {
+    const e = await speicher.aenderungen(), alt = e.find(x => x.id === id) || {}, n = e.filter(x => x.neu && !x.entfernt && x.sorteVon === id && x.lat != null && abstand(x, basis.get(id)) < 8); if (n.length !== 1) continue;
+    const [k] = n, stelle = alt.lat == null ? { lat: k.lat, lon: k.lon, gps: k.gps ?? null } : {};
+    await speicher.aendere(id, { ...stelle, notiz: [alt.notiz, k.notiz].filter(Boolean).join("\n") || null, entfernt: null });
+    for (const f of await speicher.alleFotos()) if (f.baum === k.id) await speicher.fotoSpeichern({ ...f, baum: id });
+    await speicher.aendere(k.id, { entfernt: true }); sagt.push(`${id} steht jetzt an deiner Stelle.`);
+  }
+  const weg = (await speicher.aenderungen()).filter(e => e.entfernt && /^\d-4$/.test(e.id) && e.geaendert < "2026-12-24T14:40");
+  if (weg.length === 1) { await speicher.aendere(weg[0].id, { entfernt: null }); sagt.push(`${basis.get(weg[0].id).sorte} ist wieder da.`); }
+  if (sagt.length) { await ladeBaeume(); melde(sagt.join(" ")); } merke.set("korrektur1224", "1");
 }
 const baum = id => baeume.find(b => b.id === id);
 const fotoUrl = (f, klein) => { const b = klein ? f.klein || f.blob : f.blob; if (!b) return `gemeinsam/fotos/${f.id}${klein ? "_k" : ""}.jpg`; const u = URL.createObjectURL(b); urls.push(u); return u; };
@@ -136,22 +151,38 @@ function tafelPlatzieren() {
 
 /* ---------- Liste ---------- */
 const filter = { text: "", art: "alle" };
-const CHIPS = [["alle", "Alle"], ["pfluecken", "Jetzt pflücken"], ["essen", "Jetzt genussreif"], ["apfel", "Äpfel"], ["birne", "Birnen"], ["kirsche", "Kirschen"], ["pflaume", "Pflaumen"], ["offen", "Ohne Sorte"]];
-function ansichtListe() {
+const CHIPS = [["alle", "Alle"], ["pfluecken", "Jetzt pflücken"], ["essen", "Jetzt genussreif"], ["frueh", "Frühe Äpfel"], ["lager", "Lageräpfel"], ["most", "Most"], ["apfel", "Äpfel"], ["birne", "Birnen"], ["kirsche", "Kirschen"], ["pflaume", "Pflaumen"], ["offen", "Ohne Sorte"]];
+const GRUPPEN = { frueh: "Ab der Ernte essreif, müssen nicht lagern.", lager: "Halten gelagert bis Februar oder länger.", most: "In den Quellen für Most oder Apfelwein genannt." };
+const LISTENWAHL = [["", "Liste"], ["pflueckreife", "Pflückreife"], ["genussreife", "Genussreife"]];
+const listenwahl = jetzt => el("nav", { class: "wahl", "aria-label": "Ansicht" }, LISTENWAHL.map(([k, t]) => el("a", { href: "#/liste" + (k && "/" + k), "aria-current": k === jetzt ? "page" : null }, t)));
+/** Reifekalender: je Sorte eine Zeile mit Balken von Juni bis Mai */
+function ansichtReife(feld) {
+  const pf = feld === "pflueckreife", l = nachReife(baeume, feld), jetzt = l.filter(b => imZeitraum(b[feld], JETZT)).length, ohne = baeume.length - l.length;
+  const heute = () => el("i", { class: "strich", style: `left:${((JETZT - 15 + 36) % 36 + .5) / .36}%` });
+  inhalt.replaceChildren(el("div", { class: "seite reifeplan " + (pf ? "pf" : "ge") }, el("h1", {}, pf ? "Wann pflücken?" : "Wann genießen?"), listenwahl(feld),
+    el("p", { class: "leise", role: "status" }, `${jetzt ? `Gerade ${pf ? "pflückreif" : "genussreif"}: ${jetzt} ${jetzt === 1 ? "Baum" : "Bäume"}.` : `Gerade ist nichts ${pf ? "pflückreif" : "genussreif"}.`} Der Strich ist heute.`),
+    el("div", { class: "plankopf", "aria-hidden": "true" }, el("span", { class: "zweimonate" }, ["Jun", "Aug", "Okt", "Dez", "Feb", "Apr"].map(m => el("span", {}, m)), heute())),
+    el("ul", { class: "plan" }, l.map(b => { const z = b[feld]; return el("li", {}, el("a", { href: "#/baum/" + b.id }, el("span", { class: "nr " + b.art }, b.kurz), el("span", { class: "name" }, trennbar(b.titel)),
+      el("span", { class: "bahn", role: "img", "aria-label": z.text }, heute(), achse(z).map(([a, n]) => el("i", { class: "balken" + (a === 0 ? " links" : "") + (a + n === 36 ? " rechts" : ""), style: `left:${a / .36}%;width:${n / .36}%` })), !(z.von && z.bis) && el("small", {}, z.text)))); })),
+    el("p", { class: "leise" }, `Die Zeiten sind Richtwerte und verschieben sich mit Wetter und Lage.${pf ? "" : " Viele späte Äpfel schmecken erst nach einigen Wochen im Lager."}`),
+    ohne > 0 && el("p", { class: "leise" }, `${ohne} Bäume fehlen hier, weil ihre Sorte nicht bekannt ist.`)));
+}
+function ansichtListe(art) {
+  if (art === "pflueckreife" || art === "genussreife") return ansichtReife(art);
   const ul = el("ul", { class: "baumliste" }), zahl = el("p", { class: "leise", role: "status" });
   const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const fuelle = () => {
     const t = norm(filter.text.trim()), l = baeume.filter(b => {
-      const a = filter.art, passt = a === "alle" || (a === "pfluecken" ? imZeitraum(b.pflueckreife, JETZT) : a === "essen" ? imZeitraum(b.genussreife, JETZT) : a === b.art);
+      const a = filter.art, passt = a === "alle" || (a === "pfluecken" ? imZeitraum(b.pflueckreife, JETZT) : a === "essen" ? imZeitraum(b.genussreife, JETZT) : GRUPPEN[a] ? b.gruppen?.includes(a) : a === b.art);
       return passt && (!t || norm([b.id, b.titel, b.listenname, b.obstart, ...(b.synonyme || [])].join(" ")).includes(t));
     });
-    zahl.textContent = l.length === 1 ? "1 Baum" : l.length ? `${l.length} Bäume` : filter.art === "pfluecken" ? "Gerade ist nichts pflückreif." : "Kein Baum passt dazu.";
+    zahl.textContent = l.length === 1 ? "1 Baum" : l.length ? `${l.length} Bäume` : filter.art === "pfluecken" ? "Gerade ist nichts pflückreif." : "Kein Baum passt dazu."; if (l.length && GRUPPEN[filter.art]) zahl.textContent += ". " + GRUPPEN[filter.art];
     ul.replaceChildren(...l.map(b => {
-      return el("li", {}, el("a", { href: "#/baum/" + b.id }, el("span", { class: "nr " + b.art }, b.kurz), el("span", { class: "text" }, el("strong", {}, b.titel), el("small", {}, kurzinfo(b))), b.bild && el("img", { src: b.bild.datei.replace(".jpg", "_k.jpg"), alt: "", loading: "lazy", width: 46, height: 46 })));
+      return el("li", {}, el("a", { href: "#/baum/" + b.id }, el("span", { class: "nr " + b.art }, b.kurz), el("span", { class: "text" }, el("strong", {}, b.titel), el("small", {}, ["frueh", "lager"].includes(filter.art) ? "Genussreif: " + b.genussreife.text : kurzinfo(b))), b.bild && el("img", { src: b.bild.datei.replace(".jpg", "_k.jpg"), alt: "", loading: "lazy", width: 46, height: 46 })));
     }));
   };
-  const chips = el("div", { class: "chips", role: "group", "aria-label": "Filter" }, CHIPS.map(([k, t]) => el("button", { type: "button", "aria-pressed": String(filter.art === k), onclick: e => { filter.art = k; for (const c of chips.children) c.setAttribute("aria-pressed", String(c === e.currentTarget)); fuelle(); } }, t)));
-  inhalt.replaceChildren(el("div", { class: "seite" }, el("h1", {}, "Alle Bäume"),
+  const chips = el("div", { class: "chips", role: "group", "aria-label": "Filter" }, CHIPS.map(([k, t]) => el("button", { type: "button", "aria-pressed": String(filter.art === k), onclick: e => { filter.art = k; for (const c of chips.children) c.setAttribute("aria-pressed", String(c === e.currentTarget)); e.currentTarget.scrollIntoView({ block: "nearest", inline: "center" }); fuelle(); } }, t)));
+  inhalt.replaceChildren(el("div", { class: "seite" }, el("h1", {}, "Alle Bäume"), listenwahl(""),
     el("input", { type: "search", value: filter.text, placeholder: "Sorte oder Nummer, z. B. Boskoop", "aria-label": "Baum suchen", oninput: e => { filter.text = e.target.value; fuelle(); } }), chips, zahl, ul));
   fuelle();
 }
@@ -361,14 +392,14 @@ async function zeige() {
   const [, ort = "ort", id] = (location.hash || "#/ort").split("/"); if (ort !== "ort") platzieren = null;
   document.body.dataset.ansicht = ort;
   for (const a of document.querySelectorAll("#leiste a")) a.toggleAttribute("aria-current", a.getAttribute("href") === "#/" + ort);
-  const f = { ort: ansichtOrt, liste: ansichtListe, geschmack: () => ansichtGeschmack(decodeURIComponent(id || "")), baum: () => ansichtBaum(decodeURIComponent(id || "")), mehr: ansichtMehr, schilder: ansichtSchilder }[ort] || ansichtOrt;
+  const f = { ort: ansichtOrt, liste: () => ansichtListe(id), geschmack: () => ansichtGeschmack(decodeURIComponent(id || "")), baum: () => ansichtBaum(decodeURIComponent(id || "")), mehr: ansichtMehr, schilder: ansichtSchilder }[ort] || ansichtOrt;
   const r = await f(); if (typeof r === "function") { if (nr === lauf) aufraeumen = r; else r(); }
   if (ort !== "ort") scrollTo(0, 0); vorher = location.hash;
 }
 async function start() {
   try {
     const a = await fetch("daten/baeume.json"); if (!a.ok) throw new Error("HTTP " + a.status); daten = await a.json();
-    basis = new Map(daten.baeume.map(b => [b.id, b])); daten.mitte = { lat: daten.karte.lat0, lon: daten.karte.lon0 }; await ladeBaeume();
+    basis = new Map(daten.baeume.map(b => [b.id, b])); daten.mitte = { lat: daten.karte.lat0, lon: daten.karte.lon0 }; await ladeBaeume(); await korrigiereEinmal();
     if (param.get("demo")) { const [lat, lon, acc] = param.get("demo").split(",").map(Number); if (isFinite(lat) && isFinite(lon)) ortung.demoAn({ lat, lon, acc: acc || 5 }); }
     addEventListener("hashchange", zeige); await zeige(); addEventListener("online", () => abgleichen()); abgleichen();
   } catch (x) { console.error(x); inhalt.replaceChildren(el("div", { class: "seite" }, el("h1", {}, "Die Seite konnte nicht laden"), el("p", {}, "Prüfe die Verbindung und lade neu. Im privaten Modus sperren manche Browser den Speicher, dann hilft ein normales Fenster."))); }

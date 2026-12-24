@@ -75,6 +75,12 @@ export function achse(z) {
   return a + n <= 36 ? [[a, n]] : [[a, 36 - a], [0, a + n - 36]];
 }
 
+/** Bäume mit Angabe zu feld ("pflueckreife" oder "genussreife"), nach Beginn ab Juni sortiert. Ohne Beginn zählt das Ende. */
+export function nachReife(baeume, feld) {
+  const auf = c => (dekade(c) - 15 + 36) % 36, l = baeume.filter(b => b[feld]?.von || b[feld]?.bis).map(b => { const z = b[feld], a = auf(z.von || z.bis); return { b, a, n: z.von && z.bis ? achse(z).reduce((s, x) => s + x[1], 0) : 0 }; });
+  return l.sort((x, y) => x.a - y.a || x.n - y.n || x.b.id.localeCompare(y.b.id)).map(x => x.b);
+}
+
 /* ---------- Geschmackstafel: s 1 süß … 5 sauer, f 1 weich … 4 knackig, f fehlt = nicht beschrieben ---------- */
 export function unterschied(von, zu) {
   const wie = (d, mehr, weniger) => d ? `${Math.abs(d) > 1 ? "deutlich" : "etwas"} ${d > 0 ? mehr : weniger}` : "";
