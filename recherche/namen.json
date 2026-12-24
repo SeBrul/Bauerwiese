@@ -1,0 +1,326 @@
+{
+ "_hinweis": "Andere Namen und Mehrdeutigkeiten, geprüft am 24.12.2026 an den Quellen. synonyme ersetzt die Liste aus sorten_*.json; belegt ergänzt, welche vorhandene Quelle (Teil der Adresse) die Namen nennt; quellen kommen neu dazu.",
+ "1-1": {
+  "belegt": [
+   "utopia.de"
+  ]
+ },
+ "1-2": {
+  "synonyme": [
+   "Große Schwarze Knorpel",
+   "Krammelkirsche",
+   "Bigarreau Gros Noir"
+  ],
+  "belegt": [
+   "prospecierara"
+  ]
+ },
+ "1-3": {
+  "belegt": [
+   "kuehkopf"
+  ],
+  "mehrdeutig": [
+   {
+    "name": "Herzapfel",
+    "text": "heißt auch der Rote Eiserapfel (Baum 2-3)."
+   },
+   {
+    "name": "Weihnachtsapfel",
+    "text": "hießen früher viele kleine rote Winteräpfel, die am Christbaum hingen."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Apfelreifeklasse",
+    "titel": "Wikipedia: Apfelreifeklasse (Weihnachtsapfel)",
+    "felder": [
+     "mehrdeutig"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Roter_Eiserapfel",
+    "titel": "Wikipedia: Roter Eiserapfel",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "2-2": {
+  "belegt": [
+   "pomologen-verein"
+  ]
+ },
+ "2-3": {
+  "mehrdeutig": [
+   {
+    "name": "Herzapfel",
+    "text": "heißt auch die Rote Sternrenette (Baum 1-3)."
+   },
+   {
+    "name": "Zigeunerapfel",
+    "text": "ist ein alter Name für mehrere Sorten, auch für Edelborsdorfer und Roten von Simonffi."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Rote_Sternrenette",
+    "titel": "Wikipedia: Rote Sternrenette",
+    "felder": [
+     "mehrdeutig"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Zigeunerapfel",
+    "titel": "Wikipedia: Zigeunerapfel",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "2-4": {
+  "belegt": [
+   "kuehkopf"
+  ],
+  "mehrdeutig": [
+   {
+    "name": "Bischofsmütze",
+    "text": "ist laut LWG Bayern auch der Name einer eigenen hessischen Lokalsorte."
+   },
+   {
+    "name": "Falscher Gravensteiner",
+    "text": "ist nicht der Gravensteiner (Baum 7-1)."
+   }
+  ],
+  "auchMehrdeutig": [
+   "lwg.bayern"
+  ]
+ },
+ "2-5": {
+  "synonyme": [
+   "Rheinischer Winterrambur",
+   "Jägerapfel",
+   "Teuringer",
+   "Menznauer Jäger",
+   "Rambur d'Hiver"
+  ],
+  "mehrdeutig": [
+   {
+    "name": "Winterrambur",
+    "text": "ist meist der Rheinische Winterrambur. Der steht auch als Baum 6-4 auf der Liste, und alle Namen hier gelten auch für ihn. Vermutlich ist es dieselbe Sorte."
+   }
+  ],
+  "auchMehrdeutig": [
+   "wikipedia"
+  ]
+ },
+ "3-1": {
+  "belegt": [
+   "wikipedia"
+  ]
+ },
+ "3-2": {
+  "belegt": [
+   "kuehkopf",
+   "lwg.bayern"
+  ]
+ },
+ "3-3": {
+  "synonyme": []
+ },
+ "3-4": {
+  "mehrdeutig": [
+   {
+    "name": "Kohlapfel",
+    "text": "heißen auch der Rote Eiserapfel (Baum 2-3) und der Braune Matapfel."
+   },
+   {
+    "name": "Zitronenapfel",
+    "text": "heißt auch der Gelbe Edelapfel. Der Holsteiner Zitronenapfel ist wieder eine andere Sorte."
+   }
+  ],
+  "auchMehrdeutig": [
+   "lwg.bayern"
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Kohlapfel",
+    "titel": "Wikipedia: Kohlapfel",
+    "felder": [
+     "mehrdeutig"
+    ]
+   },
+   {
+    "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
+    "titel": "Hessen, Schatzinsel Kühkopf: Apfelsorten des Naturschutzgebietes",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "4-1": {
+  "mehrdeutig": [
+   {
+    "name": "Reineclaude",
+    "text": "und „Ringlotte“ meinen alle Reneklöden, nicht nur diese Sorte."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Edel-Pflaume",
+    "titel": "Wikipedia: Edel-Pflaume",
+    "felder": [
+     "synonyme",
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "4-2": {
+  "belegt": [
+   "wikipedia"
+  ]
+ },
+ "4-4": {
+  "belegt": [
+   "kuehkopf",
+   "lwg.bayern"
+  ]
+ },
+ "5-2": {
+  "mehrdeutig": [
+   {
+    "name": "Ontario",
+    "text": "heißt auch ein Apfel (Baum 6-3)."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Ontarioapfel",
+    "titel": "Wikipedia: Ontarioapfel",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "5-5": {
+  "mehrdeutig": [
+   {
+    "name": "Himbeerapfel",
+    "text": "heißen mehrere Sorten, hier auf der Wiese auch Oberländer Himbeerapfel (7-4), Danziger Kantapfel (6-1) und Geflammter Kardinal (2-4)."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Himbeerapfel",
+    "titel": "Wikipedia: Himbeerapfel",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "6-1": {
+  "mehrdeutig": [
+   {
+    "name": "Erdbeerapfel",
+    "text": "heißen auch der Rote Herbstkalvill (Baum 5-5) und der Weiße Winter-Calville."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://portfoliogk.lima-city.de/files/pdf/Herbstkalvill.pdf",
+    "titel": "OIKOS-Steckbrief Roter Herbstkalvill",
+    "felder": [
+     "mehrdeutig"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Weißer_Winter-Calville",
+    "titel": "Wikipedia: Weißer Winter-Calville",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "6-3": {
+  "belegt": [
+   "wikipedia"
+  ],
+  "mehrdeutig": [
+   {
+    "name": "Ontario",
+    "text": "heißt auch eine Pflaume (Baum 5-2)."
+   }
+  ],
+  "auchMehrdeutig": [
+   "lwg.bayern"
+  ]
+ },
+ "6-4": {
+  "mehrdeutig": [
+   {
+    "name": "Winterrambur",
+    "text": "heißt auf der Liste auch Baum 2-5. Vermutlich ist es dieselbe Sorte."
+   }
+  ],
+  "auchMehrdeutig": [
+   "wikipedia"
+  ]
+ },
+ "6-5": {
+  "belegt": [
+   "kuehkopf"
+  ]
+ },
+ "7-1": {
+  "belegt": [
+   "kuehkopf"
+  ]
+ },
+ "7-3": {
+  "belegt": [
+   "wikipedia"
+  ]
+ },
+ "7-4": {
+  "mehrdeutig": [
+   {
+    "name": "Himbeerapfel",
+    "text": "ohne „Oberländer“ heißen mehrere Sorten, hier auch Roter Herbstkalvill (5-5), Danziger Kantapfel (6-1) und Geflammter Kardinal (2-4)."
+   }
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Himbeerapfel",
+    "titel": "Wikipedia: Himbeerapfel",
+    "felder": [
+     "mehrdeutig"
+    ]
+   }
+  ]
+ },
+ "7-6": {
+  "synonyme": [
+   "Boskop",
+   "Schöner aus Boskoop (rote Form)"
+  ],
+  "belegt": [
+   "wikipedia"
+  ]
+ },
+ "8-3": {
+  "belegt": [
+   "lwg.bayern"
+  ]
+ },
+ "8-6": {
+  "belegt": [
+   "ueb.cas.cz"
+  ]
+ }
+}

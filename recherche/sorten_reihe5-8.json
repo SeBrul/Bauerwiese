@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "5-1",
+  "listenname": "Dülmener-Herbstapfel",
+  "sorte": "Dülmener Herbstrosenapfel",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Dülmener Rosenapfel",
+   "Dülmener Rose",
+   "Dülmer Rose"
+  ],
+  "herkunft": "Dülmen (Westfalen), um 1870",
+  "pflueckreife": {
+   "text": "Mitte September",
+   "von": "09-2",
+   "bis": "09-2"
+  },
+  "genussreife": {
+   "text": "September bis Dezember",
+   "von": "09-3",
+   "bis": "12-3"
+  },
+  "geschmack": "Sehr saftig, locker und feinaromatisch mit harmonischer süß-säuerlicher Note.",
+  "verwendung": [
+   "Tafelobst",
+   "Küche"
+  ],
+  "besonderheiten": [
+   "Nicht über Dezember hinaus lagern, sonst leidet der Geschmack.",
+   "Robuster Baum, wenig anfällig für Schorf und Läuse, auch für windgeschützte Höhenlagen.",
+   "Frucht mittelgroß bis groß, glatte fettige Schale mit dunkelroten Streifen."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Dülmener_Rosenapfel",
+    "titel": "Wikipedia (de): Dülmener Rosenapfel",
+    "felder": [
+     "sorte",
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "herkunft",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Sorte: 'Herbstapfel' in der Liste wird als Dülmener Herbstrosenapfel gedeutet (ein Name 'Dülmener Herbstapfel' wurde nicht gefunden).",
+   "Abstammung widersprüchlich (Wikipedia: Weißer Astrachan bzw. Kreuzung mit Kasseler Renette; Suchtreffer: Gravensteiner-Sämling), deshalb nicht angegeben.",
+   "Genussreife: LWG nur bis November/Dezember."
+  ]
+ },
+ {
+  "id": "5-2",
+  "listenname": "Ontario-Pflaume",
+  "sorte": "Ontariopflaume",
+  "obstart": "Pflaume",
+  "synonyme": [
+   "Ontario"
+  ],
+  "herkunft": "USA (Rochester), 1874 in den Handel gebracht",
+  "pflueckreife": {
+   "text": "Anfang bis Mitte August",
+   "von": "08-1",
+   "bis": "08-2"
+  },
+  "genussreife": {
+   "text": "direkt nach der Ernte",
+   "von": "08-1",
+   "bis": "08-2"
+  },
+  "geschmack": "Sehr saftig und süß, aber eher wenig Aroma.",
+  "verwendung": [
+   "Frischverzehr",
+   "Kompott"
+  ],
+  "besonderheiten": [
+   "Selbstfruchtbar und guter Pollenspender.",
+   "Große, runde, gelbe Früchte; der Stein löst sich meist schlecht.",
+   "Wenig krankheitsanfällig und scharkatolerant; Wespen fressen gern an den Früchten.",
+   "In sonnenarmen Jahren oder bei Überbehang fad."
+  ],
+  "quellen": [
+   {
+    "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Pflaumensorten/ontariopflaume.pdf?cdp=a",
+    "titel": "Trentobst/Trenthorst: Ontariopflaume",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_pflaumen_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Pflaumen-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "herkunft",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Frosthärte widersprüchlich: Trenthorst nennt das Holz etwas frostempfindlich; LWG sieht Vorteile in warmem Klima."
+  ]
+ },
+ {
+  "id": "5-3",
+  "listenname": "Gewürzluiken",
+  "sorte": "Gewürzluiken",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Zufallssämling aus Württemberg, Ende 19. Jahrhundert",
+  "pflueckreife": {
+   "text": "Mitte bis Ende Oktober",
+   "von": "10-2",
+   "bis": "10-3"
+  },
+  "genussreife": {
+   "text": "Dezember bis März",
+   "von": "12-1",
+   "bis": "03-3"
+  },
+  "geschmack": "Frisch-saftig, angenehm süß-säuerlich mit ausgeprägtem Aroma.",
+  "verwendung": [
+   "Tafelobst",
+   "Most",
+   "Brennen",
+   "Backen"
+  ],
+  "besonderheiten": [
+   "Braucht warme Lagen: in kalten Lagen reift er schlecht aus und das Holz kann Frostschäden bekommen.",
+   "Anfällig für Feuerbrand, wenig für Schorf und Mehltau.",
+   "Große rotbraune Deckfarbe mit dunkelkarminroten Streifen.",
+   "Nicht dasselbe wie der ältere Luikenapfel."
+  ],
+  "quellen": [
+   {
+    "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+    "titel": "Stadt Walldorf: Apfelsorten",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "herkunft"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Gewürzluiken",
+    "titel": "Wikipedia (de): Gewürzluiken",
+    "felder": [
+     "pflueckreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-gewuerzluiken/",
+    "titel": "NaturaDB: Gewürzluiken",
+    "felder": [
+     "verwendung",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Genussreife-Ende: Walldorf bis März, LWG nur bis Januar.",
+   "NaturaDB nennt Ernte schon ab Ende September und 'Luikenapfel' als Synonym; Wikipedia/DeWiki trennen beide Sorten.",
+   "Frosthärte: NaturaDB 'frosthart', Wikipedia 'anfällig für Holzfrost'."
+  ]
+ },
+ {
+  "id": "5-4",
+  "listenname": "Roter Belefleuer",
+  "sorte": "Roter Bellefleur",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Siebenschläfer",
+   "Malmedy",
+   "Holländischer Bellefleur",
+   "Pfingstapfel",
+   "Kronenbaum"
+  ],
+  "herkunft": "Holland, um 1760",
+  "pflueckreife": {
+   "text": "Oktober",
+   "von": "10-1",
+   "bis": "10-3"
+  },
+  "genussreife": {
+   "text": "Dezember bis Mai",
+   "von": "12-1",
+   "bis": "05-3"
+  },
+  "geschmack": "Saftig und mild süß-säuerlich, nicht scharf.",
+  "verwendung": [
+   "Tafelobst",
+   "Wirtschaftsapfel"
+  ],
+  "besonderheiten": [
+   "Sehr gut lagerfähig, bis ins Frühjahr.",
+   "Sehr späte Blüte, daher auch für Höhenlagen und Spätfrostlagen geeignet.",
+   "Robust gegen Krankheiten; der junge Baum wächst langsam."
+  ],
+  "quellen": [
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Roter_Bellefleur",
+    "titel": "Wikipedia (de): Roter Bellefleur",
+    "felder": [
+     "synonyme",
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://austria-forum.org/af/Heimatlexikon/Roter_Bellefleur",
+    "titel": "Austria-Forum: Roter Bellefleur",
+    "felder": [
+     "synonyme",
+     "geschmack",
+     "genussreife"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-roter-bellefleur/",
+    "titel": "NaturaDB: Roter Bellefleur",
+    "felder": [
+     "geschmack"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Pflückreife: Wikipedia Mitte September bis Ende Oktober, Austria-Forum Ende Oktober.",
+   "Nicht verwechseln mit 'Doppelter Roter Bellefleur' oder 'Gelber Bellefleur' (LWG führt sie getrennt)."
+  ]
+ },
+ {
+  "id": "5-5",
+  "listenname": "roter-Herbstkalvill",
+  "sorte": "Roter Herbstkalvill",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Calville rouge d'automne",
+   "Echter Rotapfel",
+   "Himbeerapfel",
+   "Klingelapfel"
+  ],
+  "herkunft": "vermutlich Auvergne (Frankreich), 17. Jahrhundert",
+  "pflueckreife": {
+   "text": "Mitte September",
+   "von": "09-2",
+   "bis": "09-2"
+  },
+  "genussreife": {
+   "text": "Mitte September bis Oktober",
+   "von": "09-2",
+   "bis": "10-3"
+  },
+  "geschmack": "Saftig, mild süß-säuerlich mit auffälligem Himbeeraroma.",
+  "verwendung": [
+   "Tafelobst",
+   "Apfelmus",
+   "Saft",
+   "Dörrobst"
+  ],
+  "besonderheiten": [
+   "Rot durchzogenes Fruchtfleisch: Saft und Mus werden rosa.",
+   "Die Kerne liegen lose und rasseln beim Schütteln.",
+   "Bald essen, wird sonst mehlig.",
+   "Anfällig für Krankheiten, braucht warme Standorte und gute Böden."
+  ],
+  "quellen": [
+   {
+    "url": "https://portfoliogk.lima-city.de/files/pdf/Herbstkalvill.pdf",
+    "titel": "OIKOS-Steckbrief Roter Herbstkalvill",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "herkunft",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Roter_Herbstkalvill",
+    "titel": "Wikipedia (de): Roter Herbstkalvill",
+    "felder": [
+     "synonyme",
+     "geschmack",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Genussreife-Ende: LWG bis Oktober, OIKOS längstens bis Weihnachten.",
+   "'Himbeerapfel' wird auch für andere Sorten benutzt (vgl. 7-4)."
+  ]
+ },
+ {
+  "id": "6-1",
+  "listenname": "Danziger-Kantapfel",
+  "sorte": "Danziger Kantapfel",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Erdbeerapfel",
+   "Roter Liebesapfel",
+   "Schwäbischer Rosenapfel",
+   "Florentinerapfel"
+  ],
+  "herkunft": "alte Sorte, in Holland und Deutschland verbreitet; erstmals 1703 auf Rügen genannt",
+  "pflueckreife": {
+   "text": "Mitte bis Ende September",
+   "von": "09-2",
+   "bis": "09-3"
+  },
+  "genussreife": {
+   "text": "Mitte Oktober bis Januar",
+   "von": "10-2",
+   "bis": "01-3"
+  },
+  "geschmack": "Mäßig saftig, säuerlich mit angenehmer Würze.",
+  "verwendung": [
+   "Tafelobst",
+   "Most",
+   "Backen"
+  ],
+  "besonderheiten": [
+   "Robuste, frostharte Streuobstsorte, gut für Höhenlagen.",
+   "Glänzend rote, wachsige Schale; Fruchtfleisch mit grünen und roten Adern.",
+   "Laut Rückmeldungen häufig auch bei Apfelallergie verträglich (keine Garantie).",
+   "Auf sehr schweren Böden krebsanfällig; guter Pollenspender."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Danziger_Kantapfel",
+    "titel": "Wikipedia (de): Danziger Kantapfel",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-danziger-kantapfel/",
+    "titel": "NaturaDB: Danziger Kantapfel",
+    "felder": [
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Genussreife-Ende: LWG November, Wikipedia Januar.",
+   "Erstnennung: Wikipedia 1703, LWG 1758.",
+   "NaturaDB nennt Anfälligkeit für Mehltau und Schorf, LWG 'robust'."
+  ]
+ },
+ {
+  "id": "6-2",
+  "listenname": "Biestenfelder-Renette",
+  "sorte": "Biesterfelder Renette",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Lippe (Nordrhein-Westfalen), um 1900",
+  "pflueckreife": {
+   "text": "Anfang bis Ende September",
+   "von": "09-1",
+   "bis": "09-3"
+  },
+  "genussreife": {
+   "text": "September bis Oktober",
+   "von": "09-1",
+   "bis": "10-3"
+  },
+  "geschmack": "Sehr saftig, mürbe, süßweinig und fein würzig, erinnert an Gravensteiner.",
+  "verwendung": [
+   "Tafelobst"
+  ],
+  "besonderheiten": [
+   "Nur kurz haltbar, wird ab November mürbe.",
+   "Triploid: als Befruchter schlecht geeignet.",
+   "Etwas anfällig für Stippe, auf nassen Böden für Krebs.",
+   "Mag kühle Lagen, auch Höhenlagen; breit ausladende Krone."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Biesterfelder_Renette",
+    "titel": "Wikipedia (de): Biesterfelder Renette",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "verwendung",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Pflückreife: LWG Anfang September, Wikipedia Mitte bis Ende September.",
+   "Triploidie nur nach einer in Wikipedia zitierten Literaturstelle (F. Mühl)."
+  ]
+ },
+ {
+  "id": "6-3",
+  "listenname": "Ontario-Apfel",
+  "sorte": "Ontario",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Ontarioapfel"
+  ],
+  "herkunft": "Paris (Ontario, Kanada), um 1874; Northern Spy × Wagener",
+  "pflueckreife": {
+   "text": "Mitte Oktober bis Anfang November",
+   "von": "10-2",
+   "bis": "11-1"
+  },
+  "genussreife": {
+   "text": "Dezember bis Mai",
+   "von": "12-1",
+   "bis": "05-3"
+  },
+  "geschmack": "Saftig mit zartem Fruchtfleisch und erfrischender, spritziger Säure.",
+  "verwendung": [
+   "Tafelobst",
+   "Kochen",
+   "Backen",
+   "Saft"
+  ],
+  "besonderheiten": [
+   "Sehr lange lagerfähig; erst nach Lagerung genussreif.",
+   "Viel Vitamin C.",
+   "Blüte sehr frosthart und guter Pollenspender, das Holz aber frostempfindlich.",
+   "Kann krebsanfällig sein und Stippe bekommen."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Ontarioapfel",
+    "titel": "Wikipedia (de): Ontarioapfel",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/ontario.pdf",
+    "titel": "Kühkopf (Hessen): Ontario",
+    "felder": [
+     "herkunft",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Entstehung: LWG 'um 1850', Wikipedia/Kühkopf um 1874.",
+   "Genussreife-Beginn: Kühkopf erst ab Januar.",
+   "Holzfrost: Kühkopf 'frostunempfindlich', Wikipedia und LWG 'frostempfindlich/anfällig'."
+  ]
+ },
+ {
+  "id": "6-4",
+  "listenname": "Reihnischer-Winterrambour",
+  "sorte": "Rheinischer Winterrambur",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Rheinischer Winterrambour",
+   "Jägerapfel",
+   "Teuringer",
+   "Menznauer Jäger"
+  ],
+  "herkunft": "sehr alte Sorte, schon um 1650–1700 bekannt; genauer Ursprung unklar",
+  "pflueckreife": {
+   "text": "Mitte bis Ende Oktober",
+   "von": "10-2",
+   "bis": "10-3"
+  },
+  "genussreife": {
+   "text": "Dezember bis März (gut gelagert bis Mai)",
+   "von": "12-1",
+   "bis": "03-3"
+  },
+  "geschmack": "Saftig und schwach gewürzt; besonders gebacken mit fein-säuerlichem Aroma.",
+  "verwendung": [
+   "Wirtschaftsapfel",
+   "Tafelobst",
+   "Bratapfel",
+   "Kuchen",
+   "Saft",
+   "Brennen"
+  ],
+  "besonderheiten": [
+   "Sehr große, flachrunde, oft ungleichhälftige Früchte mit fettiger Schale.",
+   "Langlebiger, breit wachsender Baum.",
+   "Robust, etwas anfällig für Mehltau und Obstbaumkrebs."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Rheinischer_Winterrambur",
+    "titel": "Wikipedia (de): Rheinischer Winterrambur",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "herkunft",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Säure: Wikipedia 'säurearm, süßlich', NaturaDB 'vorwiegend säuerlich'.",
+   "NaturaDB nennt Ernte schon ab Ende September; Kühkopf-Angabe 'Baumreife ab Dezember' ist unplausibel und nicht verwendet.",
+   "Triploidie in den geöffneten Quellen nicht belegt."
+  ]
+ },
+ {
+  "id": "6-5",
+  "listenname": "Schöner von Nordhausen",
+  "sorte": "Schöner aus Nordhausen",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Schöner von Nordhausen",
+   "Hindenburg"
+  ],
+  "herkunft": "Nordhausen (Harz), 19. Jahrhundert",
+  "pflueckreife": {
+   "text": "Mitte Oktober",
+   "von": "10-2",
+   "bis": "10-2"
+  },
+  "genussreife": {
+   "text": "November bis April",
+   "von": "11-1",
+   "bis": "04-3"
+  },
+  "geschmack": "Saftig, säuerlich-feinaromatisch.",
+  "verwendung": [
+   "Tafelobst",
+   "Wirtschaftsapfel"
+  ],
+  "besonderheiten": [
+   "Im kühlen Keller bis ins Frühjahr lagerfähig.",
+   "Guter Pollenspender.",
+   "Gut für kühle, luftige Lagen; in feuchten Lagen ungeeignet.",
+   "Etwas anfällig für Mehltau, in regenreichen Gegenden für Schorf."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Schöner_aus_Nordhausen",
+    "titel": "Wikipedia (de): Schöner aus Nordhausen",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "herkunft",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
+    "titel": "Umweltbildung Kühkopf (Hessen): Apfelsorten",
+    "felder": [
+     "herkunft",
+     "genussreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Entstehungszeit widersprüchlich: um 1820 (Kühkopf), vor 1850 (Wikipedia), um 1890 (LWG).",
+   "Genussreife: Kühkopf erst ab Januar, LWG bis Februar/März."
+  ]
+ },
+ {
+  "id": "7-1",
+  "listenname": "Grafensteiner",
+  "sorte": "Gravensteiner",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Grafenapfel",
+   "Blumenkalvill",
+   "Sommerkönig"
+  ],
+  "herkunft": "Dänemark/Norddeutschland, seit mindestens 1669 bekannt",
+  "pflueckreife": {
+   "text": "Ende August bis Mitte September",
+   "von": "08-3",
+   "bis": "09-2"
+  },
+  "genussreife": {
+   "text": "Ende August bis Oktober",
+   "von": "08-3",
+   "bis": "10-3"
+  },
+  "geschmack": "Sehr saftig, edel-würzig und stark duftend.",
+  "verwendung": [
+   "Tafelobst",
+   "Apfelmus",
+   "Saft",
+   "Backen",
+   "Dörren",
+   "Brennen"
+  ],
+  "besonderheiten": [
+   "Schlecht lagerfähig und druckempfindlich, bald verbrauchen.",
+   "Triploid: kein Pollenspender, braucht fremde Befruchter.",
+   "Anfällig für Schorf und Mehltau, Blüte frostempfindlich.",
+   "Schale wird wachsig-fettig; laut Rückmeldungen bei Apfelallergie eher gut verträglich (keine Garantie)."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Gravensteiner",
+    "titel": "Wikipedia (de): Gravensteiner",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
+    "titel": "Umweltbildung Kühkopf (Hessen): Apfelsorten",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "geschmack"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-gravensteiner/",
+    "titel": "NaturaDB: Gravensteiner",
+    "felder": [
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Genussreife widersprüchlich: LWG bis Ende September, Kühkopf ab Anfang Oktober bis Ende Dezember; Angabe ist ein Mittelweg."
+  ]
+ },
+ {
+  "id": "7-2",
+  "listenname": "Jakob-Lebel",
+  "sorte": "Jakob Lebel",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Amiens (Frankreich), um 1825",
+  "pflueckreife": {
+   "text": "Ende September bis Mitte Oktober",
+   "von": "09-3",
+   "bis": "10-2"
+  },
+  "genussreife": {
+   "text": "Ende September bis Dezember",
+   "von": "09-3",
+   "bis": "12-3"
+  },
+  "geschmack": "Sehr saftig, mild säuerlich, ohne viel Würze; später mürbe.",
+  "verwendung": [
+   "Wirtschaftsapfel",
+   "Tafelobst",
+   "Saft",
+   "Most"
+  ],
+  "besonderheiten": [
+   "Schale wird bei Reife wachsig-fettig.",
+   "Triploid: als Befruchter nicht geeignet.",
+   "Anfällig für Schorf und Stippe.",
+   "Großer, breitkroniger Streuobstbaum, auch für rauere Lagen; trägt oft nur jedes zweite Jahr stark."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Jakob_Lebel",
+    "titel": "Wikipedia (de): Jakob Lebel",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+    "titel": "Stadt Walldorf: Apfelsorten",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-jakob-lebel/",
+    "titel": "NaturaDB: Jakob Lebel",
+    "felder": [
+     "genussreife",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Feuerbrand: NaturaDB 'stark anfällig', Walldorf 'robust'.",
+   "Wikipedia: ohne geeignetes Lager nur bis November."
+  ]
+ },
+ {
+  "id": "7-3",
+  "listenname": "Alexander-Lucas Birne",
+  "sorte": "Alexander Lucas",
+  "obstart": "Birne",
+  "synonyme": [
+   "Alexander Lucas Butterbirne",
+   "Beurré Alexandre Lucas"
+  ],
+  "herkunft": "Zufallssämling aus einem Wald bei Blois (Frankreich), um 1870",
+  "pflueckreife": {
+   "text": "Ende September bis Anfang Oktober",
+   "von": "09-3",
+   "bis": "10-1"
+  },
+  "genussreife": {
+   "text": "Ende Oktober bis Dezember",
+   "von": "10-3",
+   "bis": "12-3"
+  },
+  "geschmack": "Saftig, süß, fast ganz schmelzend, nur schwach säuerlich.",
+  "verwendung": [
+   "Tafelobst",
+   "Mus",
+   "Kompott",
+   "Einkochen"
+  ],
+  "besonderheiten": [
+   "Zu früh geerntet wird sie nicht schmelzend.",
+   "Überreife Früchte werden vom Kernhaus her teigig.",
+   "Triploid: keine Befruchtersorte für andere Birnen.",
+   "Stark schorfanfällig."
+  ],
+  "quellen": [
+   {
+    "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Birnensorte/alexander_lucas.pdf?cdp=a",
+    "titel": "Trentobst/Trenthorst: Alexander Lucas",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Alexander_Lucas",
+    "titel": "Wikipedia (de): Alexander Lucas",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_birne_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Birnen-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Wikipedia: Ernte schon ab Mitte September."
+  ]
+ },
+ {
+  "id": "7-4",
+  "listenname": "Oberländer-Himbeerapfel",
+  "sorte": "Oberländer Himbeerapfel",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Oberschwaben (Baden-Württemberg), 1854 beschrieben",
+  "pflueckreife": {
+   "text": "Ende September bis Anfang Oktober",
+   "von": "09-3",
+   "bis": "10-1"
+  },
+  "genussreife": {
+   "text": "bis Dezember",
+   "von": null,
+   "bis": "12-3"
+  },
+  "geschmack": "Wenig saftig, süß-säuerlich mit feiner, zimtartiger Würze.",
+  "verwendung": [
+   "Tafelobst",
+   "Wirtschaftsapfel",
+   "Most"
+  ],
+  "besonderheiten": [
+   "Auffällig karmin- bis purpurrot, violett bereift; Fleisch oft rot geädert.",
+   "Robust und anspruchslos, gut für Streuobst, auch in Höhenlagen.",
+   "Guter Pollenspender.",
+   "Laut Rückmeldungen bei Apfelallergie eher gut verträglich (keine Garantie)."
+  ],
+  "quellen": [
+   {
+    "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+    "titel": "Stadt Walldorf: Apfelsorten",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-oberlaender-himbeerapfel/",
+    "titel": "NaturaDB: Oberländer Himbeerapfel",
+    "felder": [
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Beginn der Genussreife in keiner geöffneten Quelle genannt (nur 'bis Dezember').",
+   "LWG führt nur 'Himbeerapfel' (Bodensee/Oberschwaben); Gleichsetzung ist eine Deutung.",
+   "Suchtreffer setzen den Namen teils mit 'Roter Winterhimbeerapfel' gleich (Seite nicht ladbar, Pflückreife dort erst ab Mitte Oktober)."
+  ]
+ },
+ {
+  "id": "7-5",
+  "listenname": "Glockenapfel",
+  "sorte": "Glockenapfel",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Weißer Winterglockenapfel",
+   "Altländer Glockenapfel",
+   "Schweizer Glockenapfel"
+  ],
+  "herkunft": "Zufallssämling, Mitte 19. Jahrhundert; Ursprung unsicher (Schweiz/Süddeutschland oder Altes Land)",
+  "pflueckreife": {
+   "text": "Mitte bis Ende Oktober",
+   "von": "10-2",
+   "bis": "10-3"
+  },
+  "genussreife": {
+   "text": "Dezember bis April",
+   "von": "12-1",
+   "bis": "04-3"
+  },
+  "geschmack": "Sehr festes, helles Fleisch mit fein-säuerlichem Geschmack und leichtem Aroma.",
+  "verwendung": [
+   "Tafelobst",
+   "Backen"
+  ],
+  "besonderheiten": [
+   "Name von der hohen Glockenform der Frucht.",
+   "Sehr gut lagerfähig.",
+   "Guter Befruchter (diploid), teilweise selbstfruchtbar.",
+   "Gelegentlich Baumkrebs; mag feuchte, fruchtbare Böden."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Glockenapfel",
+    "titel": "Wikipedia (de): Glockenapfel",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+    "titel": "Stadt Walldorf: Apfelsorten",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Herkunft widersprüchlich (Walldorf: Altes Land).",
+   "Im Kühllager laut Wikipedia bis Juni."
+  ]
+ },
+ {
+  "id": "7-6",
+  "listenname": "roter-Boskoop",
+  "sorte": "Roter Boskoop",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Roter Boskop",
+   "Schöner aus Boskoop (rote Form)"
+  ],
+  "herkunft": "Boskoop (Niederlande) 1856; rote Form als Knospenmutation 1923",
+  "pflueckreife": {
+   "text": "Ende September bis Mitte Oktober",
+   "von": "09-3",
+   "bis": "10-2"
+  },
+  "genussreife": {
+   "text": "November bis März",
+   "von": "11-1",
+   "bis": "03-3"
+  },
+  "geschmack": "Kräftig säuerlich-aromatisch, saftig; die Säure überdeckt den hohen Zuckergehalt.",
+  "verwendung": [
+   "Tafelobst",
+   "Wirtschaftsapfel"
+  ],
+  "besonderheiten": [
+   "Raue Schale, große Früchte.",
+   "Triploid: als Befruchter nicht geeignet.",
+   "Für manche Apfelallergiker verträglich (keine Garantie).",
+   "Kaum schorfanfällig, aber anfällig für Fleischbräune; starker Wuchs."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Roter_Boskoop",
+    "titel": "Wikipedia (de): Roter Boskoop",
+    "felder": [
+     "pflueckreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "herkunft",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/01_Apfelsorten.pdf",
+    "titel": "Stadt Walldorf: Apfelsorten",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
+    "titel": "Umweltbildung Kühkopf (Hessen): Apfelsorten",
+    "felder": [
+     "herkunft",
+     "geschmack"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Herkunft der roten Form: Walldorf nennt 'um 1878, Otto Lander, Boskoop' statt Mutation 1923.",
+   "Schorf: LWG 'etwas anfällig', Wikipedia 'sehr schwach'."
+  ]
+ },
+ {
+  "id": "8-1",
+  "listenname": "Colina Apfel",
+  "sorte": "Collina",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Niederlande; Priscilla × Elstar",
+  "pflueckreife": {
+   "text": "Ende Juli bis Anfang August",
+   "von": "07-3",
+   "bis": "08-1"
+  },
+  "genussreife": {
+   "text": "direkt ab Ernte, bis etwa Ende August",
+   "von": "07-3",
+   "bis": "08-3"
+  },
+  "geschmack": "Knackig, süß-säuerlich mit gutem Geschmack.",
+  "verwendung": [
+   "Frischverzehr",
+   "Backen",
+   "Apfelmus"
+  ],
+  "besonderheiten": [
+   "Sehr frühe Sorte, nur kurz haltbar.",
+   "Schorfresistent (Vf), mittel anfällig für Mehltau.",
+   "Neigt ohne Pflege zu Alternanz (nur jedes zweite Jahr guter Ertrag)."
+  ],
+  "quellen": [
+   {
+    "url": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/AA4771A4EABFDA39C1257984004C9555/$FILE/Resistente%20Apfelsorten%20Ruess%20OuG%202012.pdf",
+    "titel": "Ruess: Resistente Apfelsorten, Obst & Garten 1/2012",
+    "felder": [
+     "sorte",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Collina_(Apfel)",
+    "titel": "Wikipedia (de): Collina (Apfel)",
+    "felder": [
+     "pflueckreife",
+     "verwendung"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-collina/",
+    "titel": "NaturaDB: Collina",
+    "felder": [
+     "pflueckreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Sorte: 'Colina' wird als 'Collina' gedeutet.",
+   "Genussreife nicht ausdrücklich genannt: abgeleitet aus Ernte Ende Juli/Anfang August und höchstens 4-6 Wochen Kühllager (Ruess, NaturaDB); ohne Kühlung vermutlich kürzer.",
+   "NaturaDB: teils etwas mehlig."
+  ]
+ },
+ {
+  "id": "8-2",
+  "listenname": "Alkmene Apfel",
+  "sorte": "Alkmene",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Müncheberg, um 1930; Cox Orange × Geheimrat Dr. Oldenburg",
+  "pflueckreife": {
+   "text": "Anfang bis Mitte September",
+   "von": "09-1",
+   "bis": "09-2"
+  },
+  "genussreife": {
+   "text": "September bis Oktober",
+   "von": "09-1",
+   "bis": "10-3"
+  },
+  "geschmack": "Fest und knackig, fein-säuerliches Aroma mit Anklängen an Cox Orange.",
+  "verwendung": [
+   "Tafelobst"
+  ],
+  "besonderheiten": [
+   "Nur begrenzt lagerfähig (Kühllager bis Ende November).",
+   "Wenig anfällig für Schorf und Mehltau, aber für Feuerbrand und Krebs.",
+   "Blüte spätfrostempfindlich."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Alkmene_(Apfel)",
+    "titel": "Wikipedia (de): Alkmene (Apfel)",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "verwendung",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Genussreife-Ende: LWG bis November."
+  ]
+ },
+ {
+  "id": "8-3",
+  "listenname": "Williams-Christ Birne",
+  "sorte": "Williams Christbirne",
+  "obstart": "Birne",
+  "synonyme": [
+   "Williams Christ",
+   "Williams Bon Chrétien",
+   "Bartlett"
+  ],
+  "herkunft": "England (Berkshire), um 1770",
+  "pflueckreife": {
+   "text": "August (meist Mitte August)",
+   "von": "08-1",
+   "bis": "08-3"
+  },
+  "genussreife": {
+   "text": "etwa eine Woche nach der Ernte, Ende August bis Mitte September",
+   "von": "08-3",
+   "bis": "09-2"
+  },
+  "geschmack": "Zart schmelzend, saftig, harmonisch süß mit feiner Säure und Würze.",
+  "verwendung": [
+   "Tafelobst",
+   "Kompott",
+   "Einkochen",
+   "Saft",
+   "Brand"
+  ],
+  "besonderheiten": [
+   "Pflücken, wenn die Schale gelblich-grün wird; zu spät geerntet mehlig und fad.",
+   "Nur etwa zwei Wochen haltbar (Kühllager länger).",
+   "Anfällig für Schorf und Feuerbrand; braucht eine zweite Birnensorte zur Befruchtung."
+  ],
+  "quellen": [
+   {
+    "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Birnensorte/williams_christ.pdf?cdp=a",
+    "titel": "Trentobst/Trenthorst: Williams Christ",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_birne_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Birnen-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Williams_Christ",
+    "titel": "Wikipedia (de): Williams Christ",
+    "felder": [
+     "herkunft",
+     "genussreife",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Reifezeit: Wikipedia 'Ende August bis Anfang September', LWG Pflückreife Mitte August; Ende der Genussreife daraus plus etwa zwei Wochen Lagerung abgeleitet."
+  ]
+ },
+ {
+  "id": "8-4",
+  "listenname": "Wiltshire (weiße Wachsrenette)",
+  "sorte": "Schöner aus Wiltshire",
+  "obstart": "Apfel",
+  "synonyme": [
+   "Schöner von Wiltshire",
+   "Weiße Wachsrenette"
+  ],
+  "herkunft": "Grafschaft Wiltshire (England), vor 1840",
+  "pflueckreife": {
+   "text": "Mitte Oktober",
+   "von": "10-2",
+   "bis": "10-3"
+  },
+  "genussreife": {
+   "text": "November bis Februar",
+   "von": "11-1",
+   "bis": "02-3"
+  },
+  "geschmack": "Saftig, süß-säuerlich, leicht würzig und deutlich duftend.",
+  "verwendung": [
+   "Tafelobst",
+   "Most",
+   "Wirtschaftsapfel"
+  ],
+  "besonderheiten": [
+   "Sehr frosthart, gut für Höhenlagen und regenreiche Gebiete.",
+   "Guter Pollenspender mit regelmäßigem Ertrag.",
+   "Wenig schorfanfällig, aber anfällig für Elsinoë-Blattflecken.",
+   "Steht auf der Roten Liste gefährdeter Nutzpflanzen."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Schöner_aus_Wiltshire",
+    "titel": "Wikipedia (de): Schöner aus Wiltshire",
+    "felder": [
+     "synonyme",
+     "herkunft",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.plantura.garden/obst/apfelsorten/schoener-von-wiltshire",
+    "titel": "Plantura: Schöner von Wiltshire",
+    "felder": [
+     "synonyme",
+     "pflueckreife",
+     "genussreife",
+     "geschmack"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Genussreife-Ende: Plantura Dezember, LWG Februar/März."
+  ]
+ },
+ {
+  "id": "8-5",
+  "listenname": "Elstar-Apfel",
+  "sorte": "Elstar",
+  "obstart": "Apfel",
+  "synonyme": [],
+  "herkunft": "Elst/Wageningen (Niederlande), 1955; Golden Delicious × Ingrid Marie",
+  "pflueckreife": {
+   "text": "September",
+   "von": "09-1",
+   "bis": "09-3"
+  },
+  "genussreife": {
+   "text": "ab Ernte bis Dezember/Januar",
+   "von": "09-1",
+   "bis": "01-1"
+  },
+  "geschmack": "Sehr saftig, aromatisch und fein-säuerlich.",
+  "verwendung": [
+   "Tafelobst",
+   "Kuchen",
+   "Strudel"
+  ],
+  "besonderheiten": [
+   "Sofort nach der Ernte essbar; bei langer Lagerung mehlig.",
+   "Löst bei Apfelallergie oft Beschwerden aus.",
+   "Anfällig für Mehltau und Schorf.",
+   "Neigt zu Alternanz."
+  ],
+  "quellen": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Elstar",
+    "titel": "Wikipedia (de): Elstar",
+    "felder": [
+     "herkunft",
+     "pflueckreife",
+     "genussreife",
+     "geschmack",
+     "verwendung",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Lagerdauer: Wikipedia Kühllager bis Ende November, LWG bis Dezember/Januar.",
+   "LWG nennt Pflückreife Ende September."
+  ]
+ },
+ {
+  "id": "8-6",
+  "listenname": "Luna-Apfel",
+  "sorte": "Luna",
+  "obstart": "Apfel",
+  "synonyme": [
+   "UEB 3375/2"
+  ],
+  "herkunft": "Tschechien (Institut für experimentelle Botanik); Topaz × Golden Delicious, EU-Sortenschutz 2008",
+  "pflueckreife": {
+   "text": "Mitte Oktober",
+   "von": "10-2",
+   "bis": "10-2"
+  },
+  "genussreife": {
+   "text": "November bis Januar (Kühllager bis März)",
+   "von": "11-1",
+   "bis": "01-3"
+  },
+  "geschmack": "Fest, knackig, sehr saftig und angenehm süß-säuerlich.",
+  "verwendung": [
+   "Tafelobst"
+  ],
+  "besonderheiten": [
+   "Schorfresistente Neuzüchtung, wenig mehltauanfällig.",
+   "Anfällig für Obstbaumkrebs.",
+   "Gelbe Frucht, teils mit orangen Bäckchen.",
+   "Gut lagerfähig."
+  ],
+  "quellen": [
+   {
+    "url": "https://applebreeding.ueb.cas.cz/?p=1959",
+    "titel": "Züchter (UEB Prag): Luna",
+    "felder": [
+     "herkunft",
+     "geschmack",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
+    "titel": "LWG Bayern: Apfel-Sortenschildchen",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "besonderheiten"
+    ]
+   },
+   {
+    "url": "https://www.plantura.garden/obst/apfelsorten/luna",
+    "titel": "Plantura: Luna",
+    "felder": [
+     "pflueckreife",
+     "genussreife",
+     "geschmack"
+    ]
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/malus-luna/",
+    "titel": "NaturaDB: Luna",
+    "felder": [
+     "pflueckreife",
+     "genussreife"
+    ]
+   }
+  ],
+  "unsicher": [
+   "Sorte: Deutung als tschechische Sorte 'Luna' (UEB 3375/2); Sortenechtheit am Baum prüfen.",
+   "Genussreife: LWG bis Januar, NaturaDB Kühllager bis März."
+  ]
+ }
+]

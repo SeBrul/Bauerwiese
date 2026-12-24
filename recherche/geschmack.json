@@ -1,0 +1,758 @@
+{
+ "_hinweis": "Einordnung nach den Worten der Quellen, geprüft am 24.12.2026. s: 1 süß, 2 mild-süß (wenig Säure), 3 süß-sauer, 4 säuerlich, 5 viel Säure. f: 1 weich oder schmelzend, 2 locker, mürbe oder mittelfest, 3 fest, 4 knackig oder sehr fest, null nicht beschrieben. beleg: [Stelle, Teil der Adresse]. Keine Messwerte.",
+ "1-1": {
+  "s": 4,
+  "s_wort": "süß-säuerlich mit hohem Säureanteil",
+  "f": 4,
+  "f_wort": "knackig",
+  "beleg": [
+   [
+    "hohen Säureanteil",
+    "utopia"
+   ],
+   [
+    "knackig",
+    "utopia"
+   ]
+  ]
+ },
+ "1-2": {
+  "s": 1,
+  "s_wort": "sehr süß",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "sehr süss",
+    "prospecierara"
+   ],
+   [
+    "Fleisch fest",
+    "prospecierara"
+   ]
+  ]
+ },
+ "1-3": {
+  "s": 4,
+  "s_wort": "süßsäuerlich, die Säure überwiegt etwas",
+  "f": 2,
+  "f_wort": "mittelfest",
+  "beleg": [
+   [
+    "Vorherrschende angenehme Säure",
+    "kuehkopf"
+   ],
+   [
+    "mittelfest",
+    "wikipedia"
+   ]
+  ]
+ },
+ "1-4": {
+  "s": 4,
+  "s_wort": "mild für eine Sauerkirsche",
+  "f": 2,
+  "f_wort": "mittelfest",
+  "beleg": [
+   [
+    "less acidic",
+    "graeb"
+   ],
+   [
+    "mittelfestes Fruchtfleisch",
+    "steiermark"
+   ]
+  ]
+ },
+ "2-1": {
+  "s": 1,
+  "s_wort": "süß",
+  "f": 1,
+  "f_wort": "schmelzend",
+  "beleg": [
+   [
+    "sehr saftig und süß",
+    "wikipedia"
+   ],
+   [
+    "schmelzend",
+    "wikipedia"
+   ]
+  ]
+ },
+ "2-2": {
+  "s": 4,
+  "s_wort": "leicht säuerlich",
+  "f": 2,
+  "f_wort": "locker, eher weich",
+  "beleg": [
+   [
+    "leicht säuerlich",
+    "obstsortenerhalt"
+   ],
+   [
+    "locker und relativ weich",
+    "obstsortenerhalt"
+   ]
+  ]
+ },
+ "2-3": {
+  "s": 2,
+  "s_wort": "mildsüß, wenig Säure",
+  "f": 4,
+  "f_wort": "sehr fest",
+  "beleg": [
+   [
+    "wenig Säure bei vorherrschendem Zuckergehalt",
+    "kuehkopf"
+   ],
+   [
+    "mildsüße Frucht",
+    "lwg.bayern"
+   ],
+   [
+    "sehr fest",
+    "wikipedia"
+   ]
+  ]
+ },
+ "2-4": {
+  "s": 3,
+  "s_wort": "säuerlich-süß, erfrischend",
+  "f": 2,
+  "f_wort": "locker, mittelhart bis weich",
+  "beleg": [
+   [
+    "säuerlichsüß",
+    "wikipedia"
+   ],
+   [
+    "mittelharte bis weiche",
+    "wikipedia"
+   ]
+  ]
+ },
+ "2-5": {
+  "s": 4,
+  "s_wort": "säuerlich",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "fest, mäßig saftig, säuerlich",
+    "obstsorten-bw"
+   ],
+   [
+    "angenehm säuerlich",
+    "nabu"
+   ],
+   [
+    "Etwas vorherrschende Säure",
+    "kuehkopf"
+   ],
+   [
+    "säurearm",
+    "wikipedia"
+   ]
+  ],
+  "hinweis": "Wikipedia nennt ihn süßlich und säurearm, drei andere Quellen säuerlich."
+ },
+ "3-1": {
+  "s": 3,
+  "s_wort": "Süße und Säure ausgewogen",
+  "f": 3,
+  "f_wort": "fest, nicht knackig, später mürbe",
+  "beleg": [
+   [
+    "Balance aus Süße und Säure",
+    "wikipedia"
+   ],
+   [
+    "fest, aber nicht knackig",
+    "wikipedia"
+   ]
+  ]
+ },
+ "3-2": {
+  "s": 2,
+  "s_wort": "viel Zucker, wenig Säure",
+  "f": 3,
+  "f_wort": "anfangs fest, später mürbe",
+  "beleg": [
+   [
+    "wenig Säure, hoher Zuckergehalt",
+    "kuehkopf"
+   ],
+   [
+    "anfangs feste",
+    "wikipedia"
+   ]
+  ]
+ },
+ "3-3": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "süßsäuerlich",
+    "naturadb"
+   ],
+   [
+    "Fruits have firm, creamy white flesh",
+    "commons.wikimedia"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Minister_von_Hammerstein,_National_Fruit_Collection_(acc._1948-611).jpg",
+    "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons"
+   }
+  ]
+ },
+ "3-4": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "süßsäuerlich",
+    "wikipedia"
+   ],
+   [
+    "festes, aber trotzdem saftiges",
+    "plantura"
+   ]
+  ]
+ },
+ "3-5": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "süß-säuerlichen Geschmack",
+    "wikipedia"
+   ],
+   [
+    "feste und saftige",
+    "wikipedia"
+   ]
+  ]
+ },
+ "4-1": {
+  "s": 1,
+  "s_wort": "honigsüß",
+  "f": 3,
+  "f_wort": "saftig-fest",
+  "beleg": [
+   [
+    "honigsüßer Geschmack",
+    "lwg.bayern"
+   ],
+   [
+    "saftig-fest",
+    "gartenjournal"
+   ]
+  ]
+ },
+ "4-2": {
+  "s": 4,
+  "s_wort": "fein säuerlich, erfrischend",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "fein säuerlich",
+    "3162"
+   ],
+   [
+    "festen, gelblich-weißen Fruchtfleisches",
+    "wikipedia"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/apfelsorten__hausgarten_3162.pdf",
+    "titel": "LWG Bayern: Apfelsorten für den Hausgarten"
+   }
+  ]
+ },
+ "4-3": {
+  "s": 5,
+  "s_wort": "herbe Säure, 9 g je Liter Saft",
+  "f": null,
+  "f_wort": null,
+  "beleg": [
+   [
+    "Vorherrschende herbe Säure",
+    "kuehkopf"
+   ],
+   [
+    "9 g je Liter",
+    "wikipedia"
+   ]
+  ]
+ },
+ "4-4": {
+  "s": 2,
+  "s_wort": "wenig Säure, auch wenig Zucker",
+  "f": 4,
+  "f_wort": "sehr fest",
+  "beleg": [
+   [
+    "sehr fest, saftig, wenig gewürzt, schwache Säure",
+    "kuehkopf"
+   ]
+  ]
+ },
+ "4-5": {
+  "s": 2,
+  "s_wort": "viel Zucker, ein Hauch Säure",
+  "f": 4,
+  "f_wort": "fest und knackig",
+  "beleg": [
+   [
+    "hint of acidity",
+    "ueb.cas"
+   ],
+   [
+    "firm, crisp",
+    "ueb.cas"
+   ]
+  ]
+ },
+ "5-1": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": 2,
+  "f_wort": "locker",
+  "beleg": [
+   [
+    "harmonisch süßsäuerlich",
+    "wikipedia"
+   ],
+   [
+    "locker",
+    "wikipedia"
+   ]
+  ]
+ },
+ "5-2": {
+  "s": 1,
+  "s_wort": "süß",
+  "f": 1,
+  "f_wort": "weich, fast gallertartig",
+  "beleg": [
+   [
+    "sehr saftig und süß",
+    "renthorst"
+   ],
+   [
+    "weiches, gallertartiges",
+    "renthorst"
+   ]
+  ]
+ },
+ "5-3": {
+  "s": 4,
+  "s_wort": "säuerlich bis süß-säuerlich",
+  "f": null,
+  "f_wort": null,
+  "beleg": [
+   [
+    "säuerlichen, leicht würzigen",
+    "wikipedia"
+   ],
+   [
+    "weinsäuerlich",
+    "naturadb"
+   ],
+   [
+    "süß-säuerlichem",
+    "walldorf"
+   ]
+  ]
+ },
+ "5-4": {
+  "s": 3,
+  "s_wort": "mild süß-säuerlich",
+  "f": 4,
+  "f_wort": "knackend",
+  "beleg": [
+   [
+    "süßsäuerlich",
+    "naturadb"
+   ],
+   [
+    "abknackend",
+    "austria-forum"
+   ]
+  ]
+ },
+ "5-5": {
+  "s": 3,
+  "s_wort": "mild süß-säuerlich",
+  "f": 2,
+  "f_wort": "zart, grobzellig",
+  "beleg": [
+   [
+    "süßsäuerlich",
+    "Herbstkalvill"
+   ],
+   [
+    "Fruits have tender, coarse flesh",
+    "commons.wikimedia"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Calville_Rouge_d%27Automne_(Barnes),_National_Fruit_Collection_(acc._1949-011).jpg",
+    "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons"
+   }
+  ]
+ },
+ "6-1": {
+  "s": 4,
+  "s_wort": "säuerlich",
+  "f": 3,
+  "f_wort": "ziemlich fest",
+  "beleg": [
+   [
+    "säuerlichem Geschmack",
+    "naturadb"
+   ],
+   [
+    "Fruits have fairly firm flesh",
+    "commons.wikimedia"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Danziger_Kantapfel,_National_Fruit_Collection_(acc._1948-656).jpg",
+    "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons"
+   }
+  ]
+ },
+ "6-2": {
+  "s": 3,
+  "s_wort": "süßweinig",
+  "f": 2,
+  "f_wort": "mürbe",
+  "beleg": [
+   [
+    "süßweinig",
+    "wikipedia"
+   ],
+   [
+    "mürbe",
+    "wikipedia"
+   ]
+  ]
+ },
+ "6-3": {
+  "s": 4,
+  "s_wort": "spritzig säuerlich",
+  "f": 2,
+  "f_wort": "weich, zart",
+  "beleg": [
+   [
+    "spritzig säuerlich",
+    "wikipedia"
+   ],
+   [
+    "weich, feinzellig",
+    "wikipedia"
+   ],
+   [
+    "crisp, juicy flesh",
+    "commons.wikimedia"
+   ]
+  ],
+  "hinweis": "Zur Festigkeit widersprechen sich die Quellen: Wikipedia schreibt weich, die britische National Fruit Collection knackig.",
+  "quellen": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Ontario,_National_Fruit_Collection_(acc._1923-058).jpg",
+    "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons"
+   }
+  ]
+ },
+ "6-4": {
+  "s": 4,
+  "s_wort": "säuerlich",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "fest, mäßig saftig, säuerlich",
+    "obstsorten-bw"
+   ],
+   [
+    "angenehm säuerlich",
+    "nabu"
+   ],
+   [
+    "Etwas vorherrschende Säure",
+    "kuehkopf"
+   ],
+   [
+    "säurearm",
+    "wikipedia"
+   ]
+  ],
+  "hinweis": "Wikipedia nennt ihn süßlich und säurearm, drei andere Quellen säuerlich.",
+  "quellen": [
+   {
+    "url": "https://www.obstsorten-bw.de/fileadmin/Dateien/Sortenbeschreibungen/Rheinischer-Winterrambur_KOB.pdf",
+    "titel": "Obstsorten-BW (KOB): Rheinischer Winterrambur"
+   },
+   {
+    "url": "https://streuobst-koeln.nabu-bslk.de/wissen/steckbriefe/rheinischer-winterrambur/",
+    "titel": "NABU Köln: Rheinischer Winterrambur"
+   },
+   {
+    "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
+    "titel": "Hessen, Schatzinsel Kühkopf: Apfelsorten des Naturschutzgebietes"
+   }
+  ]
+ },
+ "6-5": {
+  "s": 4,
+  "s_wort": "säuerlich, manchmal mit viel Zucker",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "erfrischend weinsäuerlich",
+    "renthorst"
+   ],
+   [
+    "gelblich-weiß und fest",
+    "renthorst"
+   ],
+   [
+    "säuerlich-aromatisch",
+    "lwg.bayern"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Apfelsorten/schoener_von_nordhausen.pdf?cdp=a",
+    "titel": "Trentobst/Trenthorst: Schöner von Nordhausen"
+   }
+  ]
+ },
+ "7-1": {
+  "s": 3,
+  "s_wort": "süßer als die meisten Sommeräpfel",
+  "f": 3,
+  "f_wort": "zwischen locker und knackig",
+  "beleg": [
+   [
+    "deutlich süßer als die meisten",
+    "wikipedia"
+   ],
+   [
+    "knackig im Biss",
+    "wikipedia"
+   ],
+   [
+    "etwas locker",
+    "kuehkopf"
+   ]
+  ],
+  "hinweis": "Zur Festigkeit widersprechen sich die Quellen: Wikipedia schreibt knackig, die Kühkopf-Liste etwas locker."
+ },
+ "7-2": {
+  "s": 4,
+  "s_wort": "mild bis fein säuerlich",
+  "f": 4,
+  "f_wort": "frisch knackig, später mürbe",
+  "beleg": [
+   [
+    "feinsäuerlich",
+    "walldorf"
+   ],
+   [
+    "sehr saftig und knackig, später mürbe",
+    "walldorf"
+   ]
+  ]
+ },
+ "7-3": {
+  "s": 2,
+  "s_wort": "süß, wenig Säure",
+  "f": 1,
+  "f_wort": "fast ganz schmelzend",
+  "beleg": [
+   [
+    "süß, mit wenig Säure",
+    "wikipedia"
+   ],
+   [
+    "fast ganz schmelzend",
+    "renthorst"
+   ]
+  ]
+ },
+ "7-4": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": null,
+  "f_wort": null,
+  "beleg": [
+   [
+    "süßsäuerl",
+    "naturadb"
+   ]
+  ]
+ },
+ "7-5": {
+  "s": 5,
+  "s_wort": "ausgeprägte, etwas scharfe Säure",
+  "f": 4,
+  "f_wort": "sehr fest",
+  "beleg": [
+   [
+    "etwas scharfer Säure",
+    "wikipedia"
+   ],
+   [
+    "sehr fest",
+    "wikipedia"
+   ],
+   [
+    "feinsäuerlichem",
+    "walldorf"
+   ]
+  ],
+  "hinweis": "Die Sortenliste aus Walldorf nennt ihn nur fein säuerlich."
+ },
+ "7-6": {
+  "s": 5,
+  "s_wort": "kräftig säuerlich trotz viel Zucker",
+  "f": 2,
+  "f_wort": "mittelfest",
+  "beleg": [
+   [
+    "hohe Säureanteil überdeckt",
+    "wikipedia"
+   ],
+   [
+    "Fruchtfleisch ist mittelfest, saftig und aromatisch",
+    "walldorf"
+   ]
+  ]
+ },
+ "8-1": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": 4,
+  "f_wort": "knackig",
+  "beleg": [
+   [
+    "knackig",
+    "Resistente"
+   ],
+   [
+    "süß-säuerlich, guter",
+    "Resistente"
+   ]
+  ]
+ },
+ "8-2": {
+  "s": 4,
+  "s_wort": "fein säuerlich",
+  "f": 4,
+  "f_wort": "fest und knackig",
+  "beleg": [
+   [
+    "fein säuerlich",
+    "wikipedia"
+   ],
+   [
+    "feinzellig und knackig",
+    "wikipedia"
+   ]
+  ]
+ },
+ "8-3": {
+  "s": 2,
+  "s_wort": "süß mit feiner Säure",
+  "f": 1,
+  "f_wort": "zart schmelzend",
+  "beleg": [
+   [
+    "harmonisch süß",
+    "renthorst"
+   ],
+   [
+    "zart, schmelzend",
+    "renthorst"
+   ]
+  ]
+ },
+ "8-4": {
+  "s": 3,
+  "s_wort": "viel Süße und viel Säure",
+  "f": 3,
+  "f_wort": "fest",
+  "beleg": [
+   [
+    "hohen Säure- aber auch einem hohen Zuckeranteil",
+    "wikipedia"
+   ],
+   [
+    "Fleisch fest, weiß, grobzellig",
+    "3151"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3151_info_bf.pdf",
+    "titel": "LWG Bayern: Bewährte Apfelsorten für den Streuobstanbau"
+   }
+  ]
+ },
+ "8-5": {
+  "s": 4,
+  "s_wort": "fein säuerlich",
+  "f": 3,
+  "f_wort": "bissfest",
+  "beleg": [
+   [
+    "fein-säuerliche Apfelsorte",
+    "wikipedia"
+   ],
+   [
+    "bissfest",
+    "utopia"
+   ]
+  ],
+  "quellen": [
+   {
+    "url": "https://utopia.de/ratgeber/knackig-suess-oder-saeuerlich-welche-dieser-6-apfelsorten-passt-zu-dir_978337/",
+    "titel": "Utopia: Welche Apfelsorte passt zu dir?"
+   }
+  ]
+ },
+ "8-6": {
+  "s": 3,
+  "s_wort": "süß-säuerlich",
+  "f": 4,
+  "f_wort": "knackig",
+  "beleg": [
+   [
+    "süßsäuerlich im Geschmack",
+    "plantura"
+   ],
+   [
+    "knackig-saftigen",
+    "plantura"
+   ]
+  ]
+ }
+}
