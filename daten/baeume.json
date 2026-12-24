@@ -91,7 +91,8 @@
       "pflueckreife",
       "genussreife",
       "verwendung",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     }
    ],
@@ -99,6 +100,12 @@
     "Pflückreife: Züchter nennt Ende September, LWG Mitte Oktober, Utopia Ende September/Anfang Oktober.",
     "Genussreife-Beginn: Züchter 1 Monat nach Ernte, Utopia erst Ende November/Anfang Dezember."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "süß-säuerlich mit hohem Säureanteil",
+    "f": 4,
+    "f_wort": "knackig"
+   },
    "bild": {
     "datei": "bilder/1-1.jpg",
     "b": 800,
@@ -108,6 +115,18 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Topaz_4179.jpg"
+   },
+   "kachel": "bilder/1-1_t.jpg",
+   "quer": {
+    "datei": "bilder/1-1_q.jpg",
+    "b": 800,
+    "h": 650,
+    "urheber": "Frank C. Müller, Frankfurt am Main",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Apfel_mit_Schnitt_Topaz_(fcm).jpg",
+    "bearbeitet": "verkleinert",
+    "massstab": "Das Lineal im Bild zeigt Zentimeter."
    }
   },
   {
@@ -171,7 +190,8 @@
       "geschmack",
       "verwendung",
       "pflueckreife",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -195,7 +215,13 @@
    "unsicher": [
     "Reifezeit: LWG 4./5. Kirschwoche, Pflanzenhof 5.–6., Barth ab Mitte Juli, ProSpecieRara Juli–August je nach Höhe; Umrechnung in Kalenderdaten ist eine Näherung.",
     "Unter dem Namen sind mehrere Typen/Herkünfte im Umlauf; verbreitet ist der Typ Diemitz, welcher auf der Wiese steht, ist offen."
-   ]
+   ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "sehr süß",
+    "f": 3,
+    "f_wort": "fest"
+   }
   },
   {
    "id": "1-3",
@@ -254,7 +280,8 @@
       "pflueckreife",
       "genussreife",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -274,7 +301,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -306,6 +334,12 @@
      "text": "hießen früher viele kleine rote Winteräpfel, die am Christbaum hingen."
     }
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "süßsäuerlich, die Säure überwiegt etwas",
+    "f": 2,
+    "f_wort": "mittelfest"
+   },
    "bild": {
     "datei": "bilder/1-3.jpg",
     "b": 800,
@@ -315,7 +349,8 @@
     "lizenz": "CC BY-SA 4.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Rote_Sternrenette,_eine_alte_Apfelsorte.jpg"
-   }
+   },
+   "kachel": "bilder/1-3_t.jpg"
   },
   {
    "id": "1-4",
@@ -369,7 +404,8 @@
       "pflueckreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -379,7 +415,8 @@
       "synonyme",
       "pflueckreife",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -398,7 +435,13 @@
     "Züchtung: Gräb nennt freie Abblüte eines Sämlings 'Ostheimer Weichsel' × 'Früheste von Mark' (1945); LWG nur 'Dänemark, vor 1960'.",
     "Reife: LWG 5./6., Gräb 4./5. Kirschwoche, Steiermark Mitte Juli.",
     "Safteignung: Gräb rät wegen wenig Säure ab, Steiermark hält die Sorte für sehr gut für Direktsaft."
-   ]
+   ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "mild für eine Sauerkirsche",
+    "f": 2,
+    "f_wort": "mittelfest"
+   }
   },
   {
    "id": "2-1",
@@ -464,13 +507,20 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     }
    ],
    "unsicher": [
     "Genussreife-Beginn: LWG November, Wikipedia erst ab Januar."
    ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "süß",
+    "f": 1,
+    "f_wort": "schmelzend"
+   },
    "bild": {
     "datei": "bilder/2-1.jpg",
     "b": 800,
@@ -480,7 +530,8 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Josephine_von_Mecheln_normal.jpg"
-   }
+   },
+   "kachel": "bilder/2-1_t.jpg"
   },
   {
    "id": "2-2",
@@ -539,7 +590,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -566,6 +618,12 @@
    "unsicher": [
     "Nicht mit anderen 'Schneeäpfeln' verwechseln (z. B. Belgischer oder Pommerscher Schneeapfel)."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "leicht säuerlich",
+    "f": 2,
+    "f_wort": "locker, eher weich"
+   },
    "bild": {
     "datei": "bilder/2-2.jpg",
     "b": 800,
@@ -575,7 +633,8 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Heuchelheimer_Schneeapfel_4324.jpg"
-   }
+   },
+   "kachel": "bilder/2-2_t.jpg"
   },
   {
    "id": "2-3",
@@ -637,7 +696,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -646,7 +706,8 @@
      "felder": [
       "pflueckreife",
       "genussreife",
-      "geschmack"
+      "geschmack",
+      "tafel"
      ]
     },
     {
@@ -657,7 +718,8 @@
       "herkunft",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -697,6 +759,12 @@
      "text": "ist ein alter Name für mehrere Sorten, auch für Edelborsdorfer und Roten von Simonffi."
     }
    ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "mildsüß, wenig Säure",
+    "f": 4,
+    "f_wort": "sehr fest"
+   },
    "bild": {
     "datei": "bilder/2-3.jpg",
     "b": 800,
@@ -706,6 +774,17 @@
     "lizenz": "CC0",
     "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Roter_Eiserapfel_Freilichtmuseum_Roscheider_Hof_Frucht_H5.jpg"
+   },
+   "kachel": "bilder/2-3_t.jpg",
+   "quer": {
+    "datei": "bilder/2-3_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Roter_Eiserapfel,_National_Fruit_Collection_(acc._1948-662).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -765,7 +844,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -805,6 +885,12 @@
      "text": "ist nicht der Gravensteiner (Baum 7-1)."
     }
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "säuerlich-süß, erfrischend",
+    "f": 2,
+    "f_wort": "locker, mittelhart bis weich"
+   },
    "bild": {
     "datei": "bilder/2-4.jpg",
     "b": 800,
@@ -814,7 +900,8 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Geflammter_Kardinal_4453.jpg"
-   }
+   },
+   "kachel": "bilder/2-4_t.jpg"
   },
   {
    "id": "2-5",
@@ -876,7 +963,8 @@
       "geschmack",
       "verwendung",
       "besonderheiten",
-      "mehrdeutig"
+      "mehrdeutig",
+      "tafel"
      ]
     },
     {
@@ -886,7 +974,8 @@
       "synonyme",
       "herkunft",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -896,7 +985,8 @@
       "synonyme",
       "pflueckreife",
       "genussreife",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -911,7 +1001,8 @@
      "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
      "titel": "Hessen, Schatzinsel Kühkopf: Apfelsorten des Naturschutzgebietes",
      "felder": [
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     }
    ],
@@ -926,6 +1017,13 @@
      "text": "ist meist der Rheinische Winterrambur. Der steht auch als Baum 6-4 auf der Liste, und alle Namen hier gelten auch für ihn. Vermutlich ist es dieselbe Sorte."
     }
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "säuerlich",
+    "f": 3,
+    "f_wort": "fest",
+    "hinweis": "Wikipedia nennt ihn süßlich und säurearm, drei andere Quellen säuerlich."
+   },
    "bild": {
     "datei": "bilder/2-5.jpg",
     "b": 800,
@@ -936,6 +1034,18 @@
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Apfel_mit_Schnitt_Winterrambour_(fcm).jpg",
     "hinweis": "Rheinischer Winterrambur, vermutlich dieselbe Sorte."
+   },
+   "kachel": "bilder/2-5_t.jpg",
+   "quer": {
+    "datei": "bilder/2-5_q.jpg",
+    "b": 800,
+    "h": 604,
+    "urheber": "Frank C. Müller, Frankfurt am Main",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Apfel_mit_Schnitt_Winterrambour_(fcm).jpg",
+    "bearbeitet": "verkleinert",
+    "massstab": "Das Lineal im Bild zeigt Zentimeter."
    }
   },
   {
@@ -993,7 +1103,8 @@
       "verwendung",
       "genussreife",
       "besonderheiten",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -1021,6 +1132,12 @@
     "Haltbarkeit: LWG bis Dezember, Kühkopf bis März.",
     "Pflückreife: Kühkopf Anfang September bis Mitte Oktober je nach Lage."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "Süße und Säure ausgewogen",
+    "f": 3,
+    "f_wort": "fest, nicht knackig, später mürbe"
+   },
    "bild": {
     "datei": "bilder/3-1.jpg",
     "b": 800,
@@ -1030,6 +1147,17 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Cox_Orange_(Apple)_jm99046.jpg"
+   },
+   "kachel": "bilder/3-1_t.jpg",
+   "quer": {
+    "datei": "bilder/3-1_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Cox%27s_Orange_Pippin_(LA_62D),_National_Fruit_Collection_(acc._1966-148).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1085,7 +1213,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1105,7 +1234,8 @@
       "genussreife",
       "geschmack",
       "besonderheiten",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -1120,6 +1250,12 @@
     "Genussreife-Ende: LWG Dezember, Wikipedia Februar (bis April), Kühkopf März.",
     "Allergieverträglichkeit beruht auf Erfahrungsberichten."
    ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "viel Zucker, wenig Säure",
+    "f": 3,
+    "f_wort": "anfangs fest, später mürbe"
+   },
    "bild": {
     "datei": "bilder/3-2.jpg",
     "b": 800,
@@ -1129,6 +1265,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Kaiser_Wilhelm_4409.jpg"
+   },
+   "kachel": "bilder/3-2_t.jpg",
+   "quer": {
+    "datei": "bilder/3-2_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Kaiser_Wilhelm,_National_Fruit_Collection_(acc._1958-062).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1197,7 +1344,8 @@
      "titel": "NaturaDB: Minister von Hammerstein",
      "felder": [
       "geschmack",
-      "verwendung"
+      "verwendung",
+      "tafel"
      ]
     },
     {
@@ -1206,6 +1354,13 @@
      "felder": [
       "besonderheiten"
      ]
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Minister_von_Hammerstein,_National_Fruit_Collection_(acc._1948-611).jpg",
+     "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
@@ -1213,6 +1368,12 @@
     "Zweiter Elternteil laut Wikipedia-Infobox Weißer Winter-Calville.",
     "Allergieverträglichkeit beruht auf Recherche/Erfahrungen (BUND)."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 3,
+    "f_wort": "fest"
+   },
    "bild": {
     "datei": "bilder/3-3.jpg",
     "b": 800,
@@ -1222,6 +1383,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Minister_von_Hammerstein_4418.jpg"
+   },
+   "kachel": "bilder/3-3_t.jpg",
+   "quer": {
+    "datei": "bilder/3-3_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Minister_von_Hammerstein,_National_Fruit_Collection_(acc._1948-611).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1279,7 +1451,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1301,7 +1474,8 @@
       "herkunft",
       "geschmack",
       "genussreife",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1334,6 +1508,12 @@
      "text": "heißt auch der Gelbe Edelapfel. Der Holsteiner Zitronenapfel ist wieder eine andere Sorte."
     }
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 3,
+    "f_wort": "fest"
+   },
    "bild": {
     "datei": "bilder/3-4.jpg",
     "b": 800,
@@ -1343,7 +1523,8 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Seesterm%C3%BCher_Zitronenapfel_jm55089.jpg"
-   }
+   },
+   "kachel": "bilder/3-4_t.jpg"
   },
   {
    "id": "3-5",
@@ -1393,7 +1574,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1411,6 +1593,12 @@
    "unsicher": [
     "Jahresangaben: LWG '1962 gezüchtet', Wikipedia Markteinführung 1988."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 3,
+    "f_wort": "fest"
+   },
    "bild": {
     "datei": "bilder/3-5.jpg",
     "b": 800,
@@ -1420,6 +1608,17 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Pilot_(Apfel)_jm26824.jpg"
+   },
+   "kachel": "bilder/3-5_t.jpg",
+   "quer": {
+    "datei": "bilder/3-5_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Pilot,_National_Fruit_Collection_(acc._1994-016).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1476,7 +1675,8 @@
       "synonyme",
       "geschmack",
       "herkunft",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1486,7 +1686,8 @@
       "pflueckreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1516,6 +1717,12 @@
      "text": "und „Ringlotte“ meinen alle Reneklöden, nicht nur diese Sorte."
     }
    ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "honigsüß",
+    "f": 3,
+    "f_wort": "saftig-fest"
+   },
    "bild": {
     "datei": "bilder/4-1.jpg",
     "b": 708,
@@ -1525,7 +1732,8 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "seite": "https://commons.wikimedia.org/wiki/File:Prunus_Grosse-Gruene-Reneklode.JPG"
-   }
+   },
+   "kachel": "bilder/4-1_t.jpg"
   },
   {
    "id": "4-2",
@@ -1580,7 +1788,8 @@
       "genussreife",
       "geschmack",
       "besonderheiten",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -1600,11 +1809,24 @@
       "synonyme",
       "besonderheiten"
      ]
+    },
+    {
+     "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/apfelsorten__hausgarten_3162.pdf",
+     "titel": "LWG Bayern: Apfelsorten für den Hausgarten",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
     "Pflückreife: LWG Mitte Oktober, Wikipedia Ende September bis Mitte Oktober; Genussreife Beginn Dezember (LWG) bzw. Januar (Wikipedia)."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "fein säuerlich, erfrischend",
+    "f": 3,
+    "f_wort": "fest"
+   },
    "bild": {
     "datei": "bilder/4-2.jpg",
     "b": 800,
@@ -1614,6 +1836,17 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Berlepsch_(apple)_jm26578.jpg"
+   },
+   "kachel": "bilder/4-2_t.jpg",
+   "quer": {
+    "datei": "bilder/4-2_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Freiherr_von_Berlepsch,_National_Fruit_Collection_(acc._1947-084).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1662,7 +1895,8 @@
      "titel": "Wikipedia: Weißer Matapfel",
      "felder": [
       "herkunft",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1681,13 +1915,18 @@
      "felder": [
       "genussreife",
       "geschmack",
-      "verwendung"
+      "verwendung",
+      "tafel"
      ]
     }
    ],
    "unsicher": [
     "Alter widersprüchlich: LWG '1650 aus Deutschland', Wikipedia um 1810."
    ],
+   "tafel": {
+    "s": 5,
+    "s_wort": "herbe Säure, 9 g je Liter Saft"
+   },
    "bild": {
     "datei": "bilder/4-3.jpg",
     "b": 487,
@@ -1698,7 +1937,8 @@
     "seite": "https://commons.wikimedia.org/wiki/File:Pom.Mon.Hefte_1857_Auswahl_Apfelsorten_%C3%B6konomische_Anpflanzungen.jpg",
     "hinweis": "Lithografie von 1857.",
     "gemalt": true
-   }
+   },
+   "kachel": "bilder/4-3_t.jpg"
   },
   {
    "id": "4-4",
@@ -1765,13 +2005,20 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     }
    ],
    "unsicher": [
     "Ploidie/Befruchtereignung nicht belegt."
    ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "wenig Säure, auch wenig Zucker",
+    "f": 4,
+    "f_wort": "sehr fest"
+   },
    "bild": {
     "datei": "bilder/4-4.jpg",
     "b": 800,
@@ -1781,7 +2028,8 @@
     "lizenz": "CC BY-SA 2.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus-Lohrer-Rambur.jpg"
-   }
+   },
+   "kachel": "bilder/4-4_t.jpg"
   },
   {
    "id": "4-5",
@@ -1832,7 +2080,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1846,6 +2095,12 @@
     }
    ],
    "unsicher": [],
+   "tafel": {
+    "s": 2,
+    "s_wort": "viel Zucker, ein Hauch Säure",
+    "f": 4,
+    "f_wort": "fest und knackig"
+   },
    "bild": {
     "datei": "bilder/4-5.jpg",
     "b": 800,
@@ -1855,6 +2110,18 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Sirius_(apple)_jm123575.jpg"
+   },
+   "kachel": "bilder/4-5_t.jpg",
+   "quer": {
+    "datei": "bilder/4-5.jpg",
+    "b": 800,
+    "h": 608,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Sirius_(apple)_jm123575.jpg",
+    "ganz": true
    }
   },
   {
@@ -1911,7 +2178,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -1930,6 +2198,12 @@
     "Abstammung widersprüchlich (Wikipedia: Weißer Astrachan bzw. Kreuzung mit Kasseler Renette; Suchtreffer: Gravensteiner-Sämling), deshalb nicht angegeben.",
     "Genussreife: LWG nur bis November/Dezember."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 2,
+    "f_wort": "locker"
+   },
    "bild": {
     "datei": "bilder/5-1.jpg",
     "b": 654,
@@ -1940,6 +2214,17 @@
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:D%C3%BClmener_Rosenapfel_(apple)_jm179377.jpg",
     "hinweis": "Dülmener Rosenapfel, dieselbe Sorte."
+   },
+   "kachel": "bilder/5-1_t.jpg",
+   "quer": {
+    "datei": "bilder/5-1_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Dulmener_Rosenapfel,_National_Fruit_Collection_(acc._1967-050).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -1994,7 +2279,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2022,7 +2308,13 @@
      "name": "Ontario",
      "text": "heißt auch ein Apfel (Baum 6-3)."
     }
-   ]
+   ],
+   "tafel": {
+    "s": 1,
+    "s_wort": "süß",
+    "f": 1,
+    "f_wort": "weich, fast gallertartig"
+   }
   },
   {
    "id": "5-3",
@@ -2075,7 +2367,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2093,7 +2386,8 @@
      "felder": [
       "pflueckreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2101,7 +2395,8 @@
      "titel": "NaturaDB: Gewürzluiken",
      "felder": [
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     }
    ],
@@ -2110,6 +2405,10 @@
     "NaturaDB nennt Ernte schon ab Ende September und 'Luikenapfel' als Synonym; Wikipedia/DeWiki trennen beide Sorten.",
     "Frosthärte: NaturaDB 'frosthart', Wikipedia 'anfällig für Holzfrost'."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "säuerlich bis süß-säuerlich"
+   },
    "bild": {
     "datei": "bilder/5-3.jpg",
     "b": 800,
@@ -2119,6 +2418,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Gew%C3%BCrzluiken_4476.jpg"
+   },
+   "kachel": "bilder/5-3_t.jpg",
+   "quer": {
+    "datei": "bilder/5-3_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Gewurzluiken,_National_Fruit_Collection_(acc._1951-175).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2194,14 +2504,16 @@
      "felder": [
       "synonyme",
       "geschmack",
-      "genussreife"
+      "genussreife",
+      "tafel"
      ]
     },
     {
      "url": "https://www.naturadb.de/pflanzen/malus-roter-bellefleur/",
      "titel": "NaturaDB: Roter Bellefleur",
      "felder": [
-      "geschmack"
+      "geschmack",
+      "tafel"
      ]
     }
    ],
@@ -2209,6 +2521,12 @@
     "Pflückreife: Wikipedia Mitte September bis Ende Oktober, Austria-Forum Ende Oktober.",
     "Nicht verwechseln mit 'Doppelter Roter Bellefleur' oder 'Gelber Bellefleur' (LWG führt sie getrennt)."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "mild süß-säuerlich",
+    "f": 4,
+    "f_wort": "knackend"
+   },
    "bild": {
     "datei": "bilder/5-4.jpg",
     "b": 800,
@@ -2218,7 +2536,8 @@
     "lizenz": "CC BY-SA 2.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus-Roter-Bellefleur.jpg"
-   }
+   },
+   "kachel": "bilder/5-4_t.jpg"
   },
   {
    "id": "5-5",
@@ -2276,7 +2595,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2304,6 +2624,13 @@
      "felder": [
       "mehrdeutig"
      ]
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Calville_Rouge_d%27Automne_(Barnes),_National_Fruit_Collection_(acc._1949-011).jpg",
+     "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
@@ -2316,6 +2643,12 @@
      "text": "heißen mehrere Sorten, hier auf der Wiese auch Oberländer Himbeerapfel (7-4), Danziger Kantapfel (6-1) und Geflammter Kardinal (2-4)."
     }
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "mild süß-säuerlich",
+    "f": 2,
+    "f_wort": "zart, grobzellig"
+   },
    "bild": {
     "datei": "bilder/5-5.jpg",
     "b": 800,
@@ -2325,6 +2658,18 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_-_Roter_Herbstkalvill.JPG"
+   },
+   "kachel": "bilder/5-5_t.jpg",
+   "quer": {
+    "datei": "bilder/5-5_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Calville_Rouge_d%27Automne_(Barnes),_National_Fruit_Collection_(acc._1949-011).jpg",
+    "hinweis": "In der Sammlung heißt die Sorte Calville Rouge d'Automne.",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2400,7 +2745,8 @@
      "felder": [
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2416,6 +2762,13 @@
      "felder": [
       "mehrdeutig"
      ]
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Danziger_Kantapfel,_National_Fruit_Collection_(acc._1948-656).jpg",
+     "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
@@ -2429,6 +2782,12 @@
      "text": "heißen auch der Rote Herbstkalvill (Baum 5-5) und der Weiße Winter-Calville."
     }
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "säuerlich",
+    "f": 3,
+    "f_wort": "ziemlich fest"
+   },
    "bild": {
     "datei": "bilder/6-1.jpg",
     "b": 800,
@@ -2438,6 +2797,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Danziger_Kantapfel_4567.jpg"
+   },
+   "kachel": "bilder/6-1_t.jpg",
+   "quer": {
+    "datei": "bilder/6-1_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Danziger_Kantapfel,_National_Fruit_Collection_(acc._1948-656).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2486,7 +2856,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2505,6 +2876,12 @@
     "Pflückreife: LWG Anfang September, Wikipedia Mitte bis Ende September.",
     "Triploidie nur nach einer in Wikipedia zitierten Literaturstelle (F. Mühl)."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süßweinig",
+    "f": 2,
+    "f_wort": "mürbe"
+   },
    "bild": {
     "datei": "bilder/6-2.jpg",
     "b": 800,
@@ -2514,6 +2891,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Biesterfelder_Renette_4519.jpg"
+   },
+   "kachel": "bilder/6-2_t.jpg",
+   "quer": {
+    "datei": "bilder/6-2_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Biesterfelder-Renette,_National_Fruit_Collection_(acc._1951-056).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2570,7 +2958,8 @@
       "geschmack",
       "verwendung",
       "besonderheiten",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -2593,6 +2982,13 @@
       "verwendung",
       "besonderheiten"
      ]
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Ontario,_National_Fruit_Collection_(acc._1923-058).jpg",
+     "titel": "National Fruit Collection, Brogdale: Beschreibung auf Wikimedia Commons",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
@@ -2606,6 +3002,13 @@
      "text": "heißt auch eine Pflaume (Baum 5-2)."
     }
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "spritzig säuerlich",
+    "f": 2,
+    "f_wort": "weich, zart",
+    "hinweis": "Zur Festigkeit widersprechen sich die Quellen: Wikipedia schreibt weich, die britische National Fruit Collection knackig."
+   },
    "bild": {
     "datei": "bilder/6-3.jpg",
     "b": 800,
@@ -2615,6 +3018,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Ontario_4241.jpg"
+   },
+   "kachel": "bilder/6-3_t.jpg",
+   "quer": {
+    "datei": "bilder/6-3_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Ontario,_National_Fruit_Collection_(acc._1923-058).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2676,7 +3090,8 @@
       "geschmack",
       "verwendung",
       "besonderheiten",
-      "mehrdeutig"
+      "mehrdeutig",
+      "tafel"
      ]
     },
     {
@@ -2687,6 +3102,27 @@
       "genussreife",
       "herkunft",
       "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.obstsorten-bw.de/fileadmin/Dateien/Sortenbeschreibungen/Rheinischer-Winterrambur_KOB.pdf",
+     "titel": "Obstsorten-BW (KOB): Rheinischer Winterrambur",
+     "felder": [
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://streuobst-koeln.nabu-bslk.de/wissen/steckbriefe/rheinischer-winterrambur/",
+     "titel": "NABU Köln: Rheinischer Winterrambur",
+     "felder": [
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://schatzinsel-kuehkopf.hessen.de/sites/schatzinsel-kuehkopf.hessen.de/files/2022-11/apfelsorten_des_naturschutzgebietes.pdf",
+     "titel": "Hessen, Schatzinsel Kühkopf: Apfelsorten des Naturschutzgebietes",
+     "felder": [
+      "tafel"
      ]
     }
    ],
@@ -2701,6 +3137,13 @@
      "text": "heißt auf der Liste auch Baum 2-5. Vermutlich ist es dieselbe Sorte."
     }
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "säuerlich",
+    "f": 3,
+    "f_wort": "fest",
+    "hinweis": "Wikipedia nennt ihn süßlich und säurearm, drei andere Quellen säuerlich."
+   },
    "bild": {
     "datei": "bilder/6-4.jpg",
     "b": 800,
@@ -2710,6 +3153,19 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Rheinischer_Winterrambur_4199.jpg"
+   },
+   "kachel": "bilder/6-4_t.jpg",
+   "quer": {
+    "datei": "bilder/6-4_q.jpg",
+    "b": 800,
+    "h": 604,
+    "urheber": "Frank C. Müller, Frankfurt am Main",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Apfel_mit_Schnitt_Winterrambour_(fcm).jpg",
+    "hinweis": "Beschriftet als Winterrambour, vermutlich dieselbe Sorte.",
+    "bearbeitet": "verkleinert",
+    "massstab": "Das Lineal im Bild zeigt Zentimeter."
    }
   },
   {
@@ -2774,7 +3230,8 @@
       "pflueckreife",
       "genussreife",
       "herkunft",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2787,12 +3244,25 @@
       "besonderheiten",
       "synonyme"
      ]
+    },
+    {
+     "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Apfelsorten/schoener_von_nordhausen.pdf?cdp=a",
+     "titel": "Trentobst/Trenthorst: Schöner von Nordhausen",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
     "Entstehungszeit widersprüchlich: um 1820 (Kühkopf), vor 1850 (Wikipedia), um 1890 (LWG).",
     "Genussreife: Kühkopf erst ab Januar, LWG bis Februar/März."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "säuerlich, manchmal mit viel Zucker",
+    "f": 3,
+    "f_wort": "fest"
+   },
    "bild": {
     "datei": "bilder/6-5.jpg",
     "b": 800,
@@ -2802,6 +3272,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Sch%C3%B6ner_aus_Nordhausen_4191.jpg"
+   },
+   "kachel": "bilder/6-5_t.jpg",
+   "quer": {
+    "datei": "bilder/6-5_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Schoner_von_Nordhausen,_National_Fruit_Collection_(acc._1947-073).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2861,7 +3342,8 @@
       "pflueckreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2880,7 +3362,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -2894,6 +3377,13 @@
    "unsicher": [
     "Genussreife widersprüchlich: LWG bis Ende September, Kühkopf ab Anfang Oktober bis Ende Dezember; Angabe ist ein Mittelweg."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süßer als die meisten Sommeräpfel",
+    "f": 3,
+    "f_wort": "zwischen locker und knackig",
+    "hinweis": "Zur Festigkeit widersprechen sich die Quellen: Wikipedia schreibt knackig, die Kühkopf-Liste etwas locker."
+   },
    "bild": {
     "datei": "bilder/7-1.jpg",
     "b": 800,
@@ -2902,6 +3392,18 @@
     "urheber": "Ingo Wölbern",
     "lizenz": "gemeinfrei",
     "seite": "https://commons.wikimedia.org/wiki/File:Gravensteiner_apple.JPG"
+   },
+   "kachel": "bilder/7-1_t.jpg",
+   "quer": {
+    "datei": "bilder/7-1_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Gravenstein,_National_Fruit_Collection_(acc._1957-215).jpg",
+    "hinweis": "In der Sammlung heißt die Sorte Gravenstein.",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -2964,7 +3466,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -2989,6 +3492,12 @@
     "Feuerbrand: NaturaDB 'stark anfällig', Walldorf 'robust'.",
     "Wikipedia: ohne geeignetes Lager nur bis November."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "mild bis fein säuerlich",
+    "f": 4,
+    "f_wort": "frisch knackig, später mürbe"
+   },
    "bild": {
     "datei": "bilder/7-2.jpg",
     "b": 800,
@@ -2998,6 +3507,18 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Jakob_Lebel_4434.jpg"
+   },
+   "kachel": "bilder/7-2_t.jpg",
+   "quer": {
+    "datei": "bilder/7-2_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Jacques_Lebel,_National_Fruit_Collection_(acc._1949-110).jpg",
+    "hinweis": "In der Sammlung heißt die Sorte Jacques Lebel. Diese Früchte sind fast ganz grün, auf dem Fruchtbild oben sind sie rot gestreift.",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -3055,7 +3576,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3065,7 +3587,8 @@
       "herkunft",
       "pflueckreife",
       "besonderheiten",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -3081,6 +3604,12 @@
    "unsicher": [
     "Wikipedia: Ernte schon ab Mitte September."
    ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß, wenig Säure",
+    "f": 1,
+    "f_wort": "fast ganz schmelzend"
+   },
    "bild": {
     "datei": "bilder/7-3.jpg",
     "b": 800,
@@ -3090,6 +3619,18 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Alexander_Lukas_(Birne)_jm26864.jpg"
+   },
+   "kachel": "bilder/7-3_t.jpg",
+   "quer": {
+    "datei": "bilder/7-3.jpg",
+    "b": 800,
+    "h": 565,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Alexander_Lukas_(Birne)_jm26864.jpg",
+    "ganz": true
    }
   },
   {
@@ -3151,7 +3692,8 @@
      "felder": [
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3182,6 +3724,10 @@
      "text": "ohne „Oberländer“ heißen mehrere Sorten, hier auch Roter Herbstkalvill (5-5), Danziger Kantapfel (6-1) und Geflammter Kardinal (2-4)."
     }
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich"
+   },
    "bild": {
     "datei": "bilder/7-4.jpg",
     "b": 800,
@@ -3191,7 +3737,8 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Oberl%C3%A4nder_Himbeerapfel_4312.jpg"
-   }
+   },
+   "kachel": "bilder/7-4_t.jpg"
   },
   {
    "id": "7-5",
@@ -3246,7 +3793,8 @@
       "pflueckreife",
       "genussreife",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3256,7 +3804,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "verwendung"
+      "verwendung",
+      "tafel"
      ]
     }
    ],
@@ -3264,6 +3813,13 @@
     "Herkunft widersprüchlich (Walldorf: Altes Land).",
     "Im Kühllager laut Wikipedia bis Juni."
    ],
+   "tafel": {
+    "s": 5,
+    "s_wort": "ausgeprägte, etwas scharfe Säure",
+    "f": 4,
+    "f_wort": "sehr fest",
+    "hinweis": "Die Sortenliste aus Walldorf nennt ihn nur fein säuerlich."
+   },
    "bild": {
     "datei": "bilder/7-5.jpg",
     "b": 800,
@@ -3273,6 +3829,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Glockenapfel_4455.jpg"
+   },
+   "kachel": "bilder/7-5_t.jpg",
+   "quer": {
+    "datei": "bilder/7-5_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Glockenapfel,_National_Fruit_Collection_(acc._1948-613).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -3326,7 +3893,8 @@
       "pflueckreife",
       "geschmack",
       "besonderheiten",
-      "synonyme"
+      "synonyme",
+      "tafel"
      ]
     },
     {
@@ -3346,7 +3914,8 @@
      "felder": [
       "pflueckreife",
       "genussreife",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3362,6 +3931,12 @@
     "Herkunft der roten Form: Walldorf nennt 'um 1878, Otto Lander, Boskoop' statt Mutation 1923.",
     "Schorf: LWG 'etwas anfällig', Wikipedia 'sehr schwach'."
    ],
+   "tafel": {
+    "s": 5,
+    "s_wort": "kräftig säuerlich trotz viel Zucker",
+    "f": 2,
+    "f_wort": "mittelfest"
+   },
    "bild": {
     "datei": "bilder/7-6.jpg",
     "b": 800,
@@ -3371,6 +3946,18 @@
     "lizenz": "CC BY 4.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
     "seite": "https://commons.wikimedia.org/wiki/File:BW-1-2_Roter_Boskoop_(1).jpg"
+   },
+   "kachel": "bilder/7-6_t.jpg",
+   "quer": {
+    "datei": "bilder/7-6_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Red_Belle_de_Boskoop,_National_Fruit_Collection_(acc._1974-500).jpg",
+    "hinweis": "In der Sammlung heißt die Sorte Red Belle de Boskoop.",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -3423,7 +4010,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3449,6 +4037,12 @@
     "Genussreife nicht ausdrücklich genannt: abgeleitet aus Ernte Ende Juli/Anfang August und höchstens 4-6 Wochen Kühllager (Ruess, NaturaDB); ohne Kühlung vermutlich kürzer.",
     "NaturaDB: teils etwas mehlig."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 4,
+    "f_wort": "knackig"
+   },
    "bild": {
     "datei": "bilder/8-1.jpg",
     "b": 800,
@@ -3458,6 +4052,18 @@
     "lizenz": "CC BY-SA 4.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Collina_(apple)_jm119841.jpg"
+   },
+   "kachel": "bilder/8-1_t.jpg",
+   "quer": {
+    "datei": "bilder/8-1.jpg",
+    "b": 800,
+    "h": 589,
+    "bearbeitet": "verkleinert",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Collina_(apple)_jm119841.jpg",
+    "ganz": true
    }
   },
   {
@@ -3506,7 +4112,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3524,6 +4131,12 @@
    "unsicher": [
     "Genussreife-Ende: LWG bis November."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "fein säuerlich",
+    "f": 4,
+    "f_wort": "fest und knackig"
+   },
    "bild": {
     "datei": "bilder/8-2.jpg",
     "b": 800,
@@ -3533,6 +4146,17 @@
     "lizenz": "CC BY-SA 3.0 de",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "seite": "https://commons.wikimedia.org/wiki/File:Malus_Alkmene_4597.jpg"
+   },
+   "kachel": "bilder/8-2_t.jpg",
+   "quer": {
+    "datei": "bilder/8-2_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Alkmene,_National_Fruit_Collection_(acc._1972-026).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -3590,7 +4214,8 @@
       "pflueckreife",
       "genussreife",
       "geschmack",
-      "verwendung"
+      "verwendung",
+      "tafel"
      ]
     },
     {
@@ -3616,6 +4241,12 @@
    "unsicher": [
     "Reifezeit: Wikipedia 'Ende August bis Anfang September', LWG Pflückreife Mitte August; Ende der Genussreife daraus plus etwa zwei Wochen Lagerung abgeleitet."
    ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß mit feiner Säure",
+    "f": 1,
+    "f_wort": "zart schmelzend"
+   },
    "bild": {
     "datei": "bilder/8-3.jpg",
     "b": 640,
@@ -3625,7 +4256,8 @@
     "lizenz": "CC BY-SA 2.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Ripe_Williams_pears_-_geograph.org.uk_-_1479876.jpg"
-   }
+   },
+   "kachel": "bilder/8-3_t.jpg"
   },
   {
    "id": "8-4",
@@ -3679,7 +4311,8 @@
       "herkunft",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3700,11 +4333,24 @@
       "genussreife",
       "geschmack"
      ]
+    },
+    {
+     "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3151_info_bf.pdf",
+     "titel": "LWG Bayern: Bewährte Apfelsorten für den Streuobstanbau",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
     "Genussreife-Ende: Plantura Dezember, LWG Februar/März."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "viel Süße und viel Säure",
+    "f": 3,
+    "f_wort": "fest"
+   },
    "bild": {
     "datei": "bilder/8-4.jpg",
     "b": 800,
@@ -3714,7 +4360,8 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6ner_von_Wiltshire_jm55084.jpg"
-   }
+   },
+   "kachel": "bilder/8-4_t.jpg"
   },
   {
    "id": "8-5",
@@ -3766,7 +4413,8 @@
       "genussreife",
       "geschmack",
       "verwendung",
-      "besonderheiten"
+      "besonderheiten",
+      "tafel"
      ]
     },
     {
@@ -3777,12 +4425,25 @@
       "genussreife",
       "besonderheiten"
      ]
+    },
+    {
+     "url": "https://utopia.de/ratgeber/knackig-suess-oder-saeuerlich-welche-dieser-6-apfelsorten-passt-zu-dir_978337/",
+     "titel": "Utopia: Welche Apfelsorte passt zu dir?",
+     "felder": [
+      "tafel"
+     ]
     }
    ],
    "unsicher": [
     "Lagerdauer: Wikipedia Kühllager bis Ende November, LWG bis Dezember/Januar.",
     "LWG nennt Pflückreife Ende September."
    ],
+   "tafel": {
+    "s": 4,
+    "s_wort": "fein säuerlich",
+    "f": 3,
+    "f_wort": "bissfest"
+   },
    "bild": {
     "datei": "bilder/8-5.jpg",
     "b": 800,
@@ -3792,6 +4453,17 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Elstar_zwei.jpg"
+   },
+   "kachel": "bilder/8-5_t.jpg",
+   "quer": {
+    "datei": "bilder/8-5_q.jpg",
+    "b": 640,
+    "h": 480,
+    "urheber": "National Fruit Collection, Brogdale",
+    "lizenz": "OGL 2",
+    "lizenzUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Elstar,_National_Fruit_Collection_(acc._1974-005).jpg",
+    "massstab": "Der Balken im Bild ist 5 cm lang."
    }
   },
   {
@@ -3860,7 +4532,8 @@
      "felder": [
       "pflueckreife",
       "genussreife",
-      "geschmack"
+      "geschmack",
+      "tafel"
      ]
     },
     {
@@ -3876,6 +4549,12 @@
     "Sorte: Deutung als tschechische Sorte 'Luna' (UEB 3375/2); Sortenechtheit am Baum prüfen.",
     "Genussreife: LWG bis Januar, NaturaDB Kühllager bis März."
    ],
+   "tafel": {
+    "s": 3,
+    "s_wort": "süß-säuerlich",
+    "f": 4,
+    "f_wort": "knackig"
+   },
    "bild": {
     "datei": "bilder/8-6.jpg",
     "b": 800,
@@ -3885,7 +4564,8 @@
     "lizenz": "CC BY-SA 3.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Luna_jm55207.jpg"
-   }
+   },
+   "kachel": "bilder/8-6_t.jpg"
   },
   {
    "id": "X1",

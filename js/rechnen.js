@@ -74,3 +74,18 @@ export function achse(z) {
   const a = (dekade(z.von) - 15 + 36) % 36, n = (dekade(z.bis) - dekade(z.von) + 36) % 36 + 1;
   return a + n <= 36 ? [[a, n]] : [[a, 36 - a], [0, a + n - 36]];
 }
+
+/* ---------- Geschmackstafel: s 1 süß … 5 sauer, f 1 weich … 4 knackig, f fehlt = nicht beschrieben ---------- */
+export function unterschied(von, zu) {
+  const wie = (d, mehr, weniger) => d ? `${Math.abs(d) > 1 ? "deutlich" : "etwas"} ${d > 0 ? mehr : weniger}` : "";
+  const t = [wie(zu.s - von.s, "saurer", "süßer"), von.f && zu.f ? wie(zu.f - von.f, "fester", "weicher") : ""].filter(Boolean);
+  if (von.f && !zu.f) t.push("Festigkeit nicht beschrieben");
+  return t.join(", ");
+}
+/** Bäume nach Nähe zum Ziel, höchstens zwei Stufen entfernt. Andere Obstarten rücken nach hinten, unbekannte Festigkeit zählt eine Stufe. */
+export function aehnliche(baeume, ziel, art = null) {
+  return baeume.filter(b => b.tafel).map(b => {
+    const t = b.tafel, stufen = Math.abs(t.s - ziel.s) + (!ziel.f && !t.f ? 0 : !ziel.f || !t.f ? 1 : Math.abs(t.f - ziel.f));
+    return { baum: b, stufen, rang: stufen + (art && b.art !== art ? 1.5 : 0) };
+  }).filter(x => x.stufen <= 2).sort((a, b) => a.rang - b.rang || a.baum.id.localeCompare(b.baum.id));
+}
