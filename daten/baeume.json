@@ -221,7 +221,14 @@
     "s_wort": "sehr süß",
     "f": 3,
     "f_wort": "fest"
-   }
+   },
+   "bild": {
+    "datei": "bilder/1-2.jpg",
+    "b": 718,
+    "h": 750,
+    "bearbeitet": "verkleinert"
+   },
+   "kachel": "bilder/1-2_t.jpg"
   },
   {
    "id": "1-3",
@@ -441,7 +448,14 @@
     "s_wort": "mild für eine Sauerkirsche",
     "f": 2,
     "f_wort": "mittelfest"
-   }
+   },
+   "bild": {
+    "datei": "bilder/1-4.jpg",
+    "b": 800,
+    "h": 600,
+    "bearbeitet": "verkleinert"
+   },
+   "kachel": "bilder/1-4_t.jpg"
   },
   {
    "id": "2-1",
@@ -1737,15 +1751,19 @@
    },
    "bild": {
     "datei": "bilder/4-1.jpg",
-    "b": 708,
-    "h": 586,
-    "bearbeitet": "verkleinert",
-    "urheber": "Genet",
-    "lizenz": "CC BY-SA 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "seite": "https://commons.wikimedia.org/wiki/File:Prunus_Grosse-Gruene-Reneklode.JPG"
+    "b": 442,
+    "h": 302,
+    "bearbeitet": "zugeschnitten"
    },
-   "kachel": "bilder/4-1_t.jpg"
+   "kachel": "bilder/4-1_t.jpg",
+   "quer": {
+    "datei": "bilder/4-1.jpg",
+    "b": 442,
+    "h": 302,
+    "bearbeitet": "zugeschnitten",
+    "ganz": true,
+    "schnitt": "längs"
+   }
   },
   {
    "id": "4-2",
@@ -2326,6 +2344,21 @@
     "s_wort": "süß",
     "f": 1,
     "f_wort": "weich, fast gallertartig"
+   },
+   "bild": {
+    "datei": "bilder/5-2.jpg",
+    "b": 790,
+    "h": 542,
+    "bearbeitet": "zugeschnitten"
+   },
+   "kachel": "bilder/5-2_t.jpg",
+   "quer": {
+    "datei": "bilder/5-2.jpg",
+    "b": 790,
+    "h": 542,
+    "bearbeitet": "zugeschnitten",
+    "ganz": true,
+    "schnitt": "längs"
    }
   },
   {

@@ -190,7 +190,7 @@ function ansichtGeschmack(wahl) {
   const ohne = baeume.filter(b => !b.tafel).length;
   inhalt.replaceChildren(el("div", { class: "seite geschmack" }, el("h1", {}, "Was schmeckt dir?"), el("p", {}, "Tippe auf eine Sorte, um sie mit ähnlichen zu vergleichen."), chips,
     el("div", { class: "tafelkopf", "aria-hidden": "true" }, SPALTEN.map(([n]) => el("span", {}, gross(n)))), raster,
-    el("details", {}, el("summary", {}, "Wie genau ist das?"), el("p", {}, "Die Plätze sind eine grobe Einordnung nach den Worten der Quellen, keine Messwerte. In jedem Feld stehen die süßeren Sorten weiter oben."), el("p", {}, "Gemeint ist reifes, frisches Obst. Beim Lagern werden viele Äpfel milder und mürber, und Standort und Wetter machen auch etwas aus."), el("p", {}, `Schnittbilder: ${[...new Set(baeume.filter(b => b.quer).map(b => `${b.quer.urheber} (${b.quer.lizenz})`))].join("; ")}. Auf der Tafel siehst du Ausschnitte, das ganze Bild und der Nachweis stehen auf der Baumseite.`), ohne > 0 && el("p", {}, `${ohne} Bäume fehlen, weil ihre Sorte oder ihr Geschmack nicht bekannt ist.`))), bogen);
+    el("details", {}, el("summary", {}, "Wie genau ist das?"), el("p", {}, "Die Plätze sind eine grobe Einordnung nach den Worten der Quellen, keine Messwerte. In jedem Feld stehen die süßeren Sorten weiter oben."), el("p", {}, "Gemeint ist reifes, frisches Obst. Beim Lagern werden viele Äpfel milder und mürber, und Standort und Wetter machen auch etwas aus."), el("p", {}, `Schnittbilder: ${[...new Set(baeume.filter(b => b.quer?.urheber).map(b => `${b.quer.urheber} (${b.quer.lizenz})`))].join("; ")}. Auf der Tafel siehst du Ausschnitte, das ganze Bild und der Nachweis stehen auf der Baumseite.`), ohne > 0 && el("p", {}, `${ohne} Bäume fehlen, weil ihre Sorte oder ihr Geschmack nicht bekannt ist.`))), bogen);
   male();
   if (wahl && baum(wahl)?.tafel) { oeffne(wahl); requestAnimationFrame(() => raster.querySelector(`[data-id="${CSS.escape(wahl)}"]`)?.scrollIntoView({ block: "center" })); } else if (wahl) merkeWahl(null);
 }
@@ -214,7 +214,7 @@ async function ansichtBaum(id) {
   inhalt.replaceChildren(el("article", { class: "baum", "data-id": b.id },
     el("header", { class: "schild " + b.art },
       el("a", { class: "zurueck", href: "#/ort", onclick: e => { if (history.length > 1 && vorher) { e.preventDefault(); history.back(); } } }, "‹ Zurück"),
-      el("p", { class: "grossnr" }, b.kurz), el("h1", {}, b.titel), b.synonyme?.length && el("p", { class: "auch" }, "auch: " + b.synonyme.join(", ")),
+      el("p", { class: "grossnr" }, b.kurz), el("h1", {}, trennbar(b.titel)), b.synonyme?.length && el("p", { class: "auch" }, "auch: " + b.synonyme.join(", ")),
       el("p", {}, [b.obstart === "unbekannt" ? null : b.obstart, b.platzText].filter(Boolean).join(" · ")), reif && el("p", { class: "reif" }, reif)),
     bilderStreifen(b, fotos, neuLaden),
     el("div", { class: "seite" },
@@ -231,11 +231,11 @@ async function ansichtBaum(id) {
         b.unsicher?.length && [el("p", {}, "Unsicher oder widersprüchlich:"), el("ul", {}, b.unsicher.map(x => el("li", {}, x)))]))));
 }
 
-const bildnachweis = (q, vor) => { const u = sichereUrl(q.seite), l = sichereUrl(q.lizenzUrl), a = (h, t) => h ? el("a", { href: h, target: "_blank", rel: "noopener noreferrer" }, t) : t; return el("small", {}, vor, a(u, q.urheber), ", ", a(l, q.lizenz), q.bearbeitet && ", " + q.bearbeitet); };
+const bildnachweis = (q, vor) => { if (!q.urheber) return null; const u = sichereUrl(q.seite), l = sichereUrl(q.lizenzUrl), a = (h, t) => h ? el("a", { href: h, target: "_blank", rel: "noopener noreferrer" }, t) : t; return el("small", {}, vor, a(u, q.urheber), ", ", a(l, q.lizenz), q.bearbeitet && ", " + q.bearbeitet); };
 /** Querschnitt: überall dieselben sechs Ansichten (Seite, Kelch, Längsschnitt; Seite, Stiel, Querschnitt). streifen = nur die obere Reihe. */
 const querBild = (b, streifen) => el("img", { src: b.quer.datei, class: streifen ? "streifen" + (b.quer.ganz ? " ganz" : "") : null, alt: `${b.titel}: Früchte von außen${streifen && !b.quer.ganz ? " und im Längsschnitt" : `, ${b.quer.schnitt || "längs und quer"} aufgeschnitten`}`, loading: "lazy", width: b.quer.b, height: b.quer.h });
 function querBereich(b) {
-  return b.quer && b.quer.seite !== b.bild?.seite && el("section", { class: "quer" }, el("h2", {}, "Aufgeschnitten"), el("figure", {}, querBild(b), el("figcaption", {}, (b.quer.hinweis || b.quer.massstab) && el("span", {}, [b.quer.hinweis, b.quer.massstab].filter(Boolean).join(" ")), bildnachweis(b.quer, "Bild: "))), b.tafel && el("a", { class: "aehnlich", href: "#/geschmack/" + b.id }, "Mit anderen Sorten vergleichen"));
+  return b.quer && b.quer.datei !== b.bild?.datei && el("section", { class: "quer" }, el("h2", {}, "Aufgeschnitten"), el("figure", {}, querBild(b), el("figcaption", {}, (b.quer.hinweis || b.quer.massstab) && el("span", {}, [b.quer.hinweis, b.quer.massstab].filter(Boolean).join(" ")), bildnachweis(b.quer, "Bild: "))), b.tafel && el("a", { class: "aehnlich", href: "#/geschmack/" + b.id }, "Mit anderen Sorten vergleichen"));
 }
 /** Oben: Frucht (eigenes Foto, sonst freies Bild der Sorte) und, sobald vorhanden, der Baum. */
 function bilderStreifen(b, fotos, neuLaden) {
