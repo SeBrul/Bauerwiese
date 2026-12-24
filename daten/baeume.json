@@ -531,7 +531,19 @@
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "seite": "https://commons.wikimedia.org/wiki/File:Josephine_von_Mecheln_normal.jpg"
    },
-   "kachel": "bilder/2-1_t.jpg"
+   "kachel": "bilder/2-1_t.jpg",
+   "quer": {
+    "datei": "bilder/2-1_q.jpg",
+    "b": 800,
+    "h": 392,
+    "urheber": "Ulysses Prentiss Hedrick (1921)",
+    "lizenz": "gemeinfrei",
+    "seite": "https://commons.wikimedia.org/wiki/File:Hedrick_(1921)_-_Josephine_de_Malines.jpg",
+    "hinweis": "Alte Zeichnung aus den USA, dort heißt die Sorte Joséphine de Malines.",
+    "bearbeitet": "Ausschnitte nebeneinander gesetzt",
+    "ganz": true,
+    "schnitt": "längs"
+   }
   },
   {
    "id": "2-2",

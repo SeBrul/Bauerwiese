@@ -179,7 +179,7 @@ function ansichtGeschmack(wahl) {
   function oeffne(id) {
     const b = baum(id), t = b.tafel, nah = aehnliche(baeume, t, b.art).filter(x => x.baum !== b && x.baum.art === b.art).slice(0, 6); merkeWahl(id);
     bogen.replaceChildren(el("div", { class: "bogenkopf" }, el("h2", { id: "bogentitel" }, b.titel), el("button", { type: "button", class: "zu", "aria-label": "Schließen", onclick: () => bogen.close() }, "×")),
-      ...[b.quer ? querBild(b, true) : b.bild && el("img", { class: "streifen", src: b.bild.datei, alt: "" }), el("p", { class: "worte" }, gross([t.s_wort, t.f_wort || "Festigkeit nicht beschrieben"].join(" · "))), el("p", {}, b.geschmack), t.hinweis && el("p", { class: "leise" }, t.hinweis),
+      ...[b.quer ? querBild(b, true) : b.bild && el("img", { class: "streifen frucht", src: b.bild.datei, alt: "" }), el("p", { class: "worte" }, gross([t.s_wort, t.f_wort || "Festigkeit nicht beschrieben"].join(" · "))), el("p", {}, b.geschmack), t.hinweis && el("p", { class: "leise" }, t.hinweis),
         b.genussreife?.text && el("p", { class: "leise" }, `Genussreif: ${b.genussreife.text}`), el("a", { class: "knopf gross", href: "#/baum/" + b.id }, `Zum Baum ${b.kurz === "?" ? "" : b.kurz}`),
         nah.length > 0 && [el("h3", {}, "Schmeckt ähnlich"), el("ul", { class: "nachbarn" }, nah.map(x => nachbar(x, t)))]].flat().filter(Boolean));
     if (!bogen.open) bogen.showModal(); bogen.scrollTop = 0;
@@ -233,7 +233,7 @@ async function ansichtBaum(id) {
 
 const bildnachweis = (q, vor) => { const u = sichereUrl(q.seite), l = sichereUrl(q.lizenzUrl), a = (h, t) => h ? el("a", { href: h, target: "_blank", rel: "noopener noreferrer" }, t) : t; return el("small", {}, vor, a(u, q.urheber), ", ", a(l, q.lizenz), q.bearbeitet && ", " + q.bearbeitet); };
 /** Querschnitt: überall dieselben sechs Ansichten (Seite, Kelch, Längsschnitt; Seite, Stiel, Querschnitt). streifen = nur die obere Reihe. */
-const querBild = (b, streifen) => el("img", { src: b.quer.datei, class: streifen ? "streifen" + (b.quer.ganz ? " ganz" : "") : null, alt: `${b.titel}: Früchte von außen${streifen && !b.quer.ganz ? " und im Längsschnitt" : ", längs und quer aufgeschnitten"}`, loading: "lazy", width: b.quer.b, height: b.quer.h });
+const querBild = (b, streifen) => el("img", { src: b.quer.datei, class: streifen ? "streifen" + (b.quer.ganz ? " ganz" : "") : null, alt: `${b.titel}: Früchte von außen${streifen && !b.quer.ganz ? " und im Längsschnitt" : `, ${b.quer.schnitt || "längs und quer"} aufgeschnitten`}`, loading: "lazy", width: b.quer.b, height: b.quer.h });
 function querBereich(b) {
   return b.quer && b.quer.seite !== b.bild?.seite && el("section", { class: "quer" }, el("h2", {}, "Aufgeschnitten"), el("figure", {}, querBild(b), el("figcaption", {}, (b.quer.hinweis || b.quer.massstab) && el("span", {}, [b.quer.hinweis, b.quer.massstab].filter(Boolean).join(" ")), bildnachweis(b.quer, "Bild: "))), b.tafel && el("a", { class: "aehnlich", href: "#/geschmack/" + b.id }, "Mit anderen Sorten vergleichen"));
 }
