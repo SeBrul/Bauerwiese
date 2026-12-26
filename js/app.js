@@ -14,7 +14,7 @@ let daten, basis = new Map(), baeume = [], entfernte = [], karte, urls = [], pla
 
 /* ---------- Daten ---------- */
 /** Kennung "4-2a": steht zwischen 4-2 und 5-2. Platz 0: links außen, neben Platz 1. */
-const stelle = b => b.block ? `Block rechts, Baum ${b.platz}` : b.zwischen ? `${b.platz ? "" : "links außen, "}zwischen Reihe ${b.reihe} und ${b.reihe + 1}${b.platz ? `, Platz ${b.platz}` : ""}` : `Reihe ${b.reihe}, ${b.platz ? `Platz ${b.platz}` : "links außen"}`;
+const stelle = b => b.nord ? `Nördlich der Hütte, Baum ${b.platz}` : b.block ? `Block rechts, Baum ${b.platz}` : b.zwischen ? `${b.platz ? "" : "links außen, "}zwischen Reihe ${b.reihe} und ${b.reihe + 1}${b.platz ? `, Platz ${b.platz}` : ""}` : `Reihe ${b.reihe}, ${b.platz ? `Platz ${b.platz}` : "links außen"}`;
 function zusammen(b, e = {}) {
   const r = { gelistet: false, obstart: "unbekannt", ...b, e };
   if (e.lat != null) { r.lat = e.lat; r.lon = e.lon; r.verschoben = true; }
@@ -50,7 +50,8 @@ async function korrigiereEinmal() {
   if (sagt.length) { await ladeBaeume(); melde(sagt.join(" ")); } merke.set("korrektur1224", "1");
 }
 /** Kennungen der Bäume, die auf der ersten Liste fehlten, seit der neuen Liste vom 24.12.2026 */
-const UMZUG = { X1: "4-0", X2: "5-0", X3: "6-3a", X4: "5-5a", X5: "6-5a", X6: "6-2a", X7: "9-4", X8: "5-6", X9: "9-3", X10: "9-5", X11: "5-3a", X12: "4-6", X13: "3-1a", X14: "9-2", X15: "3-0a", X16: "8-2", X17: "8-4" };
+const UMZUG = { X1: "4-0", X2: "5-0", X3: "6-3a", X4: "5-5a", X5: "6-5a", X6: "6-2a", X7: "9-4", X8: "5-6", X9: "9-3", X10: "9-5", X11: "5-3a", X12: "4-6", X13: "3-1a", X14: "9-2", X15: "3-0a", X16: "8-2", X17: "8-4",
+  Nmy2t96n6: "4-1", Nmy2wif7w: "N1", Nmy2wldj7: "N2", Nmy2wnww9: "N3" }; // am 25.12.2026 vor Ort als neue Bäume eingetragen
 /** Einträge dieses Geräts an die neue Liste anpassen. Läuft bei jedem Start und nach jedem Abgleich, denn alte Kennungen können von anderen Geräten nachkommen. */
 async function zieheUm() {
   const leer = { sorteVon: null, sorteFrei: null, obstart: null, bestaetigt: null }, dazu = (...n) => [...new Set(n.filter(Boolean))].join("\n") || null; let e = await speicher.aenderungen(), n = 0;
@@ -65,13 +66,17 @@ async function zieheUm() {
     }
     merke.set("liste2", "1"); e = await speicher.aenderungen();
   }
+  const r = e.find(x => x.id === "2-5" && x.sorteFrei === "Alzenauer Rambur"); // derselbe Apfel, kürzer geschrieben: sonst fehlen die Infos zur Sorte
+  if (r) { await speicher.aendere(r.id, { ...leer, bestaetigt: r.bestaetigt ?? null }); n++; }
   const fotos = (await speicher.alleFotos()).filter(f => UMZUG[f.baum]);
   for (const f of fotos) { await speicher.fotoSpeichern({ ...f, baum: UMZUG[f.baum] }); n++; }
   for (const x of e) {
     const id = UMZUG[x.id]; if (!id || !["lat", "notiz", "sorteVon", "sorteFrei", "bestaetigt", "entfernt"].some(k => x[k])) continue;
-    const alt = e.find(y => y.id === id) || {}, name = x.sorteFrei || basis.get(x.sorteVon)?.sorte;
-    await speicher.aendere(id, { ...(alt.lat == null && x.lat != null ? { lat: x.lat, lon: x.lon, gps: x.gps ?? null } : {}), notiz: dazu(alt.notiz, x.notiz, name && name !== basis.get(id).sorte && `Vorher eingetragen: ${name}`) });
-    await speicher.aendere(x.id, { ...leer, lat: null, lon: null, gps: null, notiz: null, entfernt: null }); n++;
+    const alt = e.find(y => y.id === id) || {}, da = basis.get(id), name = x.sorteFrei || basis.get(x.sorteVon)?.sorte, passt = !name || name === da.sorte || (x.neu && name === da.listenname);
+    const woanders = alt.lat == null && x.lat != null && !(x.neu && (id === "4-1" || abstand(x, da) < .5)); // 4-1: im Luftbild steht dort nur ein Baum, 3 m neben der Marke
+    const selbst = !x.neu ? {} : x.entfernt ? (id[0] === "N" ? { entfernt: true } : {}) : { entfernt: null, bestaetigt: x.bestaetigt && (name === da.sorte || da.zuordnung !== "unsicher") ? x.bestaetigt : null, ...(passt ? {} : { sorteVon: x.sorteVon ?? null, sorteFrei: x.sorteFrei ?? null, obstart: x.obstart ?? null }) };
+    await speicher.aendere(id, { ...(woanders ? { lat: x.lat, lon: x.lon, gps: x.gps ?? null } : {}), ...selbst, notiz: dazu(alt.notiz, x.notiz, !passt && !x.neu && `Vorher eingetragen: ${name}`) });
+    await speicher.aendere(x.id, { ...leer, lat: null, lon: null, gps: null, notiz: null, entfernt: null, neu: null }); n++;
   }
   if (n) { await ladeBaeume(); spaeterAbgleichen(); } return n;
 }
@@ -352,8 +357,8 @@ function pruefBereich(b, neuLaden) {
     s(n ? { sorteFrei: n, obstart: art.value, sorteVon: null, bestaetigt: new Date().toISOString() } : { sorteVon: aus.value, sorteFrei: null, obstart: null, bestaetigt: new Date().toISOString() }); melde("Sorte gespeichert");
   } }, "Sorte speichern")));
   const ok = b.e.bestaetigt && b.benannt;
-  const satz = ohneStelle ? "Wo dieser Baum steht, ist noch nicht eingetragen. Geh hin und tippe auf „Stelle eintragen“." : ok ? `Vor Ort geprüft am ${new Date(b.e.bestaetigt).toLocaleDateString("de-DE")}.` : !b.benannt ? "Sorte noch nicht bekannt." : b.zuordnung === "unsicher" ? `Noch nicht vor Ort geprüft, und hier besonders unsicher: ${b.zuordnung_grund}.` : "Noch nicht vor Ort geprüft. Der Platz ist aus Liste und Luftbild abgeleitet.";
-  return el("section", { class: "pruefen" + (ok ? " ok" : "") }, el("h2", {}, ohneStelle ? "Stelle fehlt noch" : "Steht hier wirklich dieser Baum?"), el("p", {}, satz, b.geaendert && b.listenname ? ` Auf der Liste steht hier „${b.listenname}“.` : ""),
+  const satz = ohneStelle ? "Wo dieser Baum steht, ist noch nicht eingetragen. Geh hin und tippe auf „Stelle eintragen“." : ok ? `Vor Ort geprüft am ${new Date(b.e.bestaetigt).toLocaleDateString("de-DE")}.` : !b.benannt ? "Sorte noch nicht bekannt." : b.zuordnung === "unsicher" ? `Noch nicht vor Ort geprüft, und hier besonders unsicher: ${b.zuordnung_grund}.` : b.nord ? "Vor Ort eingetragen, steht nicht auf der Liste." : "Noch nicht vor Ort geprüft. Der Platz ist aus Liste und Luftbild abgeleitet.";
+  return el("section", { class: "pruefen" + (ok ? " ok" : "") }, el("h2", {}, ohneStelle ? "Stelle fehlt noch" : "Steht hier wirklich dieser Baum?"), el("p", {}, satz, b.geaendert && b.listenname ? ` ${b.nord ? "Eingetragen war hier" : "Auf der Liste steht hier"} „${b.listenname}“.` : ""),
     el("div", { class: "knoepfe" },
       !ok && !ohneStelle && b.benannt && el("button", { type: "button", onclick: () => { s({ bestaetigt: new Date().toISOString() }); melde("Danke, als geprüft gemerkt"); } }, "Ja, stimmt"),
       el("button", { type: "button", onclick: () => { wahl.hidden = !wahl.hidden; } }, b.benannt ? "Andere Sorte" : "Sorte eintragen"),

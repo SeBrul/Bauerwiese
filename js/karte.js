@@ -28,7 +28,7 @@ export class Karte {
     else if (!this.bewegt) { this.z = Math.min(b / w, h / k); this.mitte = [x, y]; }
     this.#ausMitte();
   }
-  /** Zwischen der Wiese und den Bäumen vom Block rechts hin und her springen */
+  /** Zwischen der großen Wiese und den Bäumen oberhalb der Hütte (Block rechts, N1 bis N3) hin und her springen */
   #springe() {
     if (this.imBlock) { this.imBlock = this.bewegt = false; this.#beschrifte(); return this.#passe(); }
     this.zeigeBlock();
@@ -38,7 +38,7 @@ export class Karte {
     const [x, y] = [0, 1].map(i => this.block.map(p => p[i])), mm = l => [Math.min(...l), Math.max(...l)], [x0, x1] = mm(x), [y0, y1] = mm(y);
     this.imBlock = this.bewegt = true; this.z = Math.min(this.el.clientWidth / (x1 - x0 + 150), this.el.clientHeight / (y1 - y0 + 260), 1.6); this.mitte = [(x0 + x1) / 2, (y0 + y1) / 2]; this.#beschrifte(); this.#ausMitte();
   }
-  #beschrifte() { this.sprung.textContent = this.imBlock ? "Zur großen Wiese" : "Zum Block rechts"; }
+  #beschrifte() { this.sprung.textContent = this.imBlock ? "Zur großen Wiese" : "Zur oberen Wiese"; }
   #ausMitte() { this.x = this.el.clientWidth / 2 - this.mitte[0] * this.z; this.y = this.el.clientHeight / 2 - this.mitte[1] * this.z; this.male(); }
   #halte() {
     const m = [(this.el.clientWidth / 2 - this.x) / this.z, (this.el.clientHeight / 2 - this.y) / this.z];
@@ -66,7 +66,7 @@ export class Karte {
       const m = el("button", { type: "button", class: `marke ${b.art}${!b.benannt && b.kurz === "?" ? " klein" : ""}`, "aria-label": `${b.titel}, ${b.platzText}`, onclick: () => this.beiBaum(b.id) }, el("b", {}, b.kurz), el("span", {}, b.titel));
       return { b, m, p: zuPixel(this.k, b) };
     });
-    this.block = this.marken.filter(m => m.b.block).map(m => m.p); this.sprung.hidden = !this.block.length; this.#beschrifte();
+    this.block = this.marken.filter(m => m.b.block || m.b.nord).map(m => m.p); this.sprung.hidden = !this.block.length; this.#beschrifte();
     this.lage.replaceChildren(...this.marken.map(m => m.m)); this.male();
   }
   hebeHervor(ids) { for (const { b, m } of this.marken) { const i = ids.indexOf(b.id); m.classList.toggle("treffer", i >= 0); m.classList.toggle("erster", i === 0); } }

@@ -1,6 +1,6 @@
 {
  "name": "Bauerwiese",
- "stand": "2026-12-24",
+ "stand": "2026-12-26",
  "karte": {
   "bild": "daten/luftbild.jpg",
   "breite": 1240,
@@ -13,9 +13,9 @@
   ],
   "alles": [
    663,
-   812,
+   808,
    1066,
-   1667
+   1674
   ],
   "m_pro_px": 0.1,
   "lon0": 9.358113510525163,
@@ -6943,6 +6943,337 @@
     "hinweis": "Beispielbild: Konstantinopeler Apfelquitte."
    },
    "kachel": "bilder/B7_t.jpg"
+  },
+  {
+   "id": "N1",
+   "lat": 50.3221023,
+   "lon": 9.3579644,
+   "px": [
+    512.2,
+    524.2
+   ],
+   "bilder": 0,
+   "gelistet": true,
+   "nord": true,
+   "platz": 1,
+   "listenname": "Bayrische Weinbirne",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Bayerische Weinbirne",
+   "obstart": "Birne",
+   "synonyme": [
+    "Badische Mostbirne"
+   ],
+   "herkunft": "Zufallssämling, Herkunft unbekannt, 1906 erstmals erwähnt",
+   "pflueckreife": {
+    "text": "Ende September bis Anfang Oktober",
+    "von": "09-3",
+    "bis": "10-1"
+   },
+   "genussreife": {
+    "text": "bis Ende Oktober",
+    "von": "10-1",
+    "bis": "10-3"
+   },
+   "geschmack": "Süß und zugleich herb, sehr saftig.",
+   "verwendung": [
+    "Most",
+    "Dörren",
+    "Obstbrand"
+   ],
+   "besonderheiten": [
+    "Kaum anfällig für Feuerbrand.",
+    "Wächst stark und wird ein großer Baum mit rundlicher Krone.",
+    "Trägt nicht jedes Jahr gleich viel.",
+    "Große, flaschenförmige Früchte, grünlich, auf der Sonnenseite orangerot."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_birne_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Birnen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.plantura.garden/obst/birnensorten/bayerische-weinbirne",
+     "titel": "Plantura: Bayerische Weinbirne",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "geschmack",
+      "verwendung",
+      "besonderheiten",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://www.pforzheim.de/fileadmin/user_upload/umwelt/obstbaum/Sortenliste_Birnen_neu.pdf",
+     "titel": "Stadt Pforzheim: Sortenliste Birnen",
+     "felder": [
+      "herkunft",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/feuerbrandtolerant.pdf",
+     "titel": "LWG Bayern: Feuerbrandtolerante Apfel- und Birnensorten",
+     "felder": [
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reifezeit: Die LWG nennt Ende September bis Anfang Oktober, Plantura und Pforzheim Oktober. Der Beginn der Genussreife ist daraus abgeleitet.",
+    "Haltbarkeit: Pforzheim nennt einige Wochen, Plantura bis zu sechs Monate.",
+    "Standort: Laut LWG auch für Höhenlagen, laut Pforzheim lieber wärmere Lagen und eine etwas empfindliche Blüte.",
+    "Zweitname Badische Mostbirne: nur bei Plantura gefunden."
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß, dabei herb",
+    "hinweis": "Eine Mostbirne. Das Herbe zeigt die Tafel nicht."
+   },
+   "gruppen": [
+    "most"
+   ],
+   "bild": {
+    "datei": "bilder/N1.jpg",
+    "b": 800,
+    "h": 665,
+    "bearbeitet": "zugeschnitten",
+    "urheber": "joergens.mi",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Bayrische_Weinbirne_(pear)_jm179238.jpg"
+   },
+   "kachel": "bilder/N1_t.jpg"
+  },
+  {
+   "id": "N2",
+   "lat": 50.3222455,
+   "lon": 9.3581047,
+   "px": [
+    611.4,
+    364.6
+   ],
+   "bilder": 0,
+   "gelistet": true,
+   "nord": true,
+   "platz": 2,
+   "listenname": "Williams Christbirne",
+   "zuordnung": "wahrscheinlich",
+   "sorte": "Williams Christbirne",
+   "obstart": "Birne",
+   "synonyme": [
+    "Williams Christ",
+    "Williams Bon Chrétien",
+    "Bartlett"
+   ],
+   "herkunft": "England (Berkshire), um 1770",
+   "pflueckreife": {
+    "text": "August (meist Mitte August)",
+    "von": "08-1",
+    "bis": "08-3"
+   },
+   "genussreife": {
+    "text": "etwa eine Woche nach der Ernte, Ende August bis Mitte September",
+    "von": "08-3",
+    "bis": "09-2"
+   },
+   "geschmack": "Zart schmelzend, saftig, harmonisch süß mit feiner Säure und Würze.",
+   "verwendung": [
+    "Tafelobst",
+    "Kompott",
+    "Einkochen",
+    "Saft",
+    "Brand"
+   ],
+   "besonderheiten": [
+    "Pflücken, wenn die Schale gelblich-grün wird; zu spät geerntet mehlig und fad.",
+    "Nur etwa zwei Wochen haltbar (Kühllager länger).",
+    "Anfällig für Schorf und Feuerbrand; braucht eine zweite Birnensorte zur Befruchtung."
+   ],
+   "quellen": [
+    {
+     "url": "https://www.trenthorst.de/.cm4all/uproc.php/0/TrentObst/Birnensorte/williams_christ.pdf?cdp=a",
+     "titel": "Trentobst/Trenthorst: Williams Christ",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "genussreife",
+      "geschmack",
+      "verwendung",
+      "tafel"
+     ]
+    },
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_birne_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Birnen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "besonderheiten",
+      "synonyme"
+     ]
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Williams_Christ",
+     "titel": "Wikipedia (de): Williams Christ",
+     "felder": [
+      "herkunft",
+      "genussreife",
+      "besonderheiten"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Reifezeit: Wikipedia 'Ende August bis Anfang September', LWG Pflückreife Mitte August; Ende der Genussreife daraus plus etwa zwei Wochen Lagerung abgeleitet."
+   ],
+   "tafel": {
+    "s": 2,
+    "s_wort": "süß mit feiner Säure",
+    "f": 1,
+    "f_wort": "zart schmelzend"
+   },
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/8-3.jpg",
+    "b": 640,
+    "h": 640,
+    "bearbeitet": "verkleinert",
+    "urheber": "Jonathan Billinger",
+    "lizenz": "CC BY-SA 2.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Ripe_Williams_pears_-_geograph.org.uk_-_1479876.jpg"
+   },
+   "kachel": "bilder/8-3_t.jpg"
+  },
+  {
+   "id": "N3",
+   "lat": 50.3222568,
+   "lon": 9.3583687,
+   "px": [
+    799.2,
+    351.0
+   ],
+   "bilder": 0,
+   "gelistet": true,
+   "nord": true,
+   "platz": 3,
+   "listenname": "Metzer Weinbirne",
+   "zuordnung": "unsicher",
+   "zuordnung_grund": "eingetragen ist „Metzer Weinbirne“, gemeint ist wahrscheinlich die Metzer Bratbirne",
+   "sorte": "Metzer Bratbirne",
+   "obstart": "Birne",
+   "synonyme": [
+    "Grüne Jagdbirne",
+    "Carisi",
+    "Carissi"
+   ],
+   "herkunft": "vermutlich aus der Gegend von Metz (Lothringen), 1883 beschrieben",
+   "pflueckreife": {
+    "text": "Mitte bis Ende Oktober",
+    "von": "10-2",
+    "bis": "10-3"
+   },
+   "genussreife": {
+    "text": "November bis Dezember, nach einigen Wochen Lagerung",
+    "von": "11-1",
+    "bis": "12-3"
+   },
+   "geschmack": "Sehr herb und saftig, mit festem, grobem Fruchtfleisch.",
+   "verwendung": [
+    "Most",
+    "Obstbrand"
+   ],
+   "besonderheiten": [
+    "Eine reine Mostbirne, zum Essen vom Baum zu herb.",
+    "Viel Gerbstoff: Gemischt mit anderen Sorten hilft sie, Most zu klären und haltbar zu machen.",
+    "Sehr gesund, trägt regelmäßig und reich.",
+    "Kugelige Früchte, 50 bis 100 Gramm, gelbgrün mit rauer Schale."
+   ],
+   "quellen": [
+    {
+     "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_birne_sortenschildchen_bf.pdf",
+     "titel": "LWG Bayern: Birnen-Sortenschildchen",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "verwendung",
+      "mehrdeutig"
+     ]
+    },
+    {
+     "url": "https://obstsortenerhalt.de/node/27086",
+     "titel": "Erhalternetzwerk Obstsortenvielfalt: Metzer Bratbirne (Grüne Jagdbirne)",
+     "felder": [
+      "synonyme",
+      "herkunft",
+      "pflueckreife",
+      "geschmack",
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.bogl-bw.de/metzer-bratbirne/",
+     "titel": "BOGL Baden-Württemberg: Metzer Bratbirne",
+     "felder": [
+      "herkunft",
+      "pflueckreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.walldorf.de/fileadmin/Nachhaltig/Aktionen/02_Birnensorten.pdf",
+     "titel": "Stadt Walldorf: Birnensorten",
+     "felder": [
+      "pflueckreife",
+      "genussreife",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.manufaktur-joerg-geiger.de/en/about-Us/Old-apple-and-pear-varieties/",
+     "titel": "Manufaktur Jörg Geiger: Alte Apfel- und Birnensorten",
+     "felder": [
+      "verwendung",
+      "besonderheiten"
+     ]
+    },
+    {
+     "url": "https://www.fructus.ch/sorten/birnen/auswahl/metzer-bratbirne-nach-kessler/",
+     "titel": "Fructus (Schweiz): Metzer Bratbirne nach Kessler",
+     "felder": [
+      "mehrdeutig"
+     ]
+    }
+   ],
+   "unsicher": [
+    "Genussreife: Die LWG nennt für die drei Typen unterschiedliche Zeiten, von „bis November“ bis „Januar“.",
+    "Feuerbrand: BOGL und Walldorf nennen sie kaum anfällig, in einem Versuch am Bodensee war ein Typ stärker betroffen.",
+    "Für diese Sorte war kein frei nutzbares Fruchtbild zu finden."
+   ],
+   "mehrdeutig": [
+    {
+     "name": "Metzer Weinbirne",
+     "text": "steht so im Eintrag vom 25.12.2026. Eine Sorte mit diesem Namen war nicht zu finden, gemeint ist wahrscheinlich die Metzer Bratbirne."
+    },
+    {
+     "name": "Metzer Bratbirne",
+     "text": "heißen mehrere ähnliche Mostbirnen. Die ursprüngliche von 1883 heißt heute meist Grüne Jagdbirne, 1913 und 1948 wurden in Österreich und der Schweiz andere unter demselben Namen beschrieben."
+    }
+   ],
+   "gruppen": [
+    "most"
+   ]
   }
  ]
 }
