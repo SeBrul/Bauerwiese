@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "baeume": {
   "1-1": {
    "id": "1-1",
@@ -43,10 +43,8 @@
   },
   "2-5": {
    "id": "2-5",
-   "sorteFrei": "Alzenauer Rambur",
-   "obstart": "Apfel",
    "bestaetigt": "2026-12-24T18:32:33.279Z",
-   "geaendert": "2026-12-24T18:32:33.296Z"
+   "geaendert": "2026-12-26T21:39:37.946Z"
   },
   "3-0a": {
    "id": "3-0a",
@@ -85,8 +83,8 @@
   },
   "4-1": {
    "id": "4-1",
-   "entfernt": true,
-   "geaendert": "2026-12-24T18:12:17.471Z"
+   "bestaetigt": "2026-12-25T11:29:35.715Z",
+   "geaendert": "2026-12-26T21:39:37.949Z"
   },
   "4-2": {
    "id": "4-2",
@@ -254,41 +252,19 @@
   },
   "Nmy2t96n6": {
    "id": "Nmy2t96n6",
-   "sorteVon": "4-1",
-   "bestaetigt": "2026-12-25T11:29:35.715Z",
-   "lat": 50.32157948571429,
-   "lon": 9.35757465,
-   "neu": true,
-   "geaendert": "2026-12-25T11:29:35.723Z"
+   "geaendert": "2026-12-26T21:39:37.950Z"
   },
   "Nmy2wif7w": {
    "id": "Nmy2wif7w",
-   "sorteFrei": "Bayrische Weinbirne",
-   "obstart": "Birne",
-   "bestaetigt": "2026-12-25T11:26:18.294Z",
-   "lat": 50.32210225528717,
-   "lon": 9.35796436674779,
-   "neu": true,
-   "geaendert": "2026-12-25T11:28:02.604Z"
+   "geaendert": "2026-12-26T21:39:37.951Z"
   },
   "Nmy2wldj7": {
    "id": "Nmy2wldj7",
-   "sorteVon": "8-3",
-   "bestaetigt": "2026-12-25T11:25:23.251Z",
-   "lat": 50.322245541585716,
-   "lon": 9.358104731221891,
-   "neu": true,
-   "geaendert": "2026-12-25T11:25:23.254Z"
+   "geaendert": "2026-12-26T21:39:37.953Z"
   },
   "Nmy2wnww9": {
    "id": "Nmy2wnww9",
-   "sorteFrei": "Metzer Weinbirne",
-   "obstart": "Birne",
-   "bestaetigt": "2026-12-25T11:27:24.772Z",
-   "lat": 50.32225679463351,
-   "lon": 9.358368663520078,
-   "neu": true,
-   "geaendert": "2026-12-25T11:27:24.781Z"
+   "geaendert": "2026-12-26T21:39:37.954Z"
   },
   "X1": {
    "id": "X1",
@@ -317,6 +293,20 @@
   "X9": {
    "id": "X9",
    "geaendert": "2026-12-24T20:00:12.788Z"
+  },
+  "N1": {
+   "id": "N1",
+   "bestaetigt": "2026-12-25T11:26:18.294Z",
+   "geaendert": "2026-12-26T21:39:37.951Z"
+  },
+  "N2": {
+   "id": "N2",
+   "bestaetigt": "2026-12-25T11:25:23.251Z",
+   "geaendert": "2026-12-26T21:39:37.952Z"
+  },
+  "N3": {
+   "id": "N3",
+   "geaendert": "2026-12-26T21:39:37.954Z"
   }
  },
  "fotos": {}
