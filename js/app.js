@@ -23,7 +23,7 @@ function zusammen(b, e = {}) {
     for (const f of FELDER) r[f] = q?.[f];
     r.geaendert = true; delete r.zuordnung_grund;
   }
-  r.benannt = !!r.sorte; r.titel = r.sorte || "Sorte unbekannt"; r.art = ART[r.obstart] || "offen";
+  r.benannt = !!r.sorte; r.titel = r.sorte || r.titel_ohne_sorte || "Sorte unbekannt"; r.art = ART[r.obstart] || "offen";
   r.kurz = b?.gelistet ? r.id : "?"; r.platzText = b?.gelistet ? stelle(r) : e.neu ? "selbst eingetragen" : "nicht auf der Liste";
   return r;
 }
@@ -73,7 +73,7 @@ async function zieheUm() {
   for (const x of e) {
     const id = UMZUG[x.id]; if (!id || !["lat", "notiz", "sorteVon", "sorteFrei", "bestaetigt", "entfernt"].some(k => x[k])) continue;
     const alt = e.find(y => y.id === id) || {}, da = basis.get(id), name = x.sorteFrei || basis.get(x.sorteVon)?.sorte, passt = !name || name === da.sorte || (x.neu && name === da.listenname);
-    const woanders = alt.lat == null && x.lat != null && !(x.neu && (id === "4-1" || abstand(x, da) < .5)); // 4-1: im Luftbild steht dort nur ein Baum, 3 m neben der Marke
+    const woanders = alt.lat == null && x.lat != null && !x.neu; // neu eingetragene Bäume (4-1, N1 bis N3) stehen schon richtig in den Daten, die alte Stelle auf dem Gerät ist überholt
     const selbst = !x.neu ? {} : x.entfernt ? (id[0] === "N" ? { entfernt: true } : {}) : { entfernt: null, bestaetigt: x.bestaetigt && (name === da.sorte || da.zuordnung !== "unsicher") ? x.bestaetigt : null, ...(passt ? {} : { sorteVon: x.sorteVon ?? null, sorteFrei: x.sorteFrei ?? null, obstart: x.obstart ?? null }) };
     await speicher.aendere(id, { ...(woanders ? { lat: x.lat, lon: x.lon, gps: x.gps ?? null } : {}), ...selbst, notiz: dazu(alt.notiz, x.notiz, !passt && !x.neu && `Vorher eingetragen: ${name}`) });
     await speicher.aendere(x.id, { ...leer, lat: null, lon: null, gps: null, notiz: null, entfernt: null, neu: null }); n++;
@@ -276,7 +276,7 @@ async function ansichtBaum(id) {
   const fotos = await speicher.fotosVon(id), neuLaden = () => ansichtBaum(id);
   const reif = imZeitraum(b.pflueckreife, JETZT) ? "Jetzt pflückreif" : imZeitraum(b.genussreife, JETZT) ? "Jetzt genussreif" : "";
   const zeile = (t, z) => z && el("div", {}, el("dt", {}, t), el("dd", {}, z));
-  const vomBaum = [zeile("Gepflanzt", b.gepflanzt && new Date(b.gepflanzt + "T12:00").toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" })), zeile("Pflege", b.pflege && b.pflege + " (laut Liste)")];
+  const vomBaum = [zeile("Gepflanzt", b.gepflanzt && new Date(b.gepflanzt + "T12:00").toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" })), zeile("Woher", b.mitgebracht), zeile("Pflege", b.pflege && b.pflege + " (laut Liste)")];
   const allergie = b.besonderheiten?.some(x => /allerg/i.test(x));
   inhalt.replaceChildren(el("article", { class: "baum", "data-id": b.id },
     el("header", { class: "schild " + b.art + (b.kurz.length > 3 ? " lang" : "") },
@@ -291,7 +291,7 @@ async function ansichtBaum(id) {
         el("dl", { class: "fakten" }, zeile("Geschmack", b.geschmack && [b.geschmack, b.tafel && el("a", { class: "aehnlich", href: "#/geschmack/" + b.id }, "Was schmeckt ähnlich?")]), zeile("Gut für", b.verwendung?.join(", ")), zeile("Herkunft", b.herkunft), vomBaum), querBereich(b),
         b.besonderheiten?.length > 0 && el("section", {}, el("h2", {}, "Besonderheiten"), el("ul", {}, b.besonderheiten.map(x => el("li", {}, x))), allergie && el("p", { class: "leise" }, "Angaben zu Allergien stammen aus Erfahrungsberichten und sind keine medizinische Auskunft.")),
         !b.geschmack && !b.pflueckreife && el("p", {}, "Zu dieser Sorte sind noch keine Infos hinterlegt.")
-      ] : [el("p", {}, b.gelistet ? "Auf der Liste steht dieser Baum nur als „veredelt“, ohne Sortenname." : "Dieser Baum steht nicht auf der Sortenliste.", " Wenn du die Sorte kennst, trag sie unten ein."), el("dl", { class: "fakten" }, vomBaum)],
+      ] : [el("p", {}, b.hinweis_ohne_sorte ? b.hinweis_ohne_sorte : b.gelistet ? "Auf der Liste steht dieser Baum ohne Sortenname." : "Dieser Baum steht nicht auf der Sortenliste.", " Wenn du die Sorte kennst, trag sie unten ein."), el("dl", { class: "fakten" }, vomBaum)],
       fotoBereich(b, fotos, neuLaden), notizBereich(b), pruefBereich(b, neuLaden),
       b.quellen?.length > 0 && el("details", {}, el("summary", {}, "Quellen und offene Punkte"),
         el("ul", { class: "quellen" }, b.quellen.map(q => { const u = sichereUrl(q.url); return el("li", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, q.titel || u) : q.titel, q.felder?.length > 0 && el("small", {}, "Belegt: " + q.felder.map(f => BELEGT[f] || f).join(", "))); })),
@@ -308,10 +308,10 @@ function querBereich(b) {
 function bilderStreifen(b, fotos, neuLaden) {
   const frucht = bestes(fotos, "frucht"), bm = bestes(fotos, "baum"), eigen = (f, t) => el("figure", {}, el("button", { type: "button", "aria-label": t + " vergrößern", onclick: () => fotoDialog(f, fotos, neuLaden) }, el("img", { src: fotoUrl(f), alt: f.text || `${t} von ${b.titel}` })), el("figcaption", {}, el("strong", {}, t), " ", new Date(f.datum).toLocaleDateString("de-DE")));
   const q = b.bild;
-  const frei = q && el("figure", {}, el("img", { src: q.datei, alt: `${q.gemalt ? "Historische Zeichnung" : "Foto"}: Frucht der Sorte ${b.titel}`, class: q.gemalt ? "ganz" : null, style: `--v:${Math.min(2, Math.max(1.2, q.b / q.h)).toFixed(3)}` }),
+  const frei = q && el("figure", {}, el("img", { src: q.datei, alt: `${q.gemalt ? "Zeichnung" : "Foto"}: Frucht der Sorte ${b.titel}`, class: q.gemalt ? "ganz" : null, style: `--v:${Math.min(2, Math.max(1.2, q.b / q.h)).toFixed(3)}` }),
     el("figcaption", {}, el("strong", {}, q.gemalt ? "Frucht (Zeichnung)" : "Frucht"), q.hinweis && ` ${q.hinweis}`, bildnachweis(q, "Bild: ")));
   const teile = [frucht ? eigen(frucht, "Frucht") : frei, bm && eigen(bm, "Baum")].filter(Boolean);
-  if (b.benannt && !frucht && !q) return el("div", {}, bm && el("div", { class: "bilder" }, teile), el("p", { class: "keinbild" }, "Von dieser Sorte gibt es noch kein frei nutzbares Bild. Fotografiere eine Frucht, dann erscheint sie hier."));
+  if (b.benannt && !frucht && !q) return el("div", {}, bm && el("div", { class: "bilder" }, teile), el("p", { class: "keinbild" }, "Von dieser Sorte gibt es noch kein frei nutzbares Bild. ", b.fotolink && [el("a", { href: b.fotolink.url, target: "_blank", rel: "noopener noreferrer" }, b.fotolink.text), ". "], "Fotografiere eine Frucht, dann erscheint sie hier."));
   return teile.length ? el("div", { class: "bilder" + (teile.length > 1 ? " zwei" : "") }, teile) : null;
 }
 

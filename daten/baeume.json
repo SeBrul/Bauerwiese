@@ -1,6 +1,6 @@
 {
  "name": "Bauerwiese",
- "stand": "2026-12-26",
+ "stand": "2026-12-27",
  "karte": {
   "bild": "daten/luftbild.jpg",
   "breite": 1240,
@@ -13,9 +13,9 @@
   ],
   "alles": [
    663,
-   808,
+   812,
    1066,
-   1674
+   1667
   ],
   "m_pro_px": 0.1,
   "lon0": 9.358113510525163,
@@ -1007,11 +1007,19 @@
     "Tafelobst"
    ],
    "besonderheiten": [
-    "Große bis sehr große, flachkugelige Früchte, gelbgrün mit rötlichen Streifen.",
+    "Mittelgroße, rundliche Äpfel mit breiten Kanten, dunkel braunrot, am Baum lila bereift.",
     "Robuste alte Sorte aus der Region.",
     "Enthält viele Polyphenole."
    ],
    "quellen": [
+    {
+     "url": "https://cdn.sanity.io/files/pqonu3jl/production/2ed319c8e65e290de307caf75ae9f422c24598a1.pdf",
+     "titel": "Schlaraffenburger: Sortenporträt Alzenauer Roter Rambur (Steffen Kahl, 2026)",
+     "felder": [
+      "synonyme",
+      "besonderheiten"
+     ]
+    },
     {
      "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/250901_a6_apfel_sortenschildchen_bf.pdf",
      "titel": "LWG Bayern: Apfel-Sortenschildchen",
@@ -1048,7 +1056,9 @@
    "unsicher": [
     "Genussreife: LWG November/Dezember, Pomologen-Verein Hessen Oktober bis Dezember, Biobaumversand ab September und gekühlt bis ins Frühjahr.",
     "Herkunft: Die Baumschule Junker vermutet den Eisenburger ursprünglich in Eisenburg bei Memmingen.",
-    "Auf der älteren Liste stand hier „Winterrambur“."
+    "Auf der älteren Liste stand hier „Winterrambur“.",
+    "Frucht: Schlaraffenburger mittelgroß, rundlich bis hochgebaut, dunkel braunrot; Biobaumversand groß bis sehr groß, flachkugelig, gelbgrün mit rötlichen Streifen. Übernommen ist das Porträt des Pomologen.",
+    "Pflückreife: LWG Ende September, Schlaraffenburger Anfang Oktober."
    ],
    "mehrdeutig": [
     {
@@ -1062,7 +1072,11 @@
     "f": 2,
     "f_wort": "mittelfest"
    },
-   "gruppen": []
+   "gruppen": [],
+   "fotolink": {
+    "text": "Fotos bei Schlaraffenburger ansehen (PDF)",
+    "url": "https://cdn.sanity.io/files/pqonu3jl/production/2ed319c8e65e290de307caf75ae9f422c24598a1.pdf"
+   }
   },
   {
    "id": "3-1",
@@ -1999,13 +2013,13 @@
   },
   {
    "id": "4-2",
-   "lat": 50.3216492,
-   "lon": 9.3578294,
+   "lat": 50.3216714,
+   "lon": 9.3578359,
    "px": [
-    418.6,
-    1028.6
+    423.0,
+    1003.8
    ],
-   "bilder": 3,
+   "bilder": 0,
    "gelistet": true,
    "reihe": 4,
    "platz": 2,
@@ -2653,7 +2667,10 @@
    "gepflanzt": "2017-11-02",
    "zuordnung": "wahrscheinlich",
    "sorte": null,
-   "obstart": "unbekannt"
+   "obstart": "Apfel",
+   "titel_ohne_sorte": "Apfelsorte unbekannt",
+   "hinweis_ohne_sorte": "Eine veredelte Apfelsorte, der Name ist nicht bekannt.",
+   "mitgebracht": "Vom Baumschnittkurs mitgebracht"
   },
   {
    "id": "5-1",
@@ -3531,7 +3548,20 @@
     "s": 3,
     "s_wort": "süß-säuerlich"
    },
-   "gruppen": []
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/5-4a.jpg",
+    "b": 642,
+    "h": 800,
+    "bearbeitet": "zugeschnitten und aufgehellt",
+    "urheber": "SupapleX",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Infotafel_Baumlehrpfad_Tempelhofer_Feld_Zwetschge_B%C3%BChler_Fr%C3%BChzwetschge.jpg",
+    "hinweis": "Von einer Infotafel auf dem Tempelhofer Feld in Berlin.",
+    "gemalt": true
+   },
+   "kachel": "bilder/5-4a_t.jpg"
   },
   {
    "id": "5-5a",
@@ -4550,7 +4580,20 @@
     "f": 4,
     "f_wort": "sehr fest"
    },
-   "gruppen": []
+   "gruppen": [],
+   "bild": {
+    "datei": "bilder/6-5a.jpg",
+    "b": 559,
+    "h": 800,
+    "bearbeitet": "zugeschnitten und aufgehellt",
+    "urheber": "SupapleX",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "seite": "https://commons.wikimedia.org/wiki/File:Infotafel_Baumlehrpfad_Tempelhofer_Feld_S%C3%BC%C3%9Fkirsche_Schneiders_Sp%C3%A4te_Knorpelkirsche.jpg",
+    "hinweis": "Von einer Infotafel auf dem Tempelhofer Feld in Berlin.",
+    "gemalt": true
+   },
+   "kachel": "bilder/6-5a_t.jpg"
   },
   {
    "id": "7-1",
@@ -6763,7 +6806,18 @@
    },
    "gruppen": [
     "most"
-   ]
+   ],
+   "bild": {
+    "datei": "bilder/B5.jpg",
+    "b": 800,
+    "h": 428,
+    "bearbeitet": "zugeschnitten",
+    "urheber": "Josef Löschnig",
+    "lizenz": "gemeinfrei",
+    "seite": "https://archive.org/details/die-mostbirnen-loschnig-josef-1913/page/n200",
+    "hinweis": "Schwarzweißfoto von 1913."
+   },
+   "kachel": "bilder/B5_t.jpg"
   },
   {
    "id": "B6",
@@ -7056,11 +7110,11 @@
   },
   {
    "id": "N2",
-   "lat": 50.3222455,
-   "lon": 9.3581047,
+   "lat": 50.3220219,
+   "lon": 9.3580207,
    "px": [
-    611.4,
-    364.6
+    552.8,
+    613.4
    ],
    "bilder": 0,
    "gelistet": true,
@@ -7157,11 +7211,11 @@
   },
   {
    "id": "N3",
-   "lat": 50.3222568,
-   "lon": 9.3583687,
+   "lat": 50.3221945,
+   "lon": 9.3583331,
    "px": [
-    799.2,
-    351.0
+    774.2,
+    420.4
    ],
    "bilder": 0,
    "gelistet": true,
@@ -7273,7 +7327,19 @@
    ],
    "gruppen": [
     "most"
-   ]
+   ],
+   "bild": {
+    "datei": "bilder/N3.jpg",
+    "b": 722,
+    "h": 800,
+    "bearbeitet": "zugeschnitten",
+    "urheber": "unbekannt",
+    "lizenz": "gemeinfrei",
+    "seite": "https://commons.wikimedia.org/wiki/File:Pomologische_Monatshefte_Bd._29.pdf",
+    "hinweis": "Im Längsschnitt, von 1883.",
+    "gemalt": true
+   },
+   "kachel": "bilder/N3_t.jpg"
   }
  ]
 }
